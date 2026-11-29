@@ -1,6 +1,6 @@
 # AI Fluid Mechanics Progress Public Resources
 
-Generated: 2026-11-28
+Generated: 2026-11-29
 Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 
 ## 1. Data-free continuous-time physics-informed neural networks for vortex shedding: a consistent pressure across time windows

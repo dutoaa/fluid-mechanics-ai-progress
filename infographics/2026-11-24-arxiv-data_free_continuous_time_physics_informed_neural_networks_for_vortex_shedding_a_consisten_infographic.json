@@ -1,18 +1,18 @@
 {
-  "key_insight": "Data-free continuous-time PINNs reproduce cylinder vortex shedding, while enforcing pressure continuity and a hidden incompressibility constraint improves consistency across training windows.",
-  "engineering_relevance": "The approach supports reference-data-free prediction of unsteady cylinder wakes and reduces artificial jumps in lift at time-window boundaries.",
+  "key_insight": "Data-free continuous-time PINNs reproduce cylinder vortex shedding, while enforcing pressure matching and a hidden incompressibility constraint sharply reduces artifacts between time windows.",
+  "engineering_relevance": "The approach improves pressure and lift consistency in windowed PINN simulations of unsteady incompressible flows.",
   "method": [
-    "Train continuous-time PINNs over successive time windows at Re=100, without reference data or temporal discretization.",
-    "Break wake symmetry using an analytical, divergence-free initial velocity field.",
-    "Impose junction pressure and add the hidden constraint ∇·∂ₜv=0 to the loss."
+    "Train successive continuous-time PINN windows without reference data or temporal discretization.",
+    "Trigger shedding with an analytical, divergence-free initial condition that breaks wake symmetry.",
+    "Match pressure at window junctions and penalize the hidden constraint ∇·∂ₜv = 0."
   ],
-  "evidence_signal": "Strouhal number and mean drag agree within 0.5% of an OpenFOAM solution on the same domain; the consistency remedy reduces lift jumps 20-fold over five shedding periods.",
-  "watch_item": "Evidence is limited to the reported Re=100 cylinder case; robustness across other Reynolds numbers, geometries, and longer time horizons remains unestablished.",
+  "evidence_signal": "At Re=100, Strouhal number and mean drag agree with same-domain OpenFOAM results within 0.5%; the consistency remedy reduces lift jumps twentyfold over five shedding periods.",
+  "watch_item": "Validation reported here is limited to cylinder shedding at Re=100; pressure matching alone does not ensure consistent window transitions.",
   "hashtags": [
     "#PhysicsInformedML",
     "#FluidMechanics",
-    "#PINNs",
     "#VortexShedding",
+    "#NavierStokes",
     "#ScientificMachineLearning"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Data-free continuous-time physics-informed neural networks for vortex shedding: a consistent pressure across time windows",
   "paper_date": "2026-11-24",
   "paper_category": "Physics-Informed ML",
-  "generated_at": "2026-11-28T16:42:06",
+  "generated_at": "2026-11-29T16:48:36",
   "generator": "openai"
 }
