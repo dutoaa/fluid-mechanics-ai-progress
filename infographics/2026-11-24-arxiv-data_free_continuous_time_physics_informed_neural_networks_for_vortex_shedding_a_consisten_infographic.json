@@ -1,19 +1,19 @@
 {
-  "key_insight": "Data-free continuous-time PINNs reproduce cylinder vortex shedding, while enforcing pressure matching and a hidden incompressibility constraint sharply reduces artifacts between time windows.",
-  "engineering_relevance": "The approach improves pressure and lift consistency in windowed PINN simulations of unsteady incompressible flows.",
+  "key_insight": "A data-free, continuous-time PINN captures cylinder vortex shedding, while enforcing pressure continuity and a hidden incompressibility constraint reduces lift jumps between time windows.",
+  "engineering_relevance": "Consistent pressure across training windows improves the reliability of predicted unsteady fluid loads.",
   "method": [
     "Train successive continuous-time PINN windows without reference data or temporal discretization.",
     "Trigger shedding with an analytical, divergence-free initial condition that breaks wake symmetry.",
-    "Match pressure at window junctions and penalize the hidden constraint ∇·∂ₜv = 0."
+    "Enforce junction pressure and add the hidden constraint ∇·∂t v = 0 to the loss."
   ],
-  "evidence_signal": "At Re=100, Strouhal number and mean drag agree with same-domain OpenFOAM results within 0.5%; the consistency remedy reduces lift jumps twentyfold over five shedding periods.",
-  "watch_item": "Validation reported here is limited to cylinder shedding at Re=100; pressure matching alone does not ensure consistent window transitions.",
+  "evidence_signal": "At Re=100, the Strouhal number and mean drag agree with same-domain OpenFOAM results within 0.5%; the consistency remedy reduces lift jumps 20-fold over five shedding periods.",
+  "watch_item": "Evidence is limited to Re=100 and five shedding periods; broader-flow and long-horizon robustness remain unestablished.",
   "hashtags": [
     "#PhysicsInformedML",
     "#FluidMechanics",
     "#VortexShedding",
-    "#NavierStokes",
-    "#ScientificMachineLearning"
+    "#ScientificMachineLearning",
+    "#ComputationalEngineering"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Data-free continuous-time physics-informed neural networks for vortex shedding: a consistent pressure across time windows",
   "paper_date": "2026-11-24",
   "paper_category": "Physics-Informed ML",
-  "generated_at": "2026-11-29T16:48:36",
+  "generated_at": "2026-11-30T20:57:19",
   "generator": "openai"
 }
