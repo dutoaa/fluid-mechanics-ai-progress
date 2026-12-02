@@ -1,0 +1,95 @@
+{
+  "repo_title": "AI Fluid Mechanics",
+  "period": "month",
+  "label": "2026-11",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 200,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026-11",
+    "executive_summary": "The supplied November 2026 papers point toward a more demanding and physically grounded agenda for AI fluid mechanics: testing transfer rather than interpolation, preserving invariances rather than relying on data augmentation alone, and integrating learning with numerical solvers rather than treating CFD as a source of labels. AeroZoo and TurtLES broaden benchmarking across geometries, boundary configurations and time-dependent three-dimensional turbulence, while vehicle-transfer studies and FlowReconBench challenge assumptions about the superiority and portability of learned models. Physics-informed methods increasingly target specific numerical obstacles, including pressure consistency, thin boundary layers and differentiation cost. Agentic closure discovery, interpretable turbulence models and condition-responsive generative simulators extend the methodological frontier. Applications span aerodynamic prediction, wind-turbine wakes, reactor thermal-hydraulics, microfluidics and flow measurement. These conclusions are based on the supplied metadata and often-truncated abstracts; reported performance should be read within the stated test settings, not as independently verified evidence of general capability.",
+    "major_themes": [
+      "More realistic evaluation: benchmarks emphasize geometry and enclosure diversity, turbulent three-dimensional rollouts, sparse sensing, calibration and computational cost.",
+      "Generalization remains unresolved: cross-vehicle adaptation, coordinate transformations, mesh resampling and changes within trajectories expose weaknesses hidden by conventional test splits.",
+      "Physics-aware architecture design: invariant attention, multigrid-inspired operators, Biot–Savart-informed activations and spatial–physical coupling encode structure directly into learned representations.",
+      "Numerically informed PINNs: projection-based segregation, analytic spatial derivatives, asymptotic boundary-layer corrections and pressure-consistent time-window formulations address specific solver bottlenecks.",
+      "Solver-integrated closure learning: differentiable CFD, symbolic regression, Bayesian tensor-basis networks and graph-based nonlocal models broaden turbulence-model discovery.",
+      "Learning for reconstruction and measurement: sparse-sensor benchmarks, wake reconstruction, particle tracking and temporally informed image segmentation connect AI to incomplete observations.",
+      "Trustworthiness beyond average error: uncertainty estimates, symmetry guarantees, solver compatibility and rigorous certification receive increasing attention.",
+      "Hybrid control and design: uncertainty-guided microfluidic design and topology-informed reduced-order control combine learned components with explicit physical and optimization structure."
+    ],
+    "notable_papers": [
+      {
+        "title": "AeroZoo: A Benchmark of Well-Posed Flow Problems for Foundation Models of Aerodynamics",
+        "why_it_matters": "Introduces 3,815 time-mean RANS solutions spanning seven geometry families, eight enclosure configurations and Reynolds numbers from 10^3 to 10^8. Its emphasis on specifying complete boundary-value problems offers a stronger basis for assessing aerodynamic foundation models than varying shapes within a single fixed domain.",
+        "qualification": "The data are time-mean RANS solutions with a transition model, not resolved turbulent trajectories; the supplied abstract does not establish foundation-model performance on the benchmark."
+      },
+      {
+        "title": "Measuring and Improving Transfer of Neural Surrogates for Vehicle Aerodynamics",
+        "why_it_matters": "Systematically examines five DrivAerML-pretrained surrogates across four target datasets differing in geometry, solver, turbulence model and flow conditions. The reported finding that fine-tuning outperforms training from scratch in fewer than half of the evaluated cases challenges the assumption that pretraining reliably reduces adaptation cost.",
+        "qualification": "The abstract cuts off during the result statement, so the precise case definition and subsequent improvement methods are unavailable."
+      },
+      {
+        "title": "TurtLES: A Large-Scale Benchmark for Turbulent 3D Neural PDE Surrogates",
+        "why_it_matters": "Provides a 14 TB dataset with 400 trajectories of 400 time steps, using high-fidelity implicit large-eddy simulations of three-dimensional cylinder wakes. Dense irregular meshes, active turbulent cascades and long-horizon dynamics make it a substantial test of surrogate stability and multiscale fidelity.",
+        "qualification": "The benchmark concerns a particular wake-flow family; its breadth should not be equated with coverage of turbulence generally."
+      },
+      {
+        "title": "ISLA: A Coordinate-Free, Measure-Weighted Transformer for Boundary-Driven PDEs",
+        "why_it_matters": "Targets coordinate and discretization sensitivity through attention operations that avoid coordinate inputs and boundary sums treated as quadrature. The motivating tests report surface-pressure error rising from 4% to over 100% under rotation, and to about 30% under boundary resampling, illustrating why representation consistency matters.",
+        "qualification": "Those error increases describe weaknesses of existing benchmark models; the provided excerpt does not give ISLA's comparative results."
+      },
+      {
+        "title": "Gradient-Aware AI Agents for Autonomous Turbulence Model Discovery via Differentiable CFD",
+        "why_it_matters": "Frames closure discovery as a bilevel process in which LLM agents search analytical, neural or hybrid closure forms while a GPU-native differentiable CFD solver supplies gradients for a posteriori training. This connects autonomous model construction with solver-level feedback rather than only fitting offline targets.",
+        "qualification": "The supplied excerpt describes the framework but does not provide quantitative validation, discovery success rates or rollout-stability results."
+      },
+      {
+        "title": "Singular layer neural networks for the Navier-Stokes equations at small viscosity",
+        "why_it_matters": "Embeds an asymptotic boundary-layer corrector into a PINN trial function, with its amplitude tied to the network's wall trace. The abstract reports error uniformity across six decades of viscosity despite residual evaluation on a grid that does not resolve the vorticity layer.",
+        "qualification": "The formulation concerns two-dimensional vorticity–streamfunction problems with slip boundary conditions; extension to general wall-bounded turbulent flows is not established."
+      },
+      {
+        "title": "Data-free continuous-time physics-informed neural networks for vortex shedding: a consistent pressure across time windows",
+        "why_it_matters": "Reports reference-data-free vortex shedding at Reynolds number 100, with Strouhal number and mean drag within 0.5% of an OpenFOAM solution on the same domain. It also identifies pressure discontinuities and staircase lift across time windows, connecting these artifacts to the differential-algebraic structure of incompressible flow.",
+        "qualification": "The excerpt ends before the complete pressure-consistency treatment and its validation are described."
+      },
+      {
+        "title": "Rigorously Certified Neural-Network Computation of Nonlinear Water Waves at Near-Machine Precision",
+        "why_it_matters": "Combines PINN-based discovery with computer-assisted numerical certification and formal verification for nonlinear traveling water waves. It illustrates a route from small training residuals toward stronger mathematical assurance, while recovering several established wave families.",
+        "qualification": "The supplied abstract does not expose the certification details or establish that every discovered candidate is certified."
+      },
+      {
+        "title": "FlowReconBench: Accuracy, calibration and cost of learned and classical flow reconstruction from sparse sensors",
+        "why_it_matters": "Compares ten learned and five classical methods using leakage-controlled splits, shared sensor draws and metrics covering error, uncertainty calibration, spectra and cost. Its finding that the leading method changes by regime, with classical estimators strong in low-order and dense-sensing settings, supports more disciplined baseline selection.",
+        "qualification": "The excerpt provides only part of the results, particularly for three-dimensional turbulence."
+      },
+      {
+        "title": "PhysDial: Adapting Pretrained Video Models for PDE Simulation under Changing Physical Conditions",
+        "why_it_matters": "Evaluates whether simulators respond correctly to condition changes within trajectories, rather than merely matching fixed-condition evolution. For Kolmogorov flow, adding switched-condition examples comprising about 5% of training samples reportedly halves post-change error at matched compute.",
+        "qualification": "This quantitative result concerns the stated forcing-change tests and does not establish universal counterfactual or causal generalization."
+      }
+    ],
+    "field_progress": [
+      "Evaluation is moving beyond single-distribution field error toward transfer, rollout stability, symmetry sensitivity, uncertainty calibration and cost. The new benchmarks make important failure modes measurable rather than assuming that scaling alone will resolve them.",
+      "Classical numerical analysis is becoming a direct design resource for learning systems. Projection methods, multigrid cycles, asymptotic correctors and analytic basis derivatives provide concrete mechanisms for improving formulations.",
+      "Turbulence closures increasingly address deployment constraints alongside fitting accuracy. Bayesian tensor-basis models target interpretability and uncertainty, graph models incorporate neighborhood dependence, and the reactor closure explicitly couples non-negative eddy viscosity to an implicit solver.",
+      "Application papers expand parameterized prediction and sparse-data reconstruction. Examples include body-fitted airfoil operators, physics-informed offshore-wind wake reconstruction and microchannel cooling PINNs; their reported gains remain specific to their training domains and reference solvers.",
+      "The strongest emerging reliability approaches are complementary: physical invariance constrains representations, uncertainty quantification exposes limited support, and numerical certification can provide stronger guarantees for selected problems."
+    ],
+    "open_questions": [
+      "Which combinations of geometry, boundary-condition and solver diversity produce reusable aerodynamic representations, and when does pretraining actually reduce the number of new CFD simulations required?",
+      "Can turbulent surrogates simultaneously preserve long-horizon stability, small-scale spectra and accurate engineering observables on irregular three-dimensional meshes at competitive total cost?",
+      "How broadly do exact invariances and quadrature-aware architectures improve transfer, especially when target problems change physical regimes rather than only coordinates or discretizations?",
+      "Can pressure-consistent time-window training and asymptotic corrections make data-free PINNs robust beyond carefully structured, low-dimensional examples?",
+      "How should agent-discovered closures be screened for conservation, realizability, numerical stability, identifiability and out-of-distribution behavior before solver deployment?",
+      "When do calibrated classical reconstruction methods or physics-based reduced-order models offer a better accuracy–cost–reliability tradeoff than larger neural or generative models?"
+    ],
+    "outlook": "The next useful step is to connect these methodological advances through shared, deployment-oriented evaluations. Broad benchmarks should test adaptation budgets, transformed meshes, changed forcing, long rollouts and downstream quantities such as drag, wall shear and heat transfer. Solver-integrated learning should report robustness and total training-plus-inference cost alongside predictive accuracy, while agentic discovery needs transparent validation of proposed equations. The supplied work suggests that progress will come from combining stronger physical structure with more revealing tests—not from treating larger models or lower average errors as sufficient evidence of general-purpose fluid intelligence.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026-11.md",
+  "generated_at": "2026-12-02T21:51:59"
+}
