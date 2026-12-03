@@ -1,17 +1,153 @@
 # AI Fluid Mechanics Progress Public Resources
 
-Generated: 2026-11-30
+Generated: 2026-12-03
 Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 
-## 1. Inductive and learning biases of a geometry- and physics-encoded Fourier neural operator for turbulent airfoil flow prediction from sparse data
+## 1. A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics
 
-- Date: 2026-11-26
+- Date: 2026-12-01
 - Category: CFD Surrogates
-- arXiv: https://arxiv.org/abs/2611.35835v1
-- PDF: https://arxiv.org/pdf/2611.35835v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-26-arxiv-inductive_and_learning_biases_of_a_geometry_and_physics_encoded_fourier_neural_operator_fo_infographic.json
+- arXiv: https://arxiv.org/abs/2612.01432v1
+- PDF: https://arxiv.org/pdf/2612.01432v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-01-arxiv-a_unified_comparison_of_full_order_cfd_reduced_order_models_and_physics_informed_neural_ne_infographic.json
 
-## 2. Two Regimes, One Equation: The Spalart-Allmaras with Autogenous Inception (SA-AI) Transition-Aware RANS Model
+## 2. Statistical priors and dynamical constraints in the backward reconstruction of decaying turbulence
+
+- Date: 2026-12-01
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.02890v1
+- PDF: https://arxiv.org/pdf/2612.02890v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-01-arxiv-statistical_priors_and_dynamical_constraints_in_the_backward_reconstruction_of_decaying_tu_infographic.json
+
+## 3. The celerity of wall footprints: stress and pressure as multiscale signatures of wall turbulence
+
+- Date: 2026-12-02
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.04277v1
+- PDF: https://arxiv.org/pdf/2612.04277v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-02-arxiv-the_celerity_of_wall_footprints_stress_and_pressure_as_multiscale_signatures_of_wall_turbu_infographic.json
+
+## 4. Experiments and theory of flow in a highly deformable microfluidic channel
+
+- Date: 2026-12-02
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.03951v1
+- PDF: https://arxiv.org/pdf/2612.03951v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-02-arxiv-experiments_and_theory_of_flow_in_a_highly_deformable_microfluidic_channel_infographic.json
+
+## 5. Random-Split Accuracy versus Real Generalization: A Reproducibility Study of Machine Learning Models for Entrained Fraction Prediction
+
+- Date: 2026-12-01
+- Category: Multiphase Flow
+- arXiv: https://arxiv.org/abs/2612.02131v1
+- PDF: https://arxiv.org/pdf/2612.02131v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-01-arxiv-random_split_accuracy_versus_real_generalization_a_reproducibility_study_of_machine_learni_infographic.json
+
+## 6. A Variational Lattice Boltzmann Approach to Quantum Computational Fluid Dynamics: Platform, Error Budget, and Verification
+
+- Date: 2026-12-01
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.02030v1
+- PDF: https://arxiv.org/pdf/2612.02030v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-01-arxiv-a_variational_lattice_boltzmann_approach_to_quantum_computational_fluid_dynamics_platform_infographic.json
+
+## 7. Data-driven nonlinear model predictive control of a cylinder wake via manifold learning and sparse identification
+
+- Date: 2026-12-02
+- Category: Aerodynamics
+- arXiv: https://arxiv.org/abs/2612.02953v1
+- PDF: https://arxiv.org/pdf/2612.02953v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-02-arxiv-data_driven_nonlinear_model_predictive_control_of_a_cylinder_wake_via_manifold_learning_an_infographic.json
+
+## 8. Vortex-free two-dimensional turbulence and the recovery of self-similarity
+
+- Date: 2026-12-01
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.02231v1
+- PDF: https://arxiv.org/pdf/2612.02231v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-01-arxiv-vortex_free_two_dimensional_turbulence_and_the_recovery_of_self_similarity_infographic.json
+
+## 9. Polymer-Resolved Multiscale Simulation of Purely Elastic Instability and Elastic Turbulence in Porous Media
+
+- Date: 2026-11-28
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2611.38856v1
+- PDF: https://arxiv.org/pdf/2611.38856v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-28-arxiv-polymer_resolved_multiscale_simulation_of_purely_elastic_instability_and_elastic_turbulenc_infographic.json
+
+## 10. Solving hyperbolic conservation laws and learning solution operators using integral-potential dual residuals and gradient downweighting
+
+- Date: 2026-11-29
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2611.39675v1
+- PDF: https://arxiv.org/pdf/2611.39675v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-29-arxiv-solving_hyperbolic_conservation_laws_and_learning_solution_operators_using_integral_potent_infographic.json
+
+## 11. Physics informed Noise Priors for Conditional Generation of Turbulent Flow Fields
+
+- Date: 2026-12-01
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.01950v1
+- PDF: https://arxiv.org/pdf/2612.01950v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-01-arxiv-physics_informed_noise_priors_for_conditional_generation_of_turbulent_flow_fields_infographic.json
+
+## 12. Transport of small inertial particles in temporally developing stratified turbulent boundary layers
+
+- Date: 2026-12-02
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.03784v1
+- PDF: https://arxiv.org/pdf/2612.03784v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-02-arxiv-transport_of_small_inertial_particles_in_temporally_developing_stratified_turbulent_bounda_infographic.json
+
+## 13. Inertial focusing and bifurcation dynamics in curved square ducts
+
+- Date: 2026-12-01
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.01599v1
+- PDF: https://arxiv.org/pdf/2612.01599v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-01-arxiv-inertial_focusing_and_bifurcation_dynamics_in_curved_square_ducts_infographic.json
+
+## 14. Separating Ideal and Dissipative Dynamics in a Neural Operator for Non-Ideal Magnetohydrodynamics
+
+- Date: 2026-11-30
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2611.41690v1
+- PDF: https://arxiv.org/pdf/2611.41690v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-30-arxiv-separating_ideal_and_dissipative_dynamics_in_a_neural_operator_for_non_ideal_magnetohydrod_infographic.json
+
+## 15. Privileged latent representations for sparse-sensing control in high-dimensional physical systems
+
+- Date: 2026-12-01
+- Category: Flow Control
+- arXiv: https://arxiv.org/abs/2612.02247v1
+- PDF: https://arxiv.org/pdf/2612.02247v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-01-arxiv-privileged_latent_representations_for_sparse_sensing_control_in_high_dimensional_physical_infographic.json
+
+## 16. A partitioned BEM-FEM framework for fluid-structure interaction of flexible hydrofoils
+
+- Date: 2026-12-01
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.02124v1
+- PDF: https://arxiv.org/pdf/2612.02124v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-01-arxiv-a_partitioned_bem_fem_framework_for_fluid_structure_interaction_of_flexible_hydrofoils_infographic.json
+
+## 17. The shape and stability of fluid interfaces in two-phase porous-media flow
+
+- Date: 2026-12-02
+- Category: Multiphase Flow
+- arXiv: https://arxiv.org/abs/2612.03611v1
+- PDF: https://arxiv.org/pdf/2612.03611v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-02-arxiv-the_shape_and_stability_of_fluid_interfaces_in_two_phase_porous_media_flow_infographic.json
+
+## 18. The critical Reynolds number of plane Poiseuille flow: existence, rigorous enclosure, and spectral stability below it
+
+- Date: 2026-12-02
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.03003v1
+- PDF: https://arxiv.org/pdf/2612.03003v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-02-arxiv-the_critical_reynolds_number_of_plane_poiseuille_flow_existence_rigorous_enclosure_and_spe_infographic.json
+
+## 19. Two Regimes, One Equation: The Spalart-Allmaras with Autogenous Inception (SA-AI) Transition-Aware RANS Model
 
 - Date: 2026-11-26
 - Category: Turbulence
@@ -19,146 +155,10 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2611.36113v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-26-arxiv-two_regimes_one_equation_the_spalart_allmaras_with_autogenous_inception_sa_ai_transition_a_infographic.json
 
-## 3. Boundary effects on turbulence dissipation and energy cascade: an enstrophy point of view
+## 20. Optimal tacking maneuvers of sail membranes
 
-- Date: 2026-11-27
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.37340v1
-- PDF: https://arxiv.org/pdf/2611.37340v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-27-arxiv-boundary_effects_on_turbulence_dissipation_and_energy_cascade_an_enstrophy_point_of_view_infographic.json
-
-## 4. Data-free continuous-time physics-informed neural networks for vortex shedding: a consistent pressure across time windows
-
-- Date: 2026-11-24
-- Category: Physics-Informed ML
-- arXiv: https://arxiv.org/abs/2611.33489v1
-- PDF: https://arxiv.org/pdf/2611.33489v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-24-arxiv-data_free_continuous_time_physics_informed_neural_networks_for_vortex_shedding_a_consisten_infographic.json
-
-## 5. SPARK: Spectral Preconditioned Analytic Residual Kolmogorov Arnold Networks for incompressible Navier Stokes equations
-
-- Date: 2026-11-24
-- Category: Physics-Informed ML
-- arXiv: https://arxiv.org/abs/2611.31834v1
-- PDF: https://arxiv.org/pdf/2611.31834v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-24-arxiv-spark_spectral_preconditioned_analytic_residual_kolmogorov_arnold_networks_for_incompressi_infographic.json
-
-## 6. AI Buckingham: Agentic Discovery of Dimensionless Scaling Laws Across Physical Regimes
-
-- Date: 2026-11-25
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.33961v1
-- PDF: https://arxiv.org/pdf/2611.33961v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-25-arxiv-ai_buckingham_agentic_discovery_of_dimensionless_scaling_laws_across_physical_regimes_infographic.json
-
-## 7. Predicting subsurface turbulence statistics from free-surface observations across flow regimes using a shallow neural network
-
-- Date: 2026-11-26
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.36187v1
-- PDF: https://arxiv.org/pdf/2611.36187v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-26-arxiv-predicting_subsurface_turbulence_statistics_from_free_surface_observations_across_flow_reg_infographic.json
-
-## 8. Transient morphological and melting dynamics of rotating ice
-
-- Date: 2026-11-27
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.37592v1
-- PDF: https://arxiv.org/pdf/2611.37592v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-27-arxiv-transient_morphological_and_melting_dynamics_of_rotating_ice_infographic.json
-
-## 9. Three-Dimensional Wake Reconstruction and Cross-Scale Transfer for Floating Offshore Wind Turbines via Physics-Informed Fourier Neural Operators
-
-- Date: 2026-11-24
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.31789v1
-- PDF: https://arxiv.org/pdf/2611.31789v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-24-arxiv-three_dimensional_wake_reconstruction_and_cross_scale_transfer_for_floating_offshore_wind_infographic.json
-
-## 10. Shock-driven superdiffusion in isothermal compressible turbulence
-
-- Date: 2026-11-27
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.37704v1
-- PDF: https://arxiv.org/pdf/2611.37704v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-27-arxiv-shock_driven_superdiffusion_in_isothermal_compressible_turbulence_infographic.json
-
-## 11. Pressure-based separation of sources and sinks in the nonlinear forcing of turbulent channel flow
-
-- Date: 2026-11-26
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.35736v1
-- PDF: https://arxiv.org/pdf/2611.35736v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-26-arxiv-pressure_based_separation_of_sources_and_sinks_in_the_nonlinear_forcing_of_turbulent_chann_infographic.json
-
-## 12. Buoyancy-driven circulation and topographic Rossby waves over an idealised Antarctic continental slope
-
-- Date: 2026-11-26
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.35503v1
-- PDF: https://arxiv.org/pdf/2611.35503v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-26-arxiv-buoyancy_driven_circulation_and_topographic_rossby_waves_over_an_idealised_antarctic_conti_infographic.json
-
-## 13. Physics-informed neural networks for strong normal shocks in kinetic relaxation models and the hard-sphere Boltzmann equation
-
-- Date: 2026-11-24
-- Category: Physics-Informed ML
-- arXiv: https://arxiv.org/abs/2611.31996v1
-- PDF: https://arxiv.org/pdf/2611.31996v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-24-arxiv-physics_informed_neural_networks_for_strong_normal_shocks_in_kinetic_relaxation_models_and_infographic.json
-
-## 14. Ensemble Floquet Decomposition of a Transverse Combustion Instability in a Swirl-Stabilized Flame
-
-- Date: 2026-11-26
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.35771v1
-- PDF: https://arxiv.org/pdf/2611.35771v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-26-arxiv-ensemble_floquet_decomposition_of_a_transverse_combustion_instability_in_a_swirl_stabilize_infographic.json
-
-## 15. Shock Wave Propagation in a Conduit with a Porous Wall
-
-- Date: 2026-11-27
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.37242v1
-- PDF: https://arxiv.org/pdf/2611.37242v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-27-arxiv-shock_wave_propagation_in_a_conduit_with_a_porous_wall_infographic.json
-
-## 16. Three-dimensional wave structures and their formation mechanisms in a non-premixed hydrogen-air rotating detonation combustor
-
-- Date: 2026-11-27
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.36874v1
-- PDF: https://arxiv.org/pdf/2611.36874v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-27-arxiv-three_dimensional_wave_structures_and_their_formation_mechanisms_in_a_non_premixed_hydroge_infographic.json
-
-## 17. Tracking the multiscale celerity of turbulent wall footprints
-
-- Date: 2026-11-25
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.35204v1
-- PDF: https://arxiv.org/pdf/2611.35204v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-25-arxiv-tracking_the_multiscale_celerity_of_turbulent_wall_footprints_infographic.json
-
-## 18. Dopamine: A Cartesian grid large-eddy-simulation framework for coastal ocean modelling of free-surface waves
-
-- Date: 2026-11-25
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.34058v1
-- PDF: https://arxiv.org/pdf/2611.34058v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-25-arxiv-dopamine_a_cartesian_grid_large_eddy_simulation_framework_for_coastal_ocean_modelling_of_f_infographic.json
-
-## 19. Energy cascade spectrum in wave turbulence of a two-dimensional quantum fluid
-
-- Date: 2026-11-25
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.33944v1
-- PDF: https://arxiv.org/pdf/2611.33944v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-25-arxiv-energy_cascade_spectrum_in_wave_turbulence_of_a_two_dimensional_quantum_fluid_infographic.json
-
-## 20. BridgeSRDA: Efficient Probabilistic Super-Resolution Data Assimilation with Forecast-Informed Stochastic Interpolants
-
-- Date: 2026-11-25
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2611.33720v1
-- PDF: https://arxiv.org/pdf/2611.33720v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-11-25-arxiv-bridgesrda_efficient_probabilistic_super_resolution_data_assimilation_with_forecast_inform_infographic.json
+- Date: 2026-12-02
+- Category: Flow Control
+- arXiv: https://arxiv.org/abs/2612.04132v1
+- PDF: https://arxiv.org/pdf/2612.04132v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-02-arxiv-optimal_tacking_maneuvers_of_sail_membranes_infographic.json
