@@ -1,19 +1,19 @@
 {
-  "key_insight": "For cylinder-wake prediction, ROMs offered stronger extrapolation accuracy, while PINNs delivered much faster post-training predictions but required greater upfront training cost.",
-  "engineering_relevance": "Surrogate choice depends on workload: ROMs can suit fewer evaluations, while PINNs become more economical beyond roughly 65 queries in the reported comparison.",
+  "key_insight": "For cylinder-wake prediction, ROMs were more accurate outside the training range, while the hybrid PINN offered much faster inference but higher training cost.",
+  "engineering_relevance": "Surrogate choice depends on query volume and target flow quantity: ROMs favor fewer evaluations, while PINNs can become more economical for repeated predictions.",
   "method": [
     "Compare full-order CFD, a ROM, and a hybrid PINN for two-dimensional flow past a circular cylinder.",
     "Train both surrogates at six Reynolds numbers spanning Re = 200–250.",
-    "Test unseen Reynolds numbers inside and outside the training range, assessing flow reconstruction and computational cost."
+    "Evaluate unseen Reynolds numbers inside and outside the training range, flow-field accuracy, and computational cost."
   ],
-  "evidence_signal": "Within the training range, both surrogates achieved comparable accuracy; after training, PINN predictions were about 2000× faster than full-order CFD versus about 26× for the ROM, but PINN training took eight times longer than ROM construction.",
-  "watch_item": "Results and cost break-even points are specific to the tested two-dimensional configurations; accuracy also varies by predicted field component.",
+  "evidence_signal": "Both surrogates achieved comparable in-range accuracy; PINN inference was about 2000× faster than FOM versus 26× for ROM, but PINN training took eight times longer than ROM construction.",
+  "watch_item": "Results are limited to the tested two-dimensional cylinder wakes, and reported break-even query counts depend on problem scale and cost assumptions.",
   "hashtags": [
     "#AIFluidMechanics",
     "#CFD",
     "#ReducedOrderModels",
     "#PhysicsInformedNeuralNetworks",
-    "#VortexShedding"
+    "#CylinderWake"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics",
   "paper_date": "2026-12-01",
   "paper_category": "CFD Surrogates",
-  "generated_at": "2026-12-04T16:42:50",
+  "generated_at": "2026-12-05T16:53:32",
   "generator": "openai"
 }
