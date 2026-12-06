@@ -1,19 +1,19 @@
 {
-  "key_insight": "SIDNO separates learned ideal transport from dissipative updates, improving non-ideal magnetohydrodynamics rollouts while preserving total mass and discrete magnetic divergence.",
-  "engineering_relevance": "The approach offers a faster surrogate for resistive, viscous magnetized flows, with reported generalization to unseen body shapes, topology changes and higher Reynolds numbers.",
+  "key_insight": "SIDNO separates learned ideal transport from explicit dissipation, preserving total mass and discrete magnetic divergence while leaving most free-energy loss to dissipative updates.",
+  "engineering_relevance": "This structure supports accurate, efficient non-ideal magnetohydrodynamics surrogates for flows around permeable bodies, including unseen geometries and higher Reynolds numbers.",
   "method": [
     "Place a learned ideal update between numerical half-steps for viscosity and magnetic diffusion using Strang splitting.",
-    "Predict potentials and decode conservative updates to density, momentum and magnetic flux.",
-    "Optionally distill dissipative half-steps into a local learned update to accelerate fine-mesh rollouts."
+    "Predict potentials and decode them conservatively into density, momentum and magnetic-flux updates.",
+    "Optionally distill the dissipative half-step into a local learned update to accelerate fine-mesh rollouts."
   ],
-  "evidence_signal": "Evaluations in periodic domains and flows around permeable bodies show little reference free-energy loss from the ideal update; on body-fitted meshes, SIDNO reports lower rollout error than competitors at comparable cost.",
-  "watch_item": "The abstract provides no numerical error or speedup values, so the magnitude of the reported gains requires checking the full paper.",
+  "evidence_signal": "Evaluations cover periodic domains and permeable-body flows; on body-fitted meshes, SIDNO reports lower rollout error than competitors at comparable cost, including unseen shapes, topology changes and Reynolds numbers above training.",
+  "watch_item": "Conservation relies on the discrete decoder and mesh operators, so transferring the method to new discretizations requires careful implementation and validation.",
   "hashtags": [
     "#AIFluidMechanics",
     "#Magnetohydrodynamics",
     "#NeuralOperators",
-    "#ScientificMachineLearning",
-    "#ConservativeLearning"
+    "#StructurePreservingML",
+    "#CFDSurrogates"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Separating Ideal and Dissipative Dynamics in a Neural Operator for Non-Ideal Magnetohydrodynamics",
   "paper_date": "2026-11-30",
   "paper_category": "CFD Surrogates",
-  "generated_at": "2026-12-05T16:54:44",
+  "generated_at": "2026-12-06T16:53:50",
   "generator": "openai"
 }
