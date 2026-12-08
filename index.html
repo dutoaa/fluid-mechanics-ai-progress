@@ -22,7 +22,7 @@
     <header>
       <div>
         <h1>AI Fluid Mechanics Research Papers - Daily Top 20</h1>
-        <p class="sub">Collected 2026-12-07. Ranked from recent arXiv AI Fluid Mechanics papers, with OpenAI infographic summaries where credentials are available.</p>
+        <p class="sub">Collected 2026-12-08. Ranked from recent arXiv AI Fluid Mechanics papers, with OpenAI infographic summaries where credentials are available.</p>
       </div>
       <nav class="actions">
         <a href="papers.json">Data JSON</a>
@@ -31,7 +31,83 @@
     </header>
     <section class="grid">
       <article class="paper">
-        <div class="meta"><span>CFD Surrogates</span><span>arXiv</span><strong>68</strong></div>
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>83</strong></div>
+        <p class="date">2026-12-06</p>
+        <h2>Geometry-Conditioned Anchored-Branched Transformers for Multi-Field Pipe-Flow Surrogate Modeling</h2>
+        <p class="authors">Yi Zhang, Fuzhao Ou, Dan Xiang, Xiyue Zheng, Mengwen Mao, Zhuoyuan Zhou</p>
+        <p class="abstract">Industrial pipe-flow archives contain reusable computational fluid dynamics (CFD) results but often lack a consistent representation for spatial surrogate learning. We develop a pipe-adapted Anchored-Branched Universal Physics Transformer (AB-UPT) workflow that converts saved SOLIDWORKS results into approximate boundary point clouds and masked surface-volume labels. Of 632 base-field cases, 631 support the multi-field experiment, with 527/52/52 training/validation/test cases and 20 output channels. A frozen pressure-velocity dual expert supplies features to condition-aware additional heads. An enhanced variant adds anchor-based, Transolver-inspired slice attention and GNOT-inspired geometric experts. Field-wise fusion weights are selected using validation cases and sealed before test evaluation. Six of the 15 additional fields outperform both constituent models, two tie the better model, and seven remain worse than the better constituent. Fusion attains pooled test R2 values of 0.974 for density, 0.867 for wall distance, and 0.698 for turbulent viscosity. The inherited near-wall/volume pressure scores remain 0.809/0.866, whereas Y velocity remains weak at 0.254. Negative scores for shear stress Z and friction coefficient, sparse wall labels, and substantial case-level density errors limit engineering applicability. The study establishes a reproducible archive-to-multi-field workflow, not a verified CFD replacement or unseen-geometry generalization. A fresh grouped hold-out and separate module ablations remain necessary. A subsequent 869-case joint-data extension is documented separately: its all-trainable baseline was interrupted after six completed epochs and has no final test evaluation.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.09377v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.09377v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Geometry-conditioned AB-UPT enables multi-field pipe-flow prediction from archived CFD results, but field-wise fusion beats both constituent models on only 6 of 15 additional fields.</p>
+          <p><b>Engineering relevance:</b> The workflow supports reuse of industrial CFD archives for surrogate modeling, but is not a verified CFD replacement or evidence of unseen-geometry generalization.</p>
+          <ul><li>Convert saved SOLIDWORKS results into approximate boundary point clouds and masked surface–volume labels.</li><li>Condition additional prediction heads on features from a frozen pressure–velocity dual expert.</li><li>Add anchor-based slice attention and geometric experts, then select field-wise fusion weights on validation data before test evaluation.</li></ul>
+          <p><b>Evidence signal:</b> Across 631 cases split 527/52/52 for training/validation/test with 20 output channels, fusion achieves pooled test R² of 0.974 for density, 0.867 for wall distance, and 0.698 for turbulent viscosity.</p>
+          <p><b>Watch item:</b> Negative shear-stress-Z and friction-coefficient scores, sparse wall labels, and substantial case-level density errors warrant a fresh grouped hold-out and separate module ablations before engineering use.</p>
+          <div class="tags"><span>#AIFluidMechanics</span> <span>#CFDSurrogates</span> <span>#PipeFlow</span> <span>#GeometryConditionedTransformers</span> <span>#MultiFieldLearning</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>74</strong></div>
+        <p class="date">2026-12-07</p>
+        <h2>Kolmogorov-Arnold networks for RANS turbulence modeling: A posteriori training for closed-form corrections</h2>
+        <p class="authors">Kherlen Jigjid, Nguyen Anh Khoa Doan, Richard P. Dwight</p>
+        <p class="abstract">Data-driven corrections to Reynolds-Averaged Navier-Stokes (RANS) turbulence models can be trained $\textit{a posteriori}$ using adjoint gradients, but this approach has largely been limited to black-box models such as Neural Networks (NNs). We propose a framework that combines $\textit{a posteriori}$ training of a Kolmogorov-Arnold Network (KAN) with subsequent compression and symbolic extraction to obtain a closed-form turbulence correction. The framework is applied to the Turbulent Kinetic Energy (TKE) production term in the $k$-$ω$ Shear Stress Transport (SST) model, using only two flow invariants as inputs. The KAN is trained on one parameterized periodic hill geometry and evaluated on four others with unseen hill steepness, all at $Re = 5600$. It improves the baseline velocity and TKE predictions, despite being trained using only velocity-gradient features, and performs comparably to an NN trained with the same adjoint-based procedure. The resulting symbolic model consists of three univariate functions with 11 coefficients and produces practically identical flow predictions to the original KAN, including on unseen geometries. Both models improve upon the baseline for most geometries, although their accuracy deteriorates on the steepest hill. These results demonstrate that parsimonious symbolic corrections to turbulence models can be discovered through $\textit{a posteriori}$ training of a KAN using adjoint gradients.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.10832v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.10832v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Adjoint-trained Kolmogorov-Arnold networks can yield compact, closed-form RANS turbulence corrections that preserve the original network’s flow predictions.</p>
+          <p><b>Engineering relevance:</b> Symbolic corrections offer an interpretable way to improve RANS velocity and turbulent kinetic energy predictions without retaining a black-box network.</p>
+          <ul><li>Train a KAN a posteriori using adjoint gradients and two flow invariants.</li><li>Correct the turbulent kinetic energy production term in the k–ω SST model.</li><li>Compress the KAN into three univariate functions with 11 coefficients.</li></ul>
+          <p><b>Evidence signal:</b> Trained on one periodic-hill geometry and tested on four unseen hill steepnesses at Re = 5600, the KAN performed comparably to an adjoint-trained neural network, while its symbolic version produced practically identical flow predictions.</p>
+          <p><b>Watch item:</b> Accuracy deteriorated on the steepest hill, and generalization beyond periodic hills at Re = 5600 remains unestablished.</p>
+          <div class="tags"><span>#AIFluidMechanics</span> <span>#TurbulenceModeling</span> <span>#KolmogorovArnoldNetworks</span> <span>#AdjointOptimization</span> <span>#ScientificMachineLearning</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>73</strong></div>
+        <p class="date">2026-12-06</p>
+        <h2>Improving an Explicit Algebraic Reynolds Stress Model (EARSM)Using Physics Informed Neural Network (PINN) and Neural Network (NN)</h2>
+        <p class="authors">Lars Davidson</p>
+        <p class="abstract">Neural Network (NN) is used to improve an Explicit Algebraic Reynolds Stress Model (EARSM.The under-lying eddy-viscosity model is the $k-ω$-PINN-NN model which is an improved $k-ω$ model based on PINN and NN where $k$ and $ω$ denote turbulent kinetic energy and its specific dissipation. The NN model for the EARSM in the present study is trained in channel flow at the friction Reynolds number $Re_τ= 10\, 000$. The Pytorch package in Python is used. The two input parameters to the NN model are the total shear stress, $τ_{tot}$, and the turbulent viscosity, $ν_t$, normalized by the friction velocity, $u_τ$, and the distance to the nearest wall. The Reynolds stresses computed by the NN model in the CFD code are then used in the momentum equations and the production term in the $k$ and $ω$ equations. The new EARSM-PINN-NN model is used for predicting channel flow at $Re_τ= 550, 5\, 200$ and $10\, 000$ and flat-plate boundary layer at $2\, 500 \le Re_θ\le 4\, 500$ as well as the two-dimensional hill. The EARSM-PINN-NN is shown to give excellent agreement with DNS and experiment, much better than the Low-Re EARSM model. All Python PINN and NN scripts as well as the Python CFD code can be downloaded.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.09591v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.09591v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> A neural-network-enhanced EARSM built on a PINN/NN-improved k–ω model reports substantially better agreement with DNS and experiments than the Low-Re EARSM baseline.</p>
+          <p><b>Engineering relevance:</b> The approach could improve Reynolds-stress predictions in wall-bounded and separated-flow CFD simulations.</p>
+          <ul><li>Train the EARSM neural network in PyTorch on channel flow at Reτ = 10,000.</li><li>Use total shear stress and turbulent viscosity as inputs, normalized using friction velocity and nearest-wall distance.</li><li>Feed predicted Reynolds stresses into the CFD momentum equations and turbulence-production terms.</li></ul>
+          <p><b>Evidence signal:</b> Evaluations cover channel flows at Reτ = 550, 5,200 and 10,000, flat-plate boundary layers at Reθ = 2,500–4,500, and a two-dimensional hill, with reported excellent agreement with DNS and experiments.</p>
+          <p><b>Watch item:</b> Generalization beyond the evaluated flows remains unestablished, and the abstract provides no quantitative error or computational-cost metrics.</p>
+          <div class="tags"><span>#AIFluidMechanics</span> <span>#TurbulenceModeling</span> <span>#ReynoldsStress</span> <span>#PhysicsInformedML</span> <span>#CFD</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>68</strong></div>
+        <p class="date">2026-12-06</p>
+        <h2>Imbibition-driven ring formation: colloidal droplets on a permeable porous sheet</h2>
+        <p class="authors">Kenta Ishimoto</p>
+        <p class="abstract">We numerically and theoretically investigate the fluid dynamics of a drop of colloidal suspension imbibing into a permeable porous sheet such as paper. Motivated by recent experimental reports, we study a strong imbibition regime, focusing on ring-like deposit pattern formation, which is distinct from the well-known evaporation-driven coffee ring effect. Using thin-film theory for a droplet and the two-dimensional Richards equation for the porous sheet, we consider a mathematical model, where the water flows in the droplet and in the porous sheet are mechanically coupled. We then find that the fluid flow only penetrates into the porous sheet from a narrow injection layer near the contact line and the associated outward flow is generated inside the droplet, transporting the colloidal particles to form a ring pattern of deposit near the contact line. In addition to numerical simulations, we perform two matched asymptotic analyses: a boundary layer inside the contact line and a self-similar profile of saturation outside the contact line. Our asymptotic theories agree well with the full simulation results, confirming that the imbibition-driven ring formation is a robust fluid phenomenon. We also perform a table-top experiment to demonstrate the validity of the model and theory, using calligraphy ink and washi paper. Our findings provide a fluid mechanical foundation for droplet imbibition into a porous sheet, which will be useful in designing paper-based microfluidic devices.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.10033v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.10033v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Strong imbibition draws liquid into a porous sheet through a narrow zone near the droplet contact line, driving outward colloid transport and ring deposition without relying on evaporation.</p>
+          <p><b>Engineering relevance:</b> Understanding this mechanism can guide control of liquid uptake and particle deposition in paper-based microfluidic devices.</p>
+          <ul><li>Mechanically couple thin-film droplet flow with the two-dimensional Richards equation for the porous sheet.</li><li>Simulate imbibition-driven flow and particle transport.</li><li>Develop matched asymptotic descriptions near and outside the contact line.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports good agreement between asymptotic theories and full simulations, plus a tabletop demonstration using calligraphy ink and washi paper.</p>
+          <p><b>Watch item:</b> The study focuses on strong imbibition; applicability to other uptake regimes or porous materials requires further validation.</p>
+          <div class="tags"><span>#FluidMechanics</span> <span>#Imbibition</span> <span>#PorousMedia</span> <span>#ColloidalTransport</span> <span>#PaperMicrofluidics</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>CFD Surrogates</span><span>arXiv</span><strong>63</strong></div>
         <p class="date">2026-12-03</p>
         <h2>Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime</h2>
         <p class="authors">Megala Anandan</p>
@@ -39,37 +115,94 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.06590v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.06590v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> An asymptotic-preserving PINN builds low-Mach structure into its architecture, allowing one trained model to serve multiple Mach numbers without the deterioration seen in vanilla compressible PINNs.</p>
-          <p><b>Engineering relevance:</b> The approach offers accurate weakly compressible flow surrogates across Mach numbers while enforcing the leading-order incompressibility constraint.</p>
-          <ul><li>Expand density and velocity into leading-order fields and ε² corrections.</li><li>Apply an exact discrete Leray projection to leading-order velocity and spectral elliptic solves to constrained corrections.</li><li>Learn only the solenoidal velocity correction using a derived vorticity closure.</li></ul>
-          <p><b>Evidence signal:</b> Taylor–Green tests achieved velocity errors below 2% across ε = 10⁻³–10⁻¹; with four reference snapshots per Mach number, Kelvin–Helmholtz interpolation errors were up to 3× smaller than vanilla PINNs and 2–6× smaller than a data-only network.</p>
-          <p><b>Watch item:</b> Residual-only training failed to reproduce Kelvin–Helmholtz roll-up, and no tested method reliably extrapolated beyond the final reference snapshot.</p>
+          <p><b>Key insight:</b> An asymptotic-preserving PINN separates low-Mach flow components so one trained network serves multiple Mach numbers without the deterioration seen in vanilla compressible PINNs.</p>
+          <p><b>Engineering relevance:</b> The approach offers a reusable neural surrogate for weakly compressible flows while enforcing the leading-order incompressibility constraint.</p>
+          <ul><li>Expand density and velocity into leading-order fields and Mach-squared corrections.</li><li>Apply an exact discrete Leray projection to the leading velocity and spectral elliptic solves to constrained correction fields.</li><li>Learn only the solenoidal velocity correction using a derived vorticity closure.</li></ul>
+          <p><b>Evidence signal:</b> Taylor–Green tests achieved velocity errors below 2% across Mach numbers 0.001–0.1; with four reference snapshots per Mach number, Kelvin–Helmholtz interpolation errors were up to 3× smaller than equally supervised vanilla PINNs.</p>
+          <p><b>Watch item:</b> Residual-only training did not reproduce Kelvin–Helmholtz roll-up, and no tested method extrapolated reliably beyond the last reference snapshot.</p>
           <div class="tags"><span>#PhysicsInformedNeuralNetworks</span> <span>#AsymptoticPreserving</span> <span>#LowMachFlows</span> <span>#CFDSurrogates</span> <span>#ScientificMachineLearning</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>CFD Surrogates</span><span>arXiv</span><strong>67</strong></div>
-        <p class="date">2026-12-01</p>
-        <h2>A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics</h2>
-        <p class="authors">Hassaan Idrees, Mazhar Shehzad, Nemo Malhomme, Muhammad Sajid, Andrea Mola, Marco Paggi</p>
-        <p class="abstract">Predicting vortex shedding from bluff bodies across different operating conditions remains computationally expensive. Reduced Order Models (ROMs) and Physics-Informed Neural Networks (PINNs) offer faster alternatives, but their parametric accuracy and extrapolation behaviour are rarely assessed under identical conditions. Here we compare a Full Order Model (FOM), a ROM and a hybrid PINN in two-dimensional simulations of flow past a circular cylinder. Both surrogate models were trained at six Reynolds numbers, $\mathit{Re} = 200$--$250$, and tested at multiple unseen Reynold numbers both inside and outside this training range. The results indicate that inside the training interval, both models achieve comparable accuracy and accurate flow field construction, while for prediction outside the training range, ROM showed increased accuracy. However, in terms of flow field predictions, PINNs attained higher accuracy for the cross-stream velocity component, while ROM did so for the pressure and vorticity reconstruction. In terms of computational cost, once trained, the PINN was about 2000x faster than the FOM and the ROM about 26x faster, but PINN training took eight times longer than ROM construction. The PINN therefore becomes the more economical choice beyond roughly 65 queries, while the ROM can be preferable for fewer. However, for the tested scale-up model, these values decreased further, and the break-even point was only 8 for the PINN and 3 for the ROM, which shows that these methods can be used extensively for larger problems.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.01432v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.01432v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>61</strong></div>
+        <p class="date">2026-12-04</p>
+        <h2>Toward turbulence closure without Reynolds decomposition: momentum transport by vortical disturbances in plane Couette flow</h2>
+        <p class="authors">Tsung-Chow Su</p>
+        <p class="abstract">We introduce a formulation that seeks an exact reduction of the instantaneous Navier-Stokes equations to ordinary differential equations for time-dependent vortex strengths and geometry. Exactness requires the reconstructed velocity and pressure to satisfy momentum balance throughout the flow. We examine the transport associated with these structures in plane Couette calculations. Four hairpin-shaped elements and a wavy spanwise tube initialize a divergence-free velocity field between plates of separation H and relative speed U. The unsteady Navier-Stokes equations advance the velocity coefficients. Plane and time averaging of the resulting instantaneous momentum flux supplies the transport term in the mean balance. At Re = (U H)/nu = 3000, where nu is the kinematic viscosity, adding the spanwise tube increases the early downward flux at midgap by 7.0 percent or 11.6 percent relative to the hairpin array alone, depending on placement. Over a finite interval, flux and mean acceleration reconstruct the directly averaged velocity profile to within 0.00095 percent of U in root-mean-square difference. Independent comparison with direct numerical simulation gives late mean-profile errors of 0.85 to 1.28 percent of U for the two placements, with signed two-wall shear errors of -2.8 percent and +5.0 percent at 90 degrees and 270 degrees, respectively. At Re = 10,000, the finer-grid mean-profile errors are 1.49 to 1.77 percent of U, and shear is 6.7 to 9.7 percent below an interpolated reference. These calculations connect the initial structure geometry to measurable momentum transport. Prediction of drag remains sensitive to resolution and averaging time.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.07947v2" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.07947v2" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> For cylinder-wake prediction, ROM offered better extrapolation accuracy, while the hybrid PINN delivered much faster inference at the cost of longer training.</p>
-          <p><b>Engineering relevance:</b> Surrogate selection should reflect query volume, flow quantity of interest, and operating range rather than inference speed alone.</p>
-          <ul><li>Compare full-order CFD, a ROM, and a hybrid PINN for two-dimensional flow past a circular cylinder.</li><li>Train both surrogates at six Reynolds numbers spanning Re = 200–250.</li><li>Evaluate unseen Reynolds numbers inside and outside the training range, including accuracy and computational cost.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports comparable in-range accuracy, roughly 2000× PINN and 26× ROM inference speedups over full-order CFD, and eightfold longer PINN training than ROM construction.</p>
-          <p><b>Watch item:</b> Results concern a two-dimensional cylinder wake; extrapolation accuracy and cost break-even points should be reassessed for other geometries, flow regimes, and computational scales.</p>
-          <div class="tags"><span>#FluidMechanics</span> <span>#CFD</span> <span>#ReducedOrderModeling</span> <span>#PhysicsInformedNeuralNetworks</span> <span>#ScientificMachineLearning</span></div>
+          <p><b>Key insight:</b> Vortical disturbances connect initial flow geometry to momentum transport in plane Couette flow, supporting a route toward turbulence closure without Reynolds decomposition.</p>
+          <p><b>Engineering relevance:</b> Structure-based momentum transport could inform reduced-order wall-flow models, but reliable drag prediction requires further resolution and averaging checks.</p>
+          <ul><li>Initialize divergence-free flow with four hairpin-shaped elements and a wavy spanwise vortex tube.</li><li>Advance velocity coefficients using the unsteady Navier–Stokes equations.</li><li>Plane- and time-average instantaneous momentum flux to evaluate mean-flow transport.</li></ul>
+          <p><b>Evidence signal:</b> At Re = 3000, adding the tube increased early midgap downward flux by 7.0–11.6%, while late mean-profile errors against DNS were 0.85–1.28% of U.</p>
+          <p><b>Watch item:</b> Exact reduction remains a goal requiring momentum balance throughout the flow; drag estimates remain sensitive to resolution and averaging time.</p>
+          <div class="tags"><span>#Turbulence</span> <span>#FluidMechanics</span> <span>#PlaneCouetteFlow</span> <span>#VortexDynamics</span> <span>#ReducedOrderModeling</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>61</strong></div>
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>58</strong></div>
+        <p class="date">2026-12-05</p>
+        <h2>Recent AI Constructions of Navier--Stokes Singularities Viewed in the Light of Classical Vortex Dynamics</h2>
+        <p class="authors">Paul K. Newton, John D. Gibbon, Katepalli Sreenivasan</p>
+        <p class="abstract">The recent OpenAI construction of finite-time singular behavior for the three-dimensional incompressible Navier--Stokes equations with smooth external forcing and finite kinetic energy raises fundamental questions about the mechanisms of singularity formation. We develop a fluid-mechanical interpretation of this construction in the context of classical vortex dynamics, tracing the progression from the Burgers vortex through dynamically stretched vortices and singular strain in idealized infinite-energy flows. This progression highlights the challenge of embedding singular dynamics within a globally finite-energy flow. We examine three distinctive features: (i) anisotropic concentration of an axisymmetric core; (ii) unbounded velocity accompanied by sufficiently rapid spatial contraction to maintain finite kinetic energy; and (iii) non-axisymmetric oscillations whose quadratic correlations transport momentum in an active annular region. Elementary, exactly incompressible model flows illustrate these mechanisms and the corrections needed to maintain smooth external forcing. We interpret the OpenAI construction as an inverse problem in which velocity and forcing are engineered together, and contrast it with the recently announced unforced construction of Alpöge and Buckmaster, which employs computer-assisted methods and discrete self-similarity to claim finite-time blow-up from smooth initial data. We discuss the possible implications of these developments for turbulence and consider whether simpler, more physically transparent mechanisms of singularity formation might exist.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.09131v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.09131v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> The paper interprets recent AI-designed Navier–Stokes singularities through classical vortex dynamics, linking anisotropic concentration, rapid spatial contraction, and oscillatory momentum transport.</p>
+          <p><b>Engineering relevance:</b> These mechanisms may inform how computational fluid dynamics models diagnose extreme flow intensification while distinguishing engineered singularities from physically realizable turbulence.</p>
+          <ul><li>Trace vortex stretching from the Burgers vortex to idealized singular-strain flows.</li><li>Use exactly incompressible model flows to illustrate concentration and oscillatory momentum transport.</li><li>Interpret the AI construction as jointly engineering velocity and smooth forcing, contrasting it with an announced unforced construction.</li></ul>
+          <p><b>Evidence signal:</b> The abstract describes analytical model flows and comparisons of singularity constructions, but reports no experimental data or quantitative validation benchmarks.</p>
+          <p><b>Watch item:</b> The AI construction uses engineered external forcing; its relevance to unforced turbulence and physically realizable flows remains uncertain.</p>
+          <div class="tags"><span>#AIForScience</span> <span>#FluidMechanics</span> <span>#NavierStokes</span> <span>#VortexDynamics</span> <span>#Turbulence</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>58</strong></div>
+        <p class="date">2026-12-04</p>
+        <h2>Interfacial-like instabilities in plane Poiseuille flow of dilute wormlike micelle solutions with a reentrant flow curve</h2>
+        <p class="authors">Richard J. Hommel, Michael D. Graham</p>
+        <p class="abstract">In this work, we use computational fluid dynamics simulations to investigate flow instabilities in plane Poiseuille flow of dilute wormlike micelle solutions. Using the reformulated reactive rod model (RRM-R) (Hommel, R. J. &amp; Graham, M. D., J Non-Newton Fluid Mech 295, 104606 (2021)), which treats micelles as rigid Brownian rods that undergo reversible scission and fusion in flow, we study the development and behavior of interfacial flow instabilities. We focus on solutions that exhibit a reentrant constitutive curve, in which there exists some region where the shear stress is a multivalued function of shear rate, and show that the spatial dependence of the shear stress in plane Poiseuille flow permits solutions that can &#x27;jump&#x27; between stable branches of the constitutive curve. This phenomenon leads to development of nonequilibrium &#x27;interfaces&#x27; separating regions of highly elongated, anisotropically-oriented micelles and regions of near-equilibrium length, isotropic micelles. These distinct regions strongly resemble three-layer viscosity-stratified flows, as does the resulting interfacial instability. We find that these interfaces are destabilized by viscosity mismatch and a jump in normal stresses across the interfaces, giving rise to structures that resemble &#x27;fingers&#x27; of elongated micelles. The instability structures show both short- and long-wave forms, where the long-wave forms comprise mushroom patterns resembling those seen in core-annular channel flow of Newtonian fluids. Finally, we find that the initial instability is 2D in nature and that 3D variations arise as secondary effects.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.08278v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.08278v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> A reentrant flow curve allows dilute wormlike micelle channel flows to form distinct micellar layers whose interfaces destabilize into fingers and mushroom-like patterns.</p>
+          <p><b>Engineering relevance:</b> These instabilities may affect flow uniformity and pressure–flow behavior when transporting dilute wormlike micelle solutions through channels.</p>
+          <ul><li>Simulate plane Poiseuille flow using computational fluid dynamics.</li><li>Model micelles with RRM-R as Brownian rods undergoing reversible scission and fusion.</li><li>Examine branch-switching interfaces and their two- and three-dimensional instability dynamics.</li></ul>
+          <p><b>Evidence signal:</b> Simulations show short- and long-wave interfacial structures driven by viscosity mismatch and normal-stress jumps, with initially 2D instabilities followed by secondary 3D variations.</p>
+          <p><b>Watch item:</b> The abstract reports computational findings for reentrant-flow-curve solutions but provides no experimental validation or quantitative instability thresholds.</p>
+          <div class="tags"><span>#FluidMechanics</span> <span>#WormlikeMicelles</span> <span>#NonNewtonianFlow</span> <span>#InterfacialInstability</span> <span>#ComputationalRheology</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>57</strong></div>
+        <p class="date">2026-12-05</p>
+        <h2>Quantum-inspired symbolic regression of flapping-foil thrust</h2>
+        <p class="authors">Khemraj Shukla, George Em Karniadakis</p>
+        <p class="abstract">We seek a universal formula for the mean thrust of a heaving and pitching foil that holds for data from many laboratories. Symbolic regression (SR) returns a different approximate formula on every run, cannot impose physical constraints and does not recognize exact constants. We present a framework in which SR only proposes the ingredients of a law, a quantum-inspired evolutionary algorithm (QIEA) selects the terms under a cross-laboratory score and physical constraints, and a quadratic unconstrained binary optimization (QUBO) fixes the constants exactly. The data are 1,776 mean-thrust values from eleven studies of incompressible flow ($Re=500$-$4\times10^4$). Starting from Garrick&#x27;s potential-flow thrust, verified with a vortex-lattice code, the framework builds a hierarchy of laws that adds viscous losses, dynamic stall and a Strouhal-number term. On designed data, QIEA and QUBO recover the formulas of Garrick and Gordillo exactly, whereas SR alone does not. On the literature data, QIEA finds a law within one standard error of the exhaustive optimum in 20 of 20 runs while evaluating 0.27% of the candidates. The one-constant law $C_T=s\,C_T^G-C_{D0}-2\langle\sin^2θ\rangle$ with $s=0.75$ is the most robust on three blind data sets. Two-dimensional Navier-Stokes simulations with Nektar++, changing one parameter at a time, confirm $s=0.72\pm0.03$, and each term selected by QIEA improves the prediction, with $R^2$ rising from 0.81 to 0.91 and 0.975. The simulations also show that $s$ grows with the Reynolds number, from 0.44 at $Re=500$ to 0.83 at $Re=32,000$, which confirms the discovered viscous factor $g(α_e,Re)$. Three-dimensional simulations at $Re=32,000$ show that for spans of one and four chords the mean thrust differs from the two-dimensional value by less than 0.4%.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.09171v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.09171v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Combining symbolic regression with quantum-inspired term selection and QUBO constant recovery yields a compact, physically constrained law for mean flapping-foil thrust.</p>
+          <p><b>Engineering relevance:</b> The resulting thrust law could support rapid performance estimates for flapping-foil propulsion across varied operating conditions.</p>
+          <ul><li>Use symbolic regression to propose terms extending Garrick’s potential-flow thrust model.</li><li>Select terms with a quantum-inspired evolutionary algorithm using cross-laboratory scoring and physical constraints.</li><li>Recover exact constants with quadratic unconstrained binary optimization and validate against independent data and simulations.</li></ul>
+          <p><b>Evidence signal:</b> Across 1,776 measurements from 11 studies, term selection reached within one standard error of the exhaustive optimum in 20/20 runs while evaluating 0.27% of candidates; the one-constant law was most robust on three blind datasets.</p>
+          <p><b>Watch item:</b> The fitted thrust scale varies with Reynolds number, so the robust constant value of 0.75 should not be assumed universal outside the tested conditions.</p>
+          <div class="tags"><span>#AIFluidMechanics</span> <span>#SymbolicRegression</span> <span>#QuantumInspiredOptimization</span> <span>#FlappingFoil</span> <span>#ScientificMachineLearning</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>56</strong></div>
         <p class="date">2026-12-02</p>
         <h2>Numerical benchmarking of the sloshing regimes found in a horizontal cylindrical tank under lateral excitation</h2>
         <p class="authors">Pavan Kumar Kirar, Gioele Ruffini, Ignacio Sánchez-Ojeda, Maxwell Bischof, Mohamad Amin Ghazi, Leo Gonzalez</p>
@@ -77,37 +210,113 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.04673v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.04673v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Six CFD formulations reproduce lateral sloshing forces well away from natural frequencies, but predictions diverge more near resonance and during violent free-surface motion.</p>
-          <p><b>Engineering relevance:</b> The benchmark informs simulation choices for slosh-load assessment in horizontal cylindrical transport and storage tanks, including those relevant to clean fuels.</p>
-          <ul><li>Compare four finite-volume Volume-of-Fluid formulations and two Smoothed Particle Hydrodynamics formulations.</li><li>Model a laterally excited, partially water-filled horizontal cylinder across fill levels and frequencies spanning the first two natural slosh modes.</li><li>Evaluate forces, force spectra, peak surface elevation, liquid centre-of-mass displacement, and free-surface snapshots.</li></ul>
-          <p><b>Evidence signal:</b> Against experimental measurements, lateral forces agree well away from resonance; peak surface elevations show greater dispersion, while centre-of-mass predictions agree more closely with one another.</p>
-          <p><b>Watch item:</b> The benchmark uses water rather than cryogenic fuel, and simulated interfaces remain overly intact during impacts and splashing.</p>
+          <p><b>Key insight:</b> Six CFD formulations reproduce lateral sloshing forces well away from resonance, but predictions diverge more near the first two natural frequencies and during violent free-surface motion.</p>
+          <p><b>Engineering relevance:</b> The benchmark informs simulation choices for horizontal cylindrical liquid-storage and transport tanks, with relevance to clean-fuel systems such as liquid hydrogen.</p>
+          <ul><li>Compare four finite-volume Volume-of-Fluid formulations and two Smoothed Particle Hydrodynamics formulations.</li><li>Simulate a laterally excited, partially water-filled horizontal cylindrical tank across fill levels and excitation frequencies.</li><li>Assess lateral force, force spectra, peak free-surface elevation, liquid centre-of-mass displacement, and interface snapshots.</li></ul>
+          <p><b>Evidence signal:</b> Comparison with a Universidad Politécnica de Madrid experimental campaign shows greater prediction spread for local free-surface elevation than for integral force, while centre-of-mass predictions agree more closely with one another.</p>
+          <p><b>Watch item:</b> During impacts and splashing, simulated interfaces remain more intact than observed experimentally; the water benchmark does not directly validate liquid-hydrogen behaviour.</p>
           <div class="tags"><span>#Sloshing</span> <span>#CFD</span> <span>#VolumeOfFluid</span> <span>#SPH</span> <span>#TankDynamics</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>58</strong></div>
-        <p class="date">2026-12-04</p>
-        <h2>Toward turbulence closure without Reynolds decomposition: momentum transport by vortical disturbances in plane Couette flow</h2>
-        <p class="authors">Tsung-Chow Su</p>
-        <p class="abstract">Can a velocity field built from vortical elements reproduce the mean profile and drag of turbulent plane Couette flow? The plates have separation H and relative speed U. With fluid kinematic viscosity nu, the Reynolds number is Re = (U H)/nu. Four hairpin-shaped elements and a wavy spanwise tube form a divergence-free disturbance with adjustable strengths and geometry. For each initial arrangement, the unsteady incompressible Navier-Stokes equations advance the three-dimensional velocity subject to the plate velocities. Averaging the instantaneous momentum flux closes the resolved mean streamwise momentum balance without a Reynolds decomposition or a turbulence model. At Re = 3000, the late mean profiles for two tube placements differ from direct numerical simulation by 0.85 to 1.28 percent of U in root-mean-square error. The signed two-wall shear errors are -2.8 percent at 90 degrees and +5.0 percent at 270 degrees. Shear is 0.6 percent below the matched benchmark at 4000, 1.3 to 2.4 percent below a nearby 5200 benchmark at 5000, and 3.0 to 3.4 percent below the matched benchmark at 6000. At 6000 the profile error is 1.08 to 1.24 percent of U. At Re = 10,000 the finer-grid profile errors are 1.49 to 1.77 percent of U, while shear remains 6.7 to 9.7 percent below a reference interpolated between simulations at 8600 and 12,800. These comparisons target fully developed turbulence. At 1500, one initial placement loses disturbance energy over the observation window, motivating a separate transition study. Finite spatial and temporal resolution and limited averaging time constrain the accuracy of the drag estimates.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.07947v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.07947v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>55</strong></div>
+        <p class="date">2026-12-06</p>
+        <h2>Energy conservation and wave-decay transfers in an Eulerian-Doppler wave-current model</h2>
+        <p class="authors">Guoqiang Liu, James C. McWilliams, Maryam R. Al Shehhi</p>
+        <p class="abstract">We consider the barotropic wave-current equations in which the Eulerian current $\mathbf{u}$ evolves in Craik-Leibovich vortex-force form and the wave-action equation uses the same current in its Doppler shift. The wave frequency is then $ω_0 = σ+ \mathbf{k} \cdot \mathbf{u}$, where $σ$ is the intrinsic frequency and $\mathbf{k}$ is the wavevector. For this chosen model we establish two results. First, in the absence of wave decay the model has an exact local energy conservation law. Its energy density is the sum of the Eulerian current energy, the intrinsic wave energy, and the interaction energy $I_E = \mathbf{u} \cdot \mathbf{p}$, where $\mathbf{p}$ is the wave pseudomomentum. Second, when wave decay transfers all of the lost pseudomomentum locally to the current, energy conservation determines where the lost wave energy goes. Per unit of lost wave action, the unresolved motions receive $σ- \mathbf{k} \cdot \mathbf{s}$, not the full intrinsic energy $σ$. Here $\mathbf{s} = \mathbf{p}/D$ is the depth-mean Stokes drift and $D$ is the water depth. The interaction energy links the two results. It adds the Doppler shift $\mathbf{k} \cdot \mathbf{u}$ to the wave energy, and it makes the power of a force $\mathbf{F}$ on the current equal to $\mathbf{v} \cdot \mathbf{F}$, where $\mathbf{v} = \mathbf{u} + \mathbf{s}$ is the Lagrangian current. Exact barotropic solutions, wave-driven inertial oscillations, and leading-order planar-beach balances illustrate the transfers.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.09523v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.09523v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A velocity field initialized with a few vortical elements can reproduce turbulent plane Couette mean profiles and drag without Reynolds decomposition or a turbulence model.</p>
-          <p><b>Engineering relevance:</b> The approach offers a physics-based route to estimating wall-driven momentum transport, though accurate drag prediction still requires careful numerical resolution and averaging.</p>
-          <ul><li>Construct a divergence-free disturbance from four hairpin-shaped elements and one wavy spanwise tube.</li><li>Evolve the three-dimensional incompressible Navier–Stokes equations with prescribed plate velocities.</li><li>Average instantaneous momentum flux to close the resolved mean streamwise momentum balance.</li></ul>
-          <p><b>Evidence signal:</b> At Re = 3000, mean-profile RMS errors versus DNS were 0.85–1.28% of plate relative speed; at Re = 10,000, finer-grid errors were 1.49–1.77%, while wall shear remained 6.7–9.7% below an interpolated reference.</p>
-          <p><b>Watch item:</b> Finite spatial and temporal resolution and limited averaging constrain drag accuracy; disturbance decay at Re = 1500 also leaves transition behavior unresolved.</p>
-          <div class="tags"><span>#Turbulence</span> <span>#FluidMechanics</span> <span>#PlaneCouetteFlow</span> <span>#VortexDynamics</span> <span>#ComputationalFluidDynamics</span></div>
+          <p><b>Key insight:</b> Including interaction energy u·p yields exact energy conservation without wave decay and assigns σ − k·s, rather than σ, to unresolved motions per unit of wave action lost during decay.</p>
+          <p><b>Engineering relevance:</b> Wave–current solvers can use this energy accounting to make wave-decay forcing and unresolved-energy inputs consistent.</p>
+          <ul><li>Couple Craik–Leibovich current dynamics with wave action using the same Eulerian current in the Doppler shift.</li><li>Derive local conservation for current, intrinsic wave, and interaction energies.</li><li>Determine decay-energy transfers assuming all lost wave pseudomomentum transfers locally to the current.</li></ul>
+          <p><b>Evidence signal:</b> Exact barotropic solutions, wave-driven inertial oscillations, and leading-order planar-beach balances illustrate the transfers; the abstract reports no observational validation.</p>
+          <p><b>Watch item:</b> The decay-energy partition assumes complete local transfer of lost wave pseudomomentum to the current within the chosen barotropic model.</p>
+          <div class="tags"><span>#WaveCurrentInteraction</span> <span>#EnergyConservation</span> <span>#ComputationalFluidDynamics</span> <span>#OceanModeling</span> <span>#Turbulence</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>58</strong></div>
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>55</strong></div>
+        <p class="date">2026-12-06</p>
+        <h2>An elliptic-blending Reynolds-stress model with a regular wall-vanishing scale variable</h2>
+        <p class="authors">Zifei Yin</p>
+        <p class="abstract">The elliptic-blending Reynolds-stress model (ε-EBRSM) captures near-wall kinematic blocking through a non-local Helmholtz equation, yet transporting ε imposes a non-zero wall condition tied to the turbulence kinetic energy, near wall coupling stiffness and a quadratic buffer-layer source. Here we formulate a regularized closure (ω0-EBRSM) that replaces ε with a regular scale variable ω0 so that all turbulence variables vanish at solid walls. Retaining the elliptic blending stress equations, an algebraic wall-distance mapping with a single parameter exponential cutoff recovers the exact viscous-sublayer dissipation limit using local kinematic viscosity. Reusing the existing elliptic-blending parameter removes the quadratic buffer-layer source while preserving the outer equilibrium behaviour and semi-local inner-wall scaling. The model is evaluated across eight canonical, separated and high-speed flows against ε-EBRSM, SSG/LRR-ω and reference data. Compared with SSG/LRR-ω, ω0-EBRSM removes near-wall grid sensitivity while retaining the near-wall stress anisotropy and three-dimensional diffuser separation topology of elliptic blending. Compared with ε-EBRSM, it improves fine-mesh iterative stability without artificial stabilization and main tains closer velocity profiles with lower skin-friction drift on cooled hypersonic walls. Its non-equilibrium scale transport also differs from ε-EBRSM, shortening separated recirculation zones, altering post-reattachment skin-friction recovery and advancing relaminarization on stabilized rotating channel walls.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.09393v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.09393v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Replacing dissipation ε with a regular wall-vanishing scale variable ω₀ improves near-wall numerical robustness while retaining elliptic-blending stress physics.</p>
+          <p><b>Engineering relevance:</b> The closure offers more robust fine-mesh turbulence simulations and reduced skin-friction drift on cooled hypersonic walls relative to ε-EBRSM.</p>
+          <ul><li>Retain elliptic-blending Reynolds-stress equations and transport ω₀ instead of ε.</li><li>Use an algebraic wall-distance mapping with an exponential cutoff to recover the exact viscous-sublayer dissipation limit.</li><li>Reuse the elliptic-blending parameter to remove the quadratic buffer-layer source while preserving outer equilibrium and semi-local inner-wall scaling.</li></ul>
+          <p><b>Evidence signal:</b> Evaluation across eight canonical, separated and high-speed flows against ε-EBRSM, SSG/LRR-ω and reference data reports improved fine-mesh stability and retained near-wall anisotropy.</p>
+          <p><b>Watch item:</b> Changed non-equilibrium scale transport alters recirculation lengths, skin-friction recovery and relaminarization, so these predictions require case-specific validation.</p>
+          <div class="tags"><span>#TurbulenceModeling</span> <span>#ReynoldsStressModel</span> <span>#EllipticBlending</span> <span>#CFD</span> <span>#HypersonicFlows</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>54</strong></div>
+        <p class="date">2026-12-07</p>
+        <h2>Spectral limitations of stiff Darcy forcing in TRT lattice Boltzmann methods and a constructive pressure-consistent remedy</h2>
+        <p class="authors">Soufiene Bettaibi</p>
+        <p class="abstract">Lattice Boltzmann simulations of flow in low-permeability porous media operate with a stiff Darcy drag, $z=ν_L/(\mathrm{Da}\,N^2)\gg1$ per time step. We analyse the linearized D2Q9 two-relaxation-time (TRT) schemes with trapezoidal drag treatment (Guo, BF, IBF) in this regime. Their homogeneous momentum factor tends to $-1$ and, independently of the relaxation times, the staggered Nyquist mode carries the opposite factor, which tends to $+1$. For a class of wavenumber-independent one-step residual corrections we prove that the Nyquist residual equals $2D_p/η$ times the homogeneous one, where $D_p$ is the long-wavelength pressure mobility: under explicit boundedness assumptions, standard pressure equilibrium and exact Darcy mobility exclude uniform geometric damping of the stiff mode within this class. We combine the exact exponential relaxation of the drag, with momentum factor $e^{-z}$, with an equilibrium pressure coefficient $η=c_s^2\,2\tanh(z/2)/z$; the resulting pressure-consistent collision restores the Darcy mobility exactly and damps both stiff branches. Its shear coefficient is derived in closed form, a conservative link transfer restores pressure continuity across permeability jumps in one-dimensional Darcy flow, and its steady wall layer under bounce-back is frozen, with a closed-form flux deficit. For the mass transported across lattice faces in aligned channels with bounce-back walls, the trapezoidal schemes are more accurate at steady state at strong stiffness, whereas in a sudden start at $z=200$ the face-flux error of Guo&#x27;s scheme oscillates between $+94\%$ and $-88\%$ and the exponential scheme reaches within two steps its steady bias, which grows with the lattice viscosity. In a pressure-driven start, the first-step face flux of the trapezoidal schemes exceeds the Darcy flux by the factor $z/2$, reduced to $\tanh(z/2)$ by the pressure-consistent equilibrium.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.11195v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.11195v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Exact exponential drag relaxation with a pressure-consistent equilibrium damps both stiff spectral branches while preserving the correct Darcy mobility.</p>
+          <p><b>Engineering relevance:</b> The remedy suppresses severe transient flux oscillations in low-permeability lattice Boltzmann simulations, but trades this benefit against steady-state wall-flux bias.</p>
+          <ul><li>Analyze homogeneous and staggered Nyquist modes of linearized D2Q9 TRT schemes with trapezoidal drag.</li><li>Establish a damping limitation for a bounded class of wavenumber-independent, one-step residual corrections.</li><li>Combine exponential drag relaxation with a modified pressure equilibrium and conservative interface link transfer.</li></ul>
+          <p><b>Evidence signal:</b> In a sudden-start test at z = 200, Guo face-flux errors oscillate between +94% and −88%, while the exponential scheme reaches its steady bias within two steps.</p>
+          <p><b>Watch item:</b> With bounce-back walls in aligned channels, trapezoidal schemes are more accurate at strong-stiffness steady state; the exponential scheme&#x27;s steady bias increases with lattice viscosity.</p>
+          <div class="tags"><span>#LatticeBoltzmann</span> <span>#PorousMedia</span> <span>#DarcyFlow</span> <span>#NumericalStability</span> <span>#ComputationalFluidDynamics</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>54</strong></div>
+        <p class="date">2026-12-05</p>
+        <h2>SuspensionNet: Inferring Hidden Concentration and Stress Fields with Physics-Informed Neural Networks</h2>
+        <p class="authors">Z. Leonardo Liu, Michael K. Davis, Hugo A. Castillo Sánchez, Xiaopo Cheng, Like Li, Rekha R. Rao</p>
+        <p class="abstract">SuspensionNet is a physics-informed neural framework for inferring hidden concentration and constitutive stress fields in suspension flows. We adopt a composite architecture with separate velocity and concentration networks jointly constrained by a modified suspension balance model. Concentration-dependent rheology and particle migration link sparse velocity observations to unobserved particle distributions; stresses are evaluated through prescribed constitutive relations. Blood flow provides the application, with hematocrit representing particle volume fraction and closures previously assessed against experimental and direct numerical results. Steady tests across two channel heights and two discharge hematocrits reconstruct concentration with relative errors of 0.30%-5.28% when local concentration is withheld. With both velocity and concentration observed, the wall-lift exponent is recovered with errors of 0.027%-0.524%. A 60-run Gaussian-noise study retains sub-percent exponent errors for noise amplitudes up to 10% of each observed field&#x27;s signal standard deviation. Transient tests include pressure-ramp startup and pulsatile driving. With initial concentration prescribed, concentration errors are 2.34% and 1.89%, respectively. The reconstructed fields also provide local viscosity and particle normal stress through the adopted closures. These results establish a computational basis for developing rheometry in miniaturized fluidic devices, where flow measurements could reveal hidden mechanical properties of complex fluids.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.08616v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.08616v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> SuspensionNet infers hidden particle concentration from sparse velocity measurements and evaluates stress through prescribed constitutive relations.</p>
+          <p><b>Engineering relevance:</b> The framework could enable miniaturized rheometry that uses flow measurements to infer complex-fluid properties.</p>
+          <ul><li>Couple separate velocity and concentration neural networks.</li><li>Enforce a modified suspension balance model with concentration-dependent rheology and particle migration.</li><li>Infer concentration fields or calibrate the wall-lift exponent, depending on available observations.</li></ul>
+          <p><b>Evidence signal:</b> Blood-flow tests report 0.30%–5.28% steady concentration errors, 2.34% and 1.89% transient concentration errors with prescribed initial concentration, and sub-percent wall-lift exponent errors in a 60-run noise study.</p>
+          <p><b>Watch item:</b> Stress estimates depend on the adopted constitutive closures; accuracy beyond the tested flow conditions remains to be established.</p>
+          <div class="tags"><span>#PhysicsInformedNeuralNetworks</span> <span>#FluidMechanics</span> <span>#SuspensionFlows</span> <span>#InverseProblems</span> <span>#Rheometry</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>53</strong></div>
+        <p class="date">2026-12-07</p>
+        <h2>A New Triple Decomposition Formula for the Viscous Dissipation Rate of Fluid Motion</h2>
+        <p class="authors">Tao Chen, Yanxu Yao</p>
+        <p class="abstract">The present study proposes a new triple decomposition formula for the viscous dissipation rate in a generic compressible Newtonian fluid. This novel result is built upon the proposed kinematic vorticity decompositions and the real Schur form of the velocity gradient tensor, in which the vorticity is decomposed into rigid rotation and spin/shear modes within a characteristic algebraic framework, extending beyond the classical single-vorticity paradigm in fluid mechanics. ... The proposed theoretical formula could be useful for studying the physical roles of coherent structures and energy dissipation mechanisms in diverse flows.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.11159v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.11159v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> A new triple decomposition expresses viscous dissipation in compressible Newtonian fluids using a framework that separates vorticity into rigid-rotation and spin/shear modes.</p>
+          <p><b>Engineering relevance:</b> The formula could help engineers interpret how coherent flow structures contribute to energy dissipation in turbulent and compressible flows.</p>
+          <ul><li>Develop kinematic decompositions of vorticity.</li><li>Use the real Schur form of the velocity gradient tensor.</li><li>Derive a triple decomposition of the viscous dissipation rate.</li></ul>
+          <p><b>Evidence signal:</b> The supplied abstract describes a theoretical result but reports no datasets, numerical benchmarks, or experimental validation.</p>
+          <p><b>Watch item:</b> Practical diagnostic value and numerical robustness require assessment in representative flow simulations.</p>
+          <div class="tags"><span>#FluidMechanics</span> <span>#Turbulence</span> <span>#ViscousDissipation</span> <span>#Vorticity</span> <span>#ComputationalScience</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>53</strong></div>
         <p class="date">2026-12-04</p>
         <h2>A mixing-length perspective on the logarithmic law of mean velocity in canonical wall-bounded turbulence</h2>
         <p class="authors">Wei-Tao Bi</p>
@@ -115,297 +324,88 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.06983v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.06983v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A multilayer mixing-length model links mesolayer scaling changes to non-monotonic log-law indicators and predicts an emerging asymptotic logarithmic region at friction Reynolds numbers of order 10^4.</p>
-          <p><b>Engineering relevance:</b> The model offers a physics-based route to improved mean-velocity predictions in canonical pipe, channel, and zero-pressure-gradient boundary-layer flows.</p>
-          <ul><li>Revisit Prandtl’s mixing-length hypothesis within Millikan’s asymptotic overlap framework.</li><li>Introduce first-order shear-stress weighting and sublinear–superlinear mesolayer scalings.</li><li>Connect near-wall, overlap, bulk, and core regions using crossover functions.</li></ul>
-          <p><b>Evidence signal:</b> Channel-flow DNS supports the proposed mesolayer structure, while comparisons with experimental and numerical datasets show improved log-law indicator predictions using Reynolds-number-independent parameters.</p>
-          <p><b>Watch item:</b> The abstract supports canonical-flow mean profiles, not demonstrated accuracy for complex geometries or pressure-gradient flows.</p>
+          <p><b>Key insight:</b> A multilayer mixing-length model links mesolayer scaling transitions to log-law indicator undulations and predicts an asymptotic logarithmic region emerging at friction Reynolds numbers of order 10⁴.</p>
+          <p><b>Engineering relevance:</b> Improved mean-velocity profiles could inform wall-model development for turbulent pipe, channel, and boundary-layer flows.</p>
+          <ul><li>Revisit Prandtl’s mixing-length hypothesis within Millikan’s asymptotic overlap framework.</li><li>Introduce shear-stress weighting and sublinear–superlinear mesolayer scalings.</li><li>Connect near-wall, overlap, bulk, and core regions using crossover functions.</li></ul>
+          <p><b>Evidence signal:</b> Channel-flow DNS supports the proposed mesolayer structure, while comparisons with experimental and numerical datasets across three flow types show improved representation of log-law indicator undulations.</p>
+          <p><b>Watch item:</b> The abstract reports validation for canonical flows; applicability to pressure-gradient, rough-wall, or separated flows remains unestablished.</p>
           <div class="tags"><span>#Turbulence</span> <span>#FluidMechanics</span> <span>#MixingLength</span> <span>#WallBoundedFlows</span> <span>#LogLaw</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>CFD Surrogates</span><span>arXiv</span><strong>55</strong></div>
-        <p class="date">2026-12-04</p>
-        <h2>Learning PDE evolution laws from few trajectories with a decoupled neural operator</h2>
-        <p class="authors">Huiyu Yang, Zhongxin Yang, Yuntian Chen, Jianchun Wang</p>
-        <p class="abstract">Neural operators provide fast surrogates for partial differential equation (PDE) simulations, but they typically need large amounts of simulation data and degrade sharply when the initial state departs from the training distribution, suggesting that they fit trajectories rather than learn the underlying evolution law. Here we introduce the decoupled neural operator (DNO), whose layers separate linear spatial operators, with kernels generated by coordinate networks, from a pointwise nonlinear map. This design provides a structural prior for learning PDE dynamics while preserving the capacity to represent complex nonlinear interactions. We evaluate DNO on progressively more complex fluid flows, up to three-dimensional turbulence, from initial states increasingly far from the training data. In three-dimensional Rayleigh-Taylor turbulence, training on a single trajectory yields accurate long-term predictions for initial perturbations whose characteristic scales span more than an order of magnitude. We find that DNO exhibits markedly higher data efficiency and out-of-distribution generalization than leading neural operators.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.06754v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.06754v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>52</strong></div>
+        <p class="date">2026-12-07</p>
+        <h2>Equilibrium shapes of travelling ice scallops: a periodic Riemann--Hilbert theory</h2>
+        <p class="authors">Ruo-Qian Wang</p>
+        <p class="abstract">Mature ice scallops can migrate downstream while receding at a constant mean rate and preserving their shape. We investigate how this equilibrium morphology constrains interfacial melting by formulating a periodic Riemann--Hilbert problem coupling the Stefan condition to an outer potential flow. Explicit small-slope and finite-slope solutions are obtained for prescribed thermal forcing, the latter for a transfer law linear in the outer speed at fixed potential age. The travelling-wave kinematics require the integrated melting deficit on the lee face to balance the excess on the rising face. Attached-flow models fail to reproduce the observed lee-steepened morphology, whereas a reduced separation model at the measured recession-to-migration ratio decreases the elevation-profile root-mean-square error by 65--78\% for two thermal regularisations, without fitting the relief. Nevertheless, it places the melting maximum too close to reattachment. The kinematic relation attenuates high-wavenumber melt-rate errors in elevation, explaining why agreement in shape is a weaker test than agreement in local melting. An inverse conformal reconstruction of seven successive experimental profiles requires projected net-flux fluctuations of 51--55\% of the mean. For prescribed potential-coordinate forcing, positive normalised convolution cannot increase relief, and a pure delay merely translates the solution. Coupled relaxation calculations likewise expose a trade-off between correcting the melting phase and preserving the geometry. These findings identify the redistribution of melting between the two faces as a key constraint on equilibrium morphology and distinguish this integral requirement from the unresolved local thermal response.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.10278v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.10278v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Separating linear spatial operators from pointwise nonlinear dynamics helps DNO learn PDE evolution with fewer training trajectories and generalize to unfamiliar initial states.</p>
-          <p><b>Engineering relevance:</b> DNO could reduce simulation-data requirements for fluid-flow surrogates while improving predictions beyond the initial conditions seen during training.</p>
-          <ul><li>Decouple each layer into linear spatial operators and a pointwise nonlinear map.</li><li>Generate spatial-operator kernels using coordinate networks.</li><li>Use this structural prior to model nonlinear PDE evolution.</li></ul>
-          <p><b>Evidence signal:</b> In 3D Rayleigh–Taylor turbulence, DNO trained on one trajectory produced accurate long-term predictions for initial perturbations with characteristic scales spanning more than an order of magnitude.</p>
-          <p><b>Watch item:</b> The abstract does not establish generalization to unseen geometries, boundary conditions, or physical parameter regimes.</p>
-          <div class="tags"><span>#AIFluidMechanics</span> <span>#NeuralOperators</span> <span>#CFDSurrogates</span> <span>#ScientificMachineLearning</span> <span>#Turbulence</span></div>
+          <p><b>Key insight:</b> Shape-preserving ice scallops require the integrated melting deficit on the lee face to balance the excess on the rising face.</p>
+          <p><b>Engineering relevance:</b> Models of scalloped ice interfaces must capture melting redistribution between faces, because accurate geometry alone can mask errors in local heat transfer.</p>
+          <ul><li>Couple the Stefan condition to outer potential flow through a periodic Riemann–Hilbert formulation.</li><li>Derive small- and finite-slope travelling-wave solutions and test attached-flow and reduced-separation models.</li><li>Reconstruct melting variations from seven successive experimental profiles using an inverse conformal method.</li></ul>
+          <p><b>Evidence signal:</b> At the measured recession-to-migration ratio, the reduced-separation model lowered elevation-profile RMSE by 65–78% across two thermal regularisations without fitting relief.</p>
+          <p><b>Watch item:</b> The reduced-separation model still places peak melting too close to reattachment, leaving the local thermal response unresolved.</p>
+          <div class="tags"><span>#FluidMechanics</span> <span>#IceScallops</span> <span>#PhaseChange</span> <span>#HeatTransfer</span> <span>#InterfacialDynamics</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>54</strong></div>
-        <p class="date">2026-12-01</p>
-        <h2>Statistical priors and dynamical constraints in the backward reconstruction of decaying turbulence</h2>
-        <p class="authors">Yexiao He, Hongyi Ke, Junhao Zhao, Bowei Tian, Ang Li, Qi Wang</p>
-        <p class="abstract">Reconstructing an earlier state of a turbulent flow from a later observation is ill-posed: viscosity erases the small scales of the past, and the nonlinear dynamics amplify errors at the energetic scales. We examine two sources of the missing information in twin experiments of freely decaying two-dimensional turbulence, in which the truth is known: a statistical prior learned by a neural network, and the Navier-Stokes equations, enforced by adjoint-variational data assimilation (4DVar). Used alone, each source trades recovering the past against reproducing the observation. The network recovers the energetic scales of the past but, advanced in time, misses the observation at long horizons. 4DVar without a prior reproduces the observation, but the singular values of the tangent map show that the observation is insensitive to most small-scale directions of the initial state, which the optimization fills with spurious structures. Starting 4DVar from the network and preconditioning its corrections with the mean enstrophy spectrum of the training data lowers the initial-state error several-fold relative to the network and by an order of magnitude relative to 4DVar alone, while reproducing the observation more closely than either beyond the shortest horizon. For initial states outside the training distribution, the combination no longer improves on the network at long horizons, but such cases end with a residual above the in-distribution range and can thus be recognized without the truth. The prior thus determines which past is typical, the equations which past is consistent with the observation, and the residual when the two disagree.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.02890v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.02890v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>51</strong></div>
+        <p class="date">2026-12-07</p>
+        <h2>Valid only where tested: language-model agents revising a pumped-loop digital twin for energy systems</h2>
+        <p class="authors">Samrendra Roy, Yoon Pyo Lee, Kazuma Kobayashi, Souvik Chakraborty, Syed Bahauddin Alam</p>
+        <p class="abstract">Digital twins of energy systems, from reactor coolant loops to cooling-water, pumped-storage and district-heating networks, drift as geometry, valves and hardware change. We demonstrate TWINE (Twin With INdependent Evidence), a human-supervised workflow in which language-model agents connect measurement, simulation, gated physical experiments and model revision while people keep approval of every physical action. On an instrumented two-tank pumped water loop, hand-held RGB-D (colour and depth) video exposed a 0.11-metre elevation error in the deployed twin. Eight agent-designed experiments revealed missing outlet-submergence and siphon-return physics; the revised model predicted seven sealed runs with root-mean-square level errors of 1.1-5.8 percentage points, with pump-stop errors 2.1-3.9 times lower than parameter refitting alone, and isolated sessions given no project notes inferred the same return path. Pre-registered transfer and tip-correction tests failed. After a bypass was installed, nine isolated sessions from three model families diagnosed it blind; the seven completed repairs cut withheld bypass-open error from 4.05 to 1.00-3.71 centimetres but mostly worsened bypass-shut prediction. The loop is isothermal and unpressurised, so the energy contribution is the workflow, not plant validation: agents carried physical discrepancies to independently scored revisions, each valid only for the conditions tested.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.11456v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.11456v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A learned statistical prior combined with Navier–Stokes constraints reconstructs past turbulent states more accurately than either alone, while observation residuals flag conflicts between the prior and the dynamics.</p>
-          <p><b>Engineering relevance:</b> This hybrid approach could improve retrospective flow estimation from later measurements while helping identify reconstructions outside the model’s training regime.</p>
-          <ul><li>Train a neural network to estimate earlier flow states from later observations.</li><li>Initialize adjoint-variational data assimilation (4DVar) with the network estimate.</li><li>Precondition 4DVar corrections using the training data’s mean enstrophy spectrum.</li></ul>
-          <p><b>Evidence signal:</b> In twin experiments of freely decaying 2D turbulence, the hybrid reduced initial-state error several-fold versus the network and by an order of magnitude versus 4DVar alone, while fitting observations more closely beyond the shortest horizon.</p>
-          <p><b>Watch item:</b> For out-of-distribution initial states at long horizons, the hybrid no longer improves on the network; elevated residuals flagged these cases in the reported experiments.</p>
-          <div class="tags"><span>#AIFluidMechanics</span> <span>#Turbulence</span> <span>#InverseProblems</span> <span>#DataAssimilation</span> <span>#ScientificMachineLearning</span></div>
+          <p><b>Key insight:</b> Human-supervised language-model agents revised a pumped-loop digital twin by identifying missing physics, but improvements were valid only under tested conditions.</p>
+          <p><b>Engineering relevance:</b> TWINE offers a workflow for updating energy-system digital twins as hardware changes, while retaining human approval of every physical action.</p>
+          <ul><li>Use RGB-D video and measurements to identify geometry and model discrepancies.</li><li>Design human-approved experiments to test missing physics and revise the twin.</li><li>Score revisions on sealed or withheld runs and test transfer to changed hardware.</li></ul>
+          <p><b>Evidence signal:</b> Eight agent-designed experiments supported revisions with 1.1–5.8 percentage-point level RMSE on seven sealed runs; seven completed bypass repairs reduced withheld bypass-open error from 4.05 cm to 1.00–3.71 cm.</p>
+          <p><b>Watch item:</b> Transfer and tip-correction tests failed, bypass repairs mostly worsened bypass-shut predictions, and the isothermal, unpressurised loop does not establish plant-scale validity.</p>
+          <div class="tags"><span>#DigitalTwins</span> <span>#AIForEngineering</span> <span>#FluidMechanics</span> <span>#EnergySystems</span> <span>#ExperimentalValidation</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>53</strong></div>
-        <p class="date">2026-12-03</p>
-        <h2>Closures for drag, lift, and torque for dynamic arrays of spherocylinders using an Immersed Boundary Method</h2>
-        <p class="authors">R. Panjabi, A. H. Huijgen, M. W. Baltussen</p>
-        <p class="abstract">Non-spherical particles are frequently encountered in industrial particle-processing applications, including granulation, conveying, and fluidization. Understanding the hydrodynamic forces acting on these particles is essential for optimizing these processes. Although previous studies have derived hydrodynamic correlations from static configurations, this work presents the first particle-resolved computational fluid dynamics simulations to determine the drag force and hydrodynamic torque of freely moving spherocylinders with an aspect ratio of 4. The suspensions have solid fractions of $φ= 0.1- 0.4$ and Reynolds numbers of $Re = 5 - 500$. Independent of initial configuration, the particles adopt a random orientation distribution with a slight preferred orientation of $60\degree$ relative to the flow direction. The drag force scales with the sine-squared of the orientation angle, whereas the lift and pitching torque scale with a combination of the sine and cosine of the orientation angle. Drag force, lift and pitching torque all increase with increasing Reynolds number and solid fraction, whilethe lateral drag and other torque components are not significant. As the random particle motion introduces substantial variability in these quantities, the mean and standard deviation of the significant forces and torque are correlated across the investigated flow conditions. Besides these correlations, the moving particle simulations also provide an integral timescale for the fluctuations. All these correlations combined model the full dynamics of moving particles using a stochastic model to describe the full dynamics of processes such as fluidization.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.05258v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.05258v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>51</strong></div>
+        <p class="date">2026-12-07</p>
+        <h2>A hierarchical linearised Riemann solver for the shallow-water-Exner equations</h2>
+        <p class="authors">Annunziato Siviglia</p>
+        <p class="abstract">We propose a hierarchical linearised Riemann solver for the shallow-water--Exner system of bedload morphodynamics, based on the hierarchy of hydrodynamic and morphodynamic wave speeds. At each interface, we solve the fixed-bed shallow-water Riemann problem to select the state about which we linearise the fully coupled system. We then solve the resulting linear Riemann problem using only the eigenvalues of the linearised system. From its intermediate state, we construct the path-conservative fluctuations and evaluate them exactly in flux form, ensuring that water and sediment are conserved to machine precision. Combined with hydrostatic reconstruction, the scheme preserves the lake at rest. It accommodates general bedload closures, including threshold formulas, and reduces to the fixed-bed shallow-water solver where sediment transport vanishes. We assess the method at first and second order in one and two space dimensions, on benchmarks spanning subcritical, transcritical and supercritical flows, including dam breaks, erosion of a bump and migration of a conical dune. The method gives results comparable to those of the Dumbser--Osher--Toro (DOT) solver. On the smooth two-dimensional benchmark, it achieves the same bed-elevation accuracy at second order with about $40\%$ less computing time than the fastest DOT implementation tested.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.11443v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.11443v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Freely moving spherocylinders show orientation-dependent drag, lift, and pitching torque whose means, variability, and fluctuation timescales support stochastic particle-dynamics modeling.</p>
-          <p><b>Engineering relevance:</b> These closures can improve hydrodynamic force modeling for elongated particles in fluidization, conveying, and granulation.</p>
-          <ul><li>Particle-resolved CFD using an Immersed Boundary Method for freely moving spherocylinders of aspect ratio 4.</li><li>Investigated solid fractions of 0.1–0.4 and Reynolds numbers of 5–500.</li><li>Correlated significant force and torque means, standard deviations, and fluctuation integral timescales.</li></ul>
-          <p><b>Evidence signal:</b> Across the simulated conditions, drag followed sine-squared orientation scaling, lift and pitching torque followed combined sine–cosine scaling, and all three increased with Reynolds number and solid fraction.</p>
-          <p><b>Watch item:</b> Applicability beyond aspect ratio 4 and the investigated Reynolds-number and solid-fraction ranges requires validation.</p>
-          <div class="tags"><span>#FluidMechanics</span> <span>#ParticleResolvedCFD</span> <span>#ImmersedBoundaryMethod</span> <span>#MultiphaseFlow</span> <span>#HydrodynamicClosures</span></div>
+          <p><b>Key insight:</b> A hierarchical Riemann solver couples shallow-water flow and bed evolution while conserving water and sediment to machine precision.</p>
+          <p><b>Engineering relevance:</b> The method offers a faster option for simulating sediment-driven riverbed changes without sacrificing benchmark accuracy.</p>
+          <ul><li>Solve a fixed-bed shallow-water Riemann problem to select the coupled system’s linearisation state.</li><li>Use only the linearised eigenvalues to construct exactly evaluated, conservative interface fluctuations.</li><li>Apply hydrostatic reconstruction to preserve lake-at-rest states and support general bedload closures.</li></ul>
+          <p><b>Evidence signal:</b> First- and second-order tests in one and two dimensions produced results comparable to DOT; on a smooth 2D benchmark, second-order bed-elevation accuracy matched with about 40% less computing time than the fastest DOT implementation tested.</p>
+          <p><b>Watch item:</b> The reported speedup is benchmark-specific and should be reassessed for other flow regimes, bedload closures and implementations.</p>
+          <div class="tags"><span>#ShallowWater</span> <span>#Morphodynamics</span> <span>#RiemannSolver</span> <span>#SedimentTransport</span> <span>#ComputationalFluidDynamics</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>48</strong></div>
-        <p class="date">2026-12-02</p>
-        <h2>The celerity of wall footprints: stress and pressure as multiscale signatures of wall turbulence</h2>
-        <p class="authors">Massimo Miozzi</p>
-        <p class="abstract">The celerity of a wall footprint left by a scalar quantity on a no--slip, flow-bounding surface, such as that recorded by temperature- and pressure-sensitive paints, cannot be generated by local advection and reflects motions farther from the surface. Whether celerity is a flow property or a pattern descriptor is examined by tracking wall stress and pressure with two trackers in direct numerical simulations of a turbulent channel ($Re_τ=1000$) and a developing boundary layer, across a hierarchy of scales. Over the resolved scales the stress pattern displaces at about ten friction velocities, the mean velocity at $y^+ \approx 13$--$15$. In contrast, the pressure celerity grows with the scale, from $12$ to $17$ friction velocities, and on the three coarsest bands it equals the mean velocity at about $0.6\,λ_{eff}/2π$. A kernel model, in which sources of uniform strength add coherently and move near the wall at the measured celerity of the stress, reproduces these bands. Their logarithmic growth follows the overlap law of Panton \&amp; Linebarger, with a constant $κ_p \approx 0.43$ set by the near-wall profile. Read as a Clauser fit, with the wavelength in place of the wall distance, the slope gives the friction velocity without the pressure amplitude, within four per cent in two turbulent channels. Along the boundary layer, the fine bands of the stress, calibrated by one point sensor, follow the decrease of the friction velocity within $0.6$ per cent. These tests make the celerity an observable of the flow, and a measure of the friction velocity.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.04277v2" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.04277v2" target="_blank" rel="noreferrer">PDF</a></div>
+        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>50</strong></div>
+        <p class="date">2026-12-07</p>
+        <h2>Curvilinear Lattice Boltzmann Method on Uniform and Wall-Clustered Grids for Transitional Flows</h2>
+        <p class="authors">Maher Sawaf, Jonas Latt, Nikolaus A. Adams, Mostafa S. Shadloo</p>
+        <p class="abstract">We extend a previously developed exact-streaming, metric-Gaussian curvilinear lattice Boltzmann method to smoothly wall-clustered grids and study three-dimensional Taylor-Couette transition on uniform and stretched body-fitted lattices. While preserving interpolation-free streaming on the computational lattice through local metrics and Christoffel connection sources, the stretched formulation introduces a two-rate hybrid stress correction that separates the metric-isotropic and metric-deviatoric components of the diagonal third-moment defect with zero net normal flux across impermeable walls. The method is evaluated against a high-order direct numerical simulation reference and Cartesian curved-wall closures. The uniform body-fitted solver closely matches the high-order reference, achieves lower errors than the tested Cartesian closures at matched resolution, and conserves mass without restoration, while wall clustering preserves the transitional evolution and illustrates the balance between wall and core resolution. A complementary frozen-base eigenvalue analysis identifies localized inner-wall numerical modes, showing that grid stretching and bulk relaxation must be chosen jointly rather than relying on the stress correction alone for stability.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.10877v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.10877v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Wall-stress and pressure patterns move at measurable, scale-dependent speeds that reveal friction velocity despite zero local advection at a no-slip wall.</p>
-          <p><b>Engineering relevance:</b> Tracking wall-pattern motion could enable friction-velocity estimation without pressure-amplitude measurements, supporting wall-sensing diagnostics for turbulent flows.</p>
-          <ul><li>Apply two pattern trackers to wall stress and pressure in direct numerical simulations.</li><li>Compare celerity across spatial scales in turbulent channels and a developing boundary layer.</li><li>Interpret pressure celerity using a coherent-source kernel model and a wavelength-based Clauser fit.</li></ul>
-          <p><b>Evidence signal:</b> Stress patterns traveled at about 10 friction velocities and pressure patterns at 12–17; friction-velocity estimates were within 4% in two channels, while one-point-calibrated fine-scale stress tracking followed its downstream decrease within 0.6%.</p>
-          <p><b>Watch item:</b> The results rely on simulated wall fields; experimental use will require sufficient spatial and temporal resolution and validation of scale selection and calibration.</p>
-          <div class="tags"><span>#WallTurbulence</span> <span>#FluidMechanics</span> <span>#FrictionVelocity</span> <span>#DirectNumericalSimulation</span> <span>#WallSensing</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>CFD Surrogates</span><span>arXiv</span><strong>48</strong></div>
-        <p class="date">2026-12-02</p>
-        <h2>Experiments and theory of flow in a highly deformable microfluidic channel</h2>
-        <p class="authors">Adam Maneely, Charlotte Sancier, Finn Box, Oliver E. Jensen, Draga Pihler-Puzovic</p>
-        <p class="abstract">Soft microfluidic channels enable passive flow control through the coupling between fluid pressure and deformation of compliant boundaries. Predicting their response, however, requires considering the interplay between wall mechanics and the surrounding hydraulic circuit. Here, we investigate viscous flow through a long, shallow microfluidic channel bounded by a thin elastic membrane undergoing deformations from opposite-wall contact to strong inflation, with deflections much larger than the undeformed channel depth. Fabrication invariably introduces membrane prestress, which governs the response at small deformations, while stretching-induced tension and constitutive nonlinearities become important at finite strains. We characterise the membrane through hydrostatic inflation and deflation experiments and develop a neo-Hookean model accounting for biaxial prestress that accurately reproduces measured deformation. The membrane model is coupled with lubrication theory to obtain a reduced-order description of fluid-structure interaction under imposed flow. By varying the downstream hydrostatic pressure, we control initial channel collapse or inflation and examine its effect on the pressure-drop-flow-rate relationship. For initially collapsed configurations, the pressure drop varies non-monotonically with flow rate, decreasing over an intermediate range as increasing fluid pressure opens the membrane and sharply reduces hydraulic resistance. By contrast, when initially inflated, the channel maintains a monotonic pressure-drop-flow-rate relationship. Excellent agreement is obtained between theory and experiment across these varied deformation regimes. Without additional fitting parameters beyond independently measured membrane properties, the model reproduces experimental pressure-flow measurements and reveals how downstream deflation and hydraulic conditions control channel resistance.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.03951v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.03951v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Initially collapsed soft microchannels can exhibit decreasing pressure drop as flow increases because membrane opening sharply reduces hydraulic resistance.</p>
-          <p><b>Engineering relevance:</b> Coupling membrane mechanics with downstream hydraulic conditions enables predictive design of passive flow control in highly deformable microfluidic channels.</p>
-          <ul><li>Characterise membrane mechanics using hydrostatic inflation and deflation experiments.</li><li>Model large deformation with a neo-Hookean membrane law incorporating biaxial prestress.</li><li>Couple membrane mechanics to lubrication theory and vary downstream hydrostatic pressure.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports excellent agreement between theory and measured deformation and pressure–flow responses across collapse and inflation regimes, without fitting beyond independently measured membrane properties.</p>
-          <p><b>Watch item:</b> Application requires independently characterised membrane properties and appropriate long, shallow-channel conditions; this is a physics-based reduced-order model, not an AI surrogate.</p>
-          <div class="tags"><span>#Microfluidics</span> <span>#FluidStructureInteraction</span> <span>#SoftChannels</span> <span>#ReducedOrderModeling</span> <span>#PassiveFlowControl</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Aerodynamics</span><span>arXiv</span><strong>48</strong></div>
-        <p class="date">2026-12-02</p>
-        <h2>Data-driven nonlinear model predictive control of a cylinder wake via manifold learning and sparse identification</h2>
-        <p class="authors">Keita Nakamura, Ryuto Saeki, Itsuki Takarabe, Toshiyuki Ohtsuka, Koji Fukagata</p>
-        <p class="abstract">Active flow control can improve aerodynamic performance and reduce energy consumption, but the high dimensionality and strong nonlinearity of fluid flows make the design of control laws difficult. This study proposes a data-driven control framework that combines Isomap, sparse identification of nonlinear dynamics with control (SINDYc), and nonlinear model predictive control (NMPC). The framework is applied to the two-dimensional flow around a circular cylinder at the Reynolds number of $100$, controlled by blowing and suction from a pair of slots on the cylinder surface. Velocity fields obtained by direct numerical simulation (DNS) under a multisine input are embedded into a two-dimensional latent space by Isomap, with the control input included in the distance metric. In this latent space, the vortex shedding is represented as a nearly circular trajectory, and states with lower drag lie closer to the origin. Using adaptive Lasso and least-squares refitting, SINDYc selects a linear model. Feedback control based on this model reduces the time-averaged drag coefficient by 11.7%, compared with 6.6% for a previous approach based on a linear system extraction autoencoder and a linear quadratic regulator (Ishize et al., 2024). The flow statistics show that the control reduces the drag by suppressing the vortex shedding. The framework is then extended to a nonlinear Stuart--Landau model identified from an enlarged dataset. The nonlinear model reaches a minimum drag comparable to that of the linear model in less than half the time. However, the drag subsequently increases again, and the amplitude-dependent frequency predicted by the model is not observed in the controlled flow. These results suggest that the dynamics of the controlled flow cannot be fully identified from data obtained before control, and that a framework for updating the model during control is needed.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.02953v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.02953v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A data-driven Isomap–SINDYc–NMPC framework reduced mean cylinder-wake drag by 11.7% by suppressing vortex shedding.</p>
-          <p><b>Engineering relevance:</b> Compact latent-space models can enable predictive flow control without optimizing over the full, high-dimensional velocity field.</p>
-          <ul><li>Embed DNS velocity fields into two dimensions using Isomap with a control-aware distance metric.</li><li>Identify controlled dynamics using SINDYc with adaptive Lasso and least-squares refitting.</li><li>Use NMPC to actuate paired blowing/suction slots; compare linear and nonlinear Stuart–Landau models.</li></ul>
-          <p><b>Evidence signal:</b> In two-dimensional cylinder-flow DNS at Reynolds number 100, linear-model feedback achieved 11.7% mean drag reduction versus 6.6% for a prior autoencoder–LQR approach.</p>
-          <p><b>Watch item:</b> The nonlinear model reached comparable minimum drag in less than half the time, but drag then rebounded, indicating that pre-control training data may require online model updates.</p>
-          <div class="tags"><span>#AIFluidMechanics</span> <span>#FlowControl</span> <span>#ManifoldLearning</span> <span>#SINDY</span> <span>#ModelPredictiveControl</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Multiphase Flow</span><span>arXiv</span><strong>47</strong></div>
-        <p class="date">2026-12-01</p>
-        <h2>Random-Split Accuracy versus Real Generalization: A Reproducibility Study of Machine Learning Models for Entrained Fraction Prediction</h2>
-        <p class="authors">Pablo Guillen-Rondon</p>
-        <p class="abstract">The entrained droplet fraction $e$ is a key closure for pressure-drop, film-thickness and dry-out predictions in annular flow. Machine-learning (ML) models for $e$ report high accuracy, but they are usually validated with random train/test splits in which measurements from the same experimental campaign appear on both sides, a leakage that can overstate performance in a new facility. We reproduce, from its public supplementary data, the 8-6-1 artificial neural network (ANN) of Aliyu et al. (2023), trained on 1367 vertical-flow measurements from 29 studies, and extend it with modern regressors, campaign-wise validation and uncertainty quantification. Five empirical correlations scatter widely (best $R^2=0.06$, RMSE $=0.28$) and the ANN is much better: over ten random 80/10/10 splits the re-implemented network reaches test $R^2=0.878\pm0.045$, below the reported $R^2=0.97$, which could not be reconstructed because the feature scaling was not reported. Repeated measurements bound any deterministic model at $R^2\le0.986$. Log-scaled inputs with larger, seed-averaged networks, or a Gaussian process (GP) with per-input length scales, reduce the randomly cross-validated RMSE to 0.060 ($R^2=0.956$). However, when whole experimental sources are held out, every model degrades to RMSE 0.27-0.38, no better than the best correlation, and neither physics-hybrid residual learning nor monotonic constraints closes the gap. The GP&#x27;s nominal 95% intervals still contain 94.9% of the measurements on unseen sources, but only by widening to a mean width of 0.992, so the model signals when it is extrapolating. Notebooks, data and a reproducibility checklist are openly available. Random validation is therefore insufficient for entrained-fraction modeling; group-wise validation and uncertainty quantification should become standard practice for ML closures in multiphase flow.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.02131v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.02131v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> High random-split accuracy masks poor generalization to unseen experimental campaigns in ML prediction of annular-flow entrained droplet fraction.</p>
-          <p><b>Engineering relevance:</b> ML closures for pressure drop, film thickness and dry-out require campaign-wise validation and uncertainty estimates before use in new facilities.</p>
-          <ul><li>Reproduce an 8-6-1 ANN using public supplementary data.</li><li>Compare empirical correlations, modern regressors and physics-informed variants.</li><li>Evaluate random splits, held-out campaigns and Gaussian-process uncertainty.</li></ul>
-          <p><b>Evidence signal:</b> On 1,367 measurements from 29 studies, improved models reached random-validation RMSE 0.060, but all models degraded to RMSE 0.27–0.38 on held-out sources.</p>
-          <p><b>Watch item:</b> The GP achieved 94.9% coverage on unseen sources only with a mean interval width of 0.992, limiting prediction usefulness despite near-nominal coverage.</p>
-          <div class="tags"><span>#AIFluidMechanics</span> <span>#MultiphaseFlow</span> <span>#MachineLearning</span> <span>#Generalization</span> <span>#UncertaintyQuantification</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>45</strong></div>
-        <p class="date">2026-12-03</p>
-        <h2>Time irreversibility and the asymmetry between forward and adjoint Lyapunov vectors in wall turbulence</h2>
-        <p class="authors">Hongyi Ke, Qi Wang</p>
-        <p class="abstract">In wall turbulence, an infinitesimal perturbation grows along the leading forward Lyapunov vector, at a rate set by the leading Lyapunov exponent. The leading adjoint Lyapunov vector, obtained by integrating the adjoint equations backward in time, identifies the initial perturbations to which this growth is most sensitive, and it underlies sensitivity analysis and data assimilation. We compute both in direct numerical simulations of turbulent channel flow at $Re_τ=180$ and $590$. Although they grow at the same rate, the forward vector extends into the logarithmic region, whereas the adjoint is confined to the buffer layer, thin in the wall-normal direction and dominated by its streamwise component. We explain this asymmetry with a short-wavelength theory, tested in Kelvin-mode experiments and in the channel. Both extract energy by aligning with the compressive direction of the base-flow strain. Integrated forward in time, the wavevector of the forward vector turns toward that direction, and incompressibility prevents the vector from aligning with it; integrated backward in time, the wavevector of the adjoint turns toward the extensional direction, leaving the adjoint free to align with the compressive one. The resulting larger production per unit energy of the adjoint requires the time direction of turbulence: it disappears, together with the confinement of the adjoint, when the base flow is replaced by its time reversal. Because its larger production is balanced by a larger dissipation, the adjoint sustains the common growth rate only where the fluctuating strain is most intense, and ejections carry it toward the wall.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.06479v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.06479v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Time irreversibility makes forward and adjoint Lyapunov vectors spatially asymmetric: both grow at the same rate, but the adjoint concentrates in the buffer layer while the forward vector extends into the logarithmic region.</p>
-          <p><b>Engineering relevance:</b> The near-wall concentration of adjoint sensitivity can inform perturbation targeting, sensitivity analysis, and data assimilation in turbulent channel flow.</p>
-          <ul><li>Compute leading forward and adjoint Lyapunov vectors in direct numerical simulations of turbulent channel flow.</li><li>Develop short-wavelength theory linking vector alignment and energy production to base-flow strain.</li><li>Test the mechanism with Kelvin modes and time-reversed base flows.</li></ul>
-          <p><b>Evidence signal:</b> Channel simulations at Reτ = 180 and 590 reveal the asymmetry; time-reversing the base flow removes both the adjoint&#x27;s larger production per unit energy and its confinement.</p>
-          <p><b>Watch item:</b> Evidence is limited to the studied channel flows and Reynolds numbers; generalization to other geometries or higher-Reynolds-number turbulence remains unestablished.</p>
-          <div class="tags"><span>#WallTurbulence</span> <span>#LyapunovVectors</span> <span>#AdjointMethods</span> <span>#TimeIrreversibility</span> <span>#ComputationalFluidDynamics</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>45</strong></div>
-        <p class="date">2026-12-03</p>
-        <h2>Moisture dynamics and inertial-particle clustering in multiphase stratified turbulence</h2>
-        <p class="authors">Gastón Fainsod, Pablo Daniel Mininni</p>
-        <p class="abstract">The dynamics of inertial particles in turbulent flows plays a central role in atmospheric and environmental processes. While preferential concentration and clustering of inertial particles have been extensively studied in homogeneous and isotropic turbulence, less is known about their behavior in stratified moist flows where turbulence coexists with gravity waves and phase transitions. We investigate the transport and clustering of inertial particles in three-dimensional direct numerical simulations of a moist Boussinesq model that includes water vapor, liquid water, and latent heat release. Simulations reveal the emergence of strongly anisotropic turbulent states characterized by layered moisture structures and the coexistence of turbulence-dominated and wave-dominated regions. We analyze particle transport through mean-square displacements and multi-particle dispersion, showing that stratification enhances horizontal transport while suppressing vertical motion. Using three-dimensional Voronoï tessellations, we quantify preferential concentration and show that clustering depends on both particle inertia and the degree of moist stratification. Beyond the classical tendency of inertial particles to accumulate in strain-dominated regions, clustering is also influenced by moisture structures: a second-order correction in the particle response time couples the divergence of the particle velocity to buoyancy gradients, and its contribution is non-negligible for the more inertial particles. Clustering is strongest in turbulence-dominated layers, while in the wave-dominated layers found near the interfaces separating vapor-rich and liquid-water-rich regions it is weaker but persists. The results suggest that phase transitions and the spatial organization of moisture can provide an additional mechanism affecting particle clustering in turbulence.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.06452v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.06452v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Moisture layering and buoyancy gradients modify inertial-particle clustering in stratified turbulence, beyond the usual preference for strain-dominated regions.</p>
-          <p><b>Engineering relevance:</b> These effects may inform particle-transport models for clouds and environmental flows where stratification and water phase transitions matter.</p>
-          <ul><li>Run 3D direct numerical simulations of moist Boussinesq turbulence with vapor, liquid water, and latent heat release.</li><li>Measure particle transport using mean-square displacement and multi-particle dispersion.</li><li>Quantify clustering with 3D Voronoï tessellations and analyze buoyancy-gradient effects.</li></ul>
-          <p><b>Evidence signal:</b> Simulations show enhanced horizontal and suppressed vertical transport, with stronger clustering in turbulence-dominated layers and weaker but persistent clustering in wave-dominated interface layers.</p>
-          <p><b>Watch item:</b> The abstract reports simulation-based findings but provides no quantitative uncertainty or field validation, so transfer to atmospheric applications needs testing.</p>
-          <div class="tags"><span>#FluidMechanics</span> <span>#StratifiedTurbulence</span> <span>#InertialParticles</span> <span>#MoistureDynamics</span> <span>#DirectNumericalSimulation</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>45</strong></div>
-        <p class="date">2026-12-03</p>
-        <h2>Onset of vortex shedding behind porous triangular cylinders: the role of orientation and bleed flow</h2>
-        <p class="authors">Anirudh Kulkarni</p>
-        <p class="abstract">Bleed flow through a porous bluff body delays the onset of vortex shedding. For porous rectangles, whose bleed leaves through a flat rear face, the delay scales with a Darcy number based on the body thickness. This study examines whether the scaling holds when the bleed leaves through inclined faces. The critical Reynolds number of porous isosceles triangles is determined from two-dimensional Darcy-Brinkman-Forchheimer simulations and the growth rate of small disturbances, for apex angles of 30° to 120° with the apex pointing upstream or downstream, Darcy numbers of $10^{-6}$ to $10^{-2}$ and a porosity of 0.9. At $Da = 10^{-3}$ and for apex angles up to 90°, 1.8 to 5.4 times more fluid passes through the body with the apex downstream than with the apex upstream, yet the delay is comparable or smaller; for the 30° triangle the critical Reynolds number changes by at most 1.1%, compared with 20.5% when the apex points upstream. Most of the bleed of an apex-downstream triangle leaves near the front corners and is carried along the shear layers, outside the recirculation region. With the Darcy number based on the streamwise length, the onset shifts of the two orientations agree within 1.4% for apex angles of 60° and above wherever an onset is found; only slender triangles with the apex downstream depart from this scaling. Within the range studied, the location at which the bleed leaves the body is as important for the onset as its flow rate.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.05499v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.05499v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Bleed-flow exit location matters as much as flow rate in delaying vortex shedding behind porous triangular cylinders.</p>
-          <p><b>Engineering relevance:</b> Porous-body designs should account for orientation and bleed routing rather than assuming that greater through-flow produces greater shedding suppression.</p>
-          <ul><li>Two-dimensional Darcy–Brinkman–Forchheimer simulations.</li><li>Critical Reynolds numbers inferred from small-disturbance growth rates.</li><li>Compared upstream- and downstream-pointing triangles with apex angles of 30°–120°, Darcy numbers of 10⁻⁶–10⁻², and porosity 0.9.</li></ul>
-          <p><b>Evidence signal:</b> At Da = 10⁻³, downstream-pointing triangles with apex angles up to 90° passed 1.8–5.4 times more fluid yet showed comparable or smaller onset delays; for 30°, the critical Reynolds number changed by at most 1.1%, versus 20.5% upstream.</p>
-          <p><b>Watch item:</b> Streamwise-length-based Darcy scaling aligned orientation-dependent onset shifts within 1.4% for angles ≥60° wherever onset was found, but slender downstream-pointing triangles departed from it.</p>
-          <div class="tags"><span>#FluidMechanics</span> <span>#VortexShedding</span> <span>#PorousMedia</span> <span>#ComputationalFluidDynamics</span> <span>#FlowControl</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>CFD Surrogates</span><span>arXiv</span><strong>45</strong></div>
-        <p class="date">2026-12-01</p>
-        <h2>A Variational Lattice Boltzmann Approach to Quantum Computational Fluid Dynamics: Platform, Error Budget, and Verification</h2>
-        <p class="authors">Madhava Syamlal, Carter Copen, Prakash Saini, Sankaran Sundaresan, Benjamin P. Hall</p>
-        <p class="abstract">High-fidelity Computational Fluid Dynamics (CFD) on classical computers is limited by memory and data movement. Quantum computers offer a different trade: a flow field on N grid points can be held in log_2 N qubits. Whether this compact representation can yield a faster solver is an open question. This paper reports the status of one approach, Variational Quantum Computational Fluid Dynamics (VQCFD), which casts the Lattice Boltzmann Method (LBM) as a hybrid quantum-classical computation. We describe QubitFlux, a platform that hosts VQCFD solvers and runs an OpenFOAM-compatible case on classical, simulated-quantum, and quantum-hardware backends. The solver studied here holds each distribution function as M cosine modes and needs no optimizer. We also introduce a nine-level error budget that lets the errors of a quantum CFD solution be switched on one at a time, and apply it to plane Couette flow on a 4x4 lattice on simulated-quantum backends. For this case, the reformulation reproduces classical LBM to machine precision, and with an exact state preparation the representation error is at round-off. In contrast, the sampling error from a finite number of repetitions (shots) per circuit accumulates along the trajectory: at 10^5 shots per circuit, the velocity error after 100 steps is about 10%. Simulated device noise adds a bias that takes the solution past a pre-specified acceptance threshold within five steps. For this case the solver also has a cheap classical counterpart, so the case is a testbed, not a route to advantage. Quantum advantage is realizable only if both errors are under control, the mode count grows slowly enough with N, the quantities of interest stay few as N grows, and the representation has no classical counterpart of similar cost. We claim none here. The results establish a verified baseline, a platform, and a method for measuring progress toward advantage.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.02030v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.02030v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A verified quantum–classical lattice Boltzmann baseline reproduces classical results ideally, but sampling error and simulated device noise limit practical accuracy.</p>
-          <p><b>Engineering relevance:</b> QubitFlux provides an OpenFOAM-compatible platform and error-budget framework for evaluating quantum CFD without claiming quantum advantage.</p>
-          <ul><li>Hybrid quantum–classical lattice Boltzmann solver represents each distribution function with M cosine modes, without an optimizer.</li><li>QubitFlux supports classical, simulated-quantum, and quantum-hardware backends.</li><li>A nine-level error budget isolates error sources in a 4×4 plane Couette-flow test.</li></ul>
-          <p><b>Evidence signal:</b> In simulated tests, the reformulation matched classical LBM to machine precision, but 10^5 shots per circuit produced about 10% velocity error after 100 steps; simulated device noise breached the acceptance threshold within five steps.</p>
-          <p><b>Watch item:</b> This test has a cheap classical counterpart; quantum advantage remains unproven and requires controlled errors, favorable mode-count scaling, and limited readout demands.</p>
-          <div class="tags"><span>#QuantumCFD</span> <span>#LatticeBoltzmann</span> <span>#ComputationalFluidDynamics</span> <span>#QuantumComputing</span> <span>#Verification</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>43</strong></div>
-        <p class="date">2026-12-01</p>
-        <h2>Vortex-free two-dimensional turbulence and the recovery of self-similarity</h2>
-        <p class="authors">Colm K. McCarthy, Santiago J. Benavides</p>
-        <p class="abstract">The standard theory for two-dimensional (2D) turbulent flows posits the existence of a self-similar &#x27;inertial&#x27; range of scales whose one-dimensional energy spectrum $ E(k) $ scales with wavenumber $ k $ according to $ k^{-5/3} $. Although this theory is generally accepted, recent studies argue that, with sufficient resolution, strongly coherent and energetic vortices form in the inertial range which violate the theory&#x27;s assumptions and cause a breakdown of its predictions. However, these findings have garnered little attention due to non-standard large-scale dissipation or non-stationarity, as well as difficulties isolating the proposed mechanism.In this work, we confirm this breakdown for forced-dissipative 2D turbulence with linear friction, and attribute it, in agreement with previous work, to the formation of coherent vortices. Whereas past arguments were based on filtering vorticity snapshots, we provide the first dynamical evidence that vortices cause the breakdown by suppressing their formation using fractal Fourier decimation, a numerical technique that removes random Fourier modes to produce effective spatial dimensions below two. The resulting vortex-free 2D turbulence exhibits a $ k^{-5/3} $ spectrum and constant inverse energy flux, restoring &#x27;classical&#x27; scaling behaviour even when using localised large-scale dissipation previously thought to produce a bottleneck effect. Surprisingly, shell-to-shell energy transfers are nearly identical in the standard and vortex-free simulations, suggesting that, unlike in 2D condensates, the breakdown is not caused by vortex-induced non-local transfers. Finally, we present evidence that vortex formation is suppressed below a critical dimension $ 1.9995 &lt; D_c \leq 2 $, hinting at a phase transition at or near $ D_c = 2 $.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.02231v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.02231v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Suppressing coherent vortices restores the classical k^(-5/3) energy spectrum and constant inverse energy flux in forced-dissipative two-dimensional turbulence.</p>
-          <p><b>Engineering relevance:</b> The findings help assess when classical scaling assumptions are reliable in simulations of two-dimensional turbulent flows.</p>
-          <ul><li>Simulate forced-dissipative 2D turbulence with linear friction.</li><li>Suppress vortex formation using fractal Fourier decimation, randomly removing Fourier modes to reduce effective dimension.</li><li>Compare energy spectra, inverse energy fluxes, and shell-to-shell transfers with and without vortices.</li></ul>
-          <p><b>Evidence signal:</b> Vortex-suppressed simulations recover classical scaling even with localised large-scale dissipation, while shell-to-shell transfers remain nearly identical to standard simulations.</p>
-          <p><b>Watch item:</b> Fourier decimation modifies the dynamics, and the inferred vortex-suppression threshold, 1.9995 &lt; D_c ≤ 2, remains narrowly bounded rather than precisely established.</p>
-          <div class="tags"><span>#TwoDimensionalTurbulence</span> <span>#CoherentVortices</span> <span>#InverseEnergyCascade</span> <span>#FourierDecimation</span> <span>#ComputationalFluidDynamics</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>42</strong></div>
-        <p class="date">2026-12-04</p>
-        <h2>Optimal Topology Transitions in Microlattice Heat Sinks</h2>
-        <p class="authors">Saksham Sharma</p>
-        <p class="abstract">We study how microlattice based unit cell topologies balance trade-off between cooling efficiency and pumping cost in heat sinks relevant to industrial thermal energy management. Sensitivity analysis of optimal topology transition bands (introduced here as Type-I and Type-II) reveals three regimes where marginal background cooling costs govern whether accompanying topology improves or worsens the power usage effectiveness of the heat sink. To establish this, we first construct a graph-based analytical framework to solve the underlying thermal conduction-convection problem without fluid flow, using Steklov operator which couple harmonic modes between spherical junctions and cylindrical struts. This modal analytical approach reveals that the convective heat coefficient exerts an order of magnitude greater influence on the unit cell temperature field in comparison to the thermal conductivity for the spherical junctions (when scaled w.r.t. struts). We couple this framework with Darcy-Forchheimer fluid flow model to identify optimal lattice topology by minimizing the average temperature of base struts and pumping cost for a fixed power input. In doing so, we identify two regimes of optimal topology transitions, Type-I and Type-II bands, wherein the former is nearly an order of magnitude more sensitive than latter w.r.t. change in background convection coefficient. We finish by demonstrating utility of these regimes in a data center, where the comparison between marginal background cooling cost and Type-I and Type-II (pumping cost) sensitivities leads to three regimes: optimal topologies of unit cells in each either favoring or opposing the improvement of power usage effectiveness of the accompanying heat sink system in a data center.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.06815v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.06815v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Optimal microlattice topology transitions fall into Type-I and Type-II bands whose pumping-cost sensitivities, compared with marginal background cooling costs, determine whether topology changes improve or worsen power usage effectiveness.</p>
-          <p><b>Engineering relevance:</b> Microlattice heat-sink design should balance local cooling and pumping demand against system-level cooling costs, particularly in data centers.</p>
-          <ul><li>Model conduction–convection using a graph-based Steklov operator coupling spherical junctions and cylindrical struts.</li><li>Couple the thermal framework with Darcy–Forchheimer flow to optimize base-strut temperature and pumping cost at fixed power input.</li><li>Analyze transition-band sensitivity to background convection and its implications for data-center power usage effectiveness.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports roughly tenfold greater temperature-field sensitivity to convection than to scaled junction conductivity, and nearly tenfold greater background-convection sensitivity for Type-I transitions than Type-II.</p>
-          <p><b>Watch item:</b> The abstract reports no experimental validation, so practical deployment requires checking the thermal and flow models against manufactured lattices and operating conditions.</p>
-          <div class="tags"><span>#Microlattice</span> <span>#HeatSinks</span> <span>#ThermalManagement</span> <span>#TopologyOptimization</span> <span>#DataCenterCooling</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>CFD Surrogates</span><span>arXiv</span><strong>42</strong></div>
-        <p class="date">2026-12-04</p>
-        <h2>Operator-based ensemble-averaging framework for far-field decomposition in multiphase balance equations</h2>
-        <p class="authors">Thomas Pähtz</p>
-        <p class="abstract">In multiphase balance equations, derived by statistically averaging the microscopic dynamics of multifluid or fluid--particle systems, the interfacial interaction terms are commonly decomposed into far-field contributions associated with the background flow and disturbance-field contributions arising from phase differences such as relative motion. For the momentum balances, this yields the generalized-buoyancy and generalized-drag force densities. However, given a microscopic internal surface flux $Φ^0$ of a physical property density $f^0$, there is no consensus about what constitutes its far field $\hatΦ$ and the corresponding disturbance $Φ^0-\hatΦ$. To address this problem, I develop a general operator-based ensemble-averaging framework that represents standard phase and interface averages, particle-centered averages, and others in a unified operator notation. Within this framework, interfacial interaction terms are of the form $\mathcal{M}\nabla\cdotΦ^0$, where $\mathcal{M}$ is a generalized phase averaging operator. I show that the term $\mathcal{M}(\nabla\cdotΦ^0-\overline{\nabla\cdotΦ})$, where the overbar denotes the generalized mixture average, always encodes a phase&#x27;s entire surface-flux-induced rate of change of $f^0$ relative to the mixture. I propose that this term is precisely the disturbance-field contribution to the interaction, and demonstrate that, for every admissible choice of averaging operators, there is a macroscopic flux $\hatΦ$ such that $\overline{\nabla\cdotΦ}=\nabla\cdot\hatΦ$. The resulting far-field interaction $\mathcal{M}\nabla\cdot\hatΦ$ is fully consistent with recent particle-resolved simulations designed to test closures for the generalized-buoyancy force density in disperse two-phase flow. For such flow, I also propose a general micromechanical expression for the undisturbed flow velocity.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.06727v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.06727v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A unified averaging framework defines far-field and disturbance contributions by separating mixture-averaged flux divergence from each phase’s relative response.</p>
-          <p><b>Engineering relevance:</b> The framework provides a consistent theoretical basis for generalized-buoyancy and drag closures in multiphase flow models.</p>
-          <ul><li>Represent phase, interface, and particle-centered averages using generalized operators.</li><li>Define the disturbance contribution as the phase-averaged deviation from mixture-averaged flux divergence.</li><li>Establish a macroscopic far-field flux for every admissible averaging choice.</li></ul>
-          <p><b>Evidence signal:</b> The derived far-field interaction is reported to be consistent with recent particle-resolved simulations testing generalized-buoyancy closures in disperse two-phase flow.</p>
-          <p><b>Watch item:</b> Practical use requires admissible averaging operators and closure models; the abstract reports no quantitative accuracy metrics.</p>
-          <div class="tags"><span>#MultiphaseFlow</span> <span>#EnsembleAveraging</span> <span>#CFD</span> <span>#GeneralizedBuoyancy</span> <span>#ClosureModeling</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Turbulence</span><span>arXiv</span><strong>42</strong></div>
-        <p class="date">2026-12-04</p>
-        <h2>Split-element sampling for FR-DG WMLES on tetrahedral mesh with application to NASA CRM-HL model</h2>
-        <p class="authors">Lai Wang</p>
-        <p class="abstract">We conduct an evaluation of flux reconstruction/discontinuous Galerkin (FR-DG) wall modeled large eddy simulation (WMLES) for industrial applications. We propose to use split-element sampling instead of first layer element sampling to mitigate log layer mismatch on tetrahedral meshes. An element touching the wall is split into 8 child tretrahedra elements such that the mean at the wall-parallel face of the apex child is used for wall model sampling. This approach maintains a compact sampling for unstructured tetrahedral meshes, which is suitable to multi-GPU computing. The proposed method does not need any surface friction calibration, opposed to first layer element sampling demonstrated by channel flow simulations. Furthermore, we discuss the impact of Vreman subgrid-scale model on separation prediction via studying the periodic hill problem. It was found that separation prediction of WMLES+SGS modeling is very sensitive to the filter width in outer layer. Consistently, when simulating NASA common research model high lift model (CRM-HL) at post stall condition, the SGS viscosity dictated prediction of inboard separation in free-air simulations. We recommend using element filter width for Vreman SGS model to predict separation on coarse grids. Being able to correctly predict the major physics using around 50--60M degrees of freedom per equation is a good demonstration of the developed DG-FR WMLES framework for industrial applications.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.06705v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.06705v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Split-element wall sampling mitigates log-layer mismatch in FR-DG wall-modeled LES on tetrahedral meshes without surface-friction calibration.</p>
-          <p><b>Engineering relevance:</b> Compact sampling supports multi-GPU simulations of industrial high-lift aerodynamics, with major flow physics captured at roughly 50–60 million degrees of freedom per equation.</p>
-          <ul><li>Split each wall-touching tetrahedron into eight child tetrahedra.</li><li>Sample the wall model using the mean on the apex child’s wall-parallel face.</li><li>Use element filter width for the Vreman SGS model on coarse grids.</li></ul>
-          <p><b>Evidence signal:</b> Evaluation spans channel flow, periodic-hill separation, and NASA CRM-HL post-stall free-air simulations.</p>
-          <p><b>Watch item:</b> Separation predictions remain highly sensitive to outer-layer SGS filter width and the resulting modeled viscosity.</p>
-          <div class="tags"><span>#FluidMechanics</span> <span>#WMLES</span> <span>#DiscontinuousGalerkin</span> <span>#TurbulenceModeling</span> <span>#HighLiftAerodynamics</span></div>
+          <p><b>Key insight:</b> A curvilinear lattice Boltzmann method preserves exact streaming on wall-clustered grids while capturing three-dimensional Taylor–Couette transition.</p>
+          <p><b>Engineering relevance:</b> Body-fitted wall clustering offers a way to redistribute resolution near curved walls, but accuracy and stability depend on balancing wall and core resolution.</p>
+          <ul><li>Use local metrics and Christoffel connection sources for interpolation-free streaming on the computational lattice.</li><li>Apply a two-rate hybrid stress correction to separate metric-isotropic and metric-deviatoric third-moment defects while maintaining zero net normal wall flux.</li><li>Assess transition accuracy against high-order DNS and probe numerical stability with frozen-base eigenvalue analysis.</li></ul>
+          <p><b>Evidence signal:</b> The uniform body-fitted solver closely matches high-order DNS, yields lower errors than tested Cartesian curved-wall closures at matched resolution, and conserves mass without restoration; wall clustering preserves transitional evolution.</p>
+          <p><b>Watch item:</b> Localized inner-wall numerical modes require joint selection of grid stretching and bulk relaxation; stress correction alone does not ensure stability.</p>
+          <div class="tags"><span>#LatticeBoltzmann</span> <span>#CurvilinearGrids</span> <span>#TaylorCouetteFlow</span> <span>#TransitionalFlow</span> <span>#ComputationalFluidDynamics</span></div>
         </section>
       </article>
     </section>

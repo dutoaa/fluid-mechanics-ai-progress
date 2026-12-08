@@ -1,13 +1,13 @@
 {
-  "key_insight": "An asymptotic-preserving PINN builds low-Mach structure into its architecture, allowing one trained model to serve multiple Mach numbers without the deterioration seen in vanilla compressible PINNs.",
-  "engineering_relevance": "The approach offers accurate weakly compressible flow surrogates across Mach numbers while enforcing the leading-order incompressibility constraint.",
+  "key_insight": "An asymptotic-preserving PINN separates low-Mach flow components so one trained network serves multiple Mach numbers without the deterioration seen in vanilla compressible PINNs.",
+  "engineering_relevance": "The approach offers a reusable neural surrogate for weakly compressible flows while enforcing the leading-order incompressibility constraint.",
   "method": [
-    "Expand density and velocity into leading-order fields and ε² corrections.",
-    "Apply an exact discrete Leray projection to leading-order velocity and spectral elliptic solves to constrained corrections.",
+    "Expand density and velocity into leading-order fields and Mach-squared corrections.",
+    "Apply an exact discrete Leray projection to the leading velocity and spectral elliptic solves to constrained correction fields.",
     "Learn only the solenoidal velocity correction using a derived vorticity closure."
   ],
-  "evidence_signal": "Taylor–Green tests achieved velocity errors below 2% across ε = 10⁻³–10⁻¹; with four reference snapshots per Mach number, Kelvin–Helmholtz interpolation errors were up to 3× smaller than vanilla PINNs and 2–6× smaller than a data-only network.",
-  "watch_item": "Residual-only training failed to reproduce Kelvin–Helmholtz roll-up, and no tested method reliably extrapolated beyond the final reference snapshot.",
+  "evidence_signal": "Taylor–Green tests achieved velocity errors below 2% across Mach numbers 0.001–0.1; with four reference snapshots per Mach number, Kelvin–Helmholtz interpolation errors were up to 3× smaller than equally supervised vanilla PINNs.",
+  "watch_item": "Residual-only training did not reproduce Kelvin–Helmholtz roll-up, and no tested method extrapolated reliably beyond the last reference snapshot.",
   "hashtags": [
     "#PhysicsInformedNeuralNetworks",
     "#AsymptoticPreserving",
@@ -21,6 +21,6 @@
   "paper_title": "Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime",
   "paper_date": "2026-12-03",
   "paper_category": "CFD Surrogates",
-  "generated_at": "2026-12-07T21:32:12",
+  "generated_at": "2026-12-08T20:06:51",
   "generator": "openai"
 }
