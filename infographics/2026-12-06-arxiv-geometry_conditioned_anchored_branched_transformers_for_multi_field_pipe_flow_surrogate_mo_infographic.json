@@ -1,19 +1,19 @@
 {
-  "key_insight": "Geometry-conditioned AB-UPT enables multi-field pipe-flow prediction from archived CFD results, but field-wise fusion beats both constituent models on only 6 of 15 additional fields.",
-  "engineering_relevance": "The workflow supports reuse of industrial CFD archives for surrogate modeling, but is not a verified CFD replacement or evidence of unseen-geometry generalization.",
+  "key_insight": "A geometry-conditioned transformer workflow reuses pipe-flow CFD archives for 20-field prediction, but validation-selected fusion beats both constituent models on only 6 of 15 additional fields.",
+  "engineering_relevance": "The workflow supports reuse of archived pipe-flow simulations for surrogate development, but is not a verified CFD replacement.",
   "method": [
     "Convert saved SOLIDWORKS results into approximate boundary point clouds and masked surface–volume labels.",
-    "Condition additional prediction heads on features from a frozen pressure–velocity dual expert.",
-    "Add anchor-based slice attention and geometric experts, then select field-wise fusion weights on validation data before test evaluation."
+    "Condition additional prediction heads on frozen pressure–velocity expert features; enhance them with anchor-based slice attention and geometric experts.",
+    "Select field-wise fusion weights on validation cases and freeze them before testing."
   ],
-  "evidence_signal": "Across 631 cases split 527/52/52 for training/validation/test with 20 output channels, fusion achieves pooled test R² of 0.974 for density, 0.867 for wall distance, and 0.698 for turbulent viscosity.",
-  "watch_item": "Negative shear-stress-Z and friction-coefficient scores, sparse wall labels, and substantial case-level density errors warrant a fresh grouped hold-out and separate module ablations before engineering use.",
+  "evidence_signal": "Across 631 cases split 527/52/52 for training/validation/testing, pooled test R² reached 0.974 for density, 0.867 for wall distance, and 0.698 for turbulent viscosity.",
+  "watch_item": "Sparse wall labels, negative R² for shear stress Z and friction coefficient, and substantial case-level density errors limit applicability; unseen-geometry generalization remains unverified.",
   "hashtags": [
     "#AIFluidMechanics",
     "#CFDSurrogates",
     "#PipeFlow",
-    "#GeometryConditionedTransformers",
-    "#MultiFieldLearning"
+    "#PhysicsTransformers",
+    "#TurbulenceModeling"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Geometry-Conditioned Anchored-Branched Transformers for Multi-Field Pipe-Flow Surrogate Modeling",
   "paper_date": "2026-12-06",
   "paper_category": "Turbulence",
-  "generated_at": "2026-12-08T20:06:42",
+  "generated_at": "2026-12-09T23:11:56",
   "generator": "openai"
 }
