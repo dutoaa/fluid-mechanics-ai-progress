@@ -24,21 +24,21 @@
         "url": "https://arxiv.org/pdf/2612.16617v1"
       }
     ],
-    "score": 77,
+    "score": 72,
     "infographic": {
-      "key_insight": "Time-varying normalization improves PINN reconstruction of unsteady flows, especially when field magnitudes are small or temporal variation is strong.",
-      "engineering_relevance": "The method could improve sparse-observation flow reconstruction for engineering systems with changing operating conditions.",
+      "key_insight": "Time-varying normalization improves PINN reconstruction of unsteady flows, with larger gains over global normalization when flow magnitudes are small or temporal variation is stronger.",
+      "engineering_relevance": "The method could improve reconstruction of transient flow fields from sparse measurements without requiring a larger neural network.",
       "method": [
-        "Estimate time-varying normalization statistics from sparse flow observations.",
-        "Normalize flow variables using these evolving statistics.",
+        "Estimate time-varying flow statistics from sparse observations.",
+        "Use these statistics to normalize flow variables over time.",
         "Include temporal derivatives of the statistics in the transformed governing equations."
       ],
-      "evidence_signal": "Across Beltrami flow, the Lamb–Oseen vortex, and cylinder flows with decaying and growing inlet velocities, TVN achieved lower relative L2 errors than unnormalized and global-normalization baselines for every evaluated variable.",
-      "watch_item": "Performance may depend on reliably estimating time-varying statistics and their temporal derivatives from sparse, potentially noisy observations.",
+      "evidence_signal": "Across Beltrami flow, the Lamb–Oseen vortex, and cylinder flows with decaying and growing inlet velocities, TVN reduced relative L2 errors for all evaluated variables compared with both unnormalized and global-normalization baselines.",
+      "watch_item": "Performance may depend on reliably estimating time-varying statistics and their temporal derivatives from sparse or noisy observations.",
       "hashtags": [
         "#PhysicsInformedML",
-        "#PINNs",
         "#FluidMechanics",
+        "#PINNs",
         "#FlowReconstruction",
         "#TimeVaryingNormalization"
       ],
@@ -48,7 +48,7 @@
       "paper_title": "Improving physics-informed reconstruction of unsteady flows with time-varying normalization",
       "paper_date": "2026-12-10",
       "paper_category": "Physics-Informed ML",
-      "generated_at": "2026-12-12T01:17:20",
+      "generated_at": "2026-12-12T23:49:34",
       "generator": "openai"
     }
   },
@@ -78,17 +78,17 @@
         "url": "https://arxiv.org/pdf/2612.17101v1"
       }
     ],
-    "score": 74,
+    "score": 69,
     "infographic": {
-      "key_insight": "Navier–Stokes-guided diffusion reveals distinct turbulent flow states consistent with the same sparse observations, exposing structures that measurements cannot uniquely resolve.",
-      "engineering_relevance": "Identifying unobservable flow structures could inform sensor placement, improve flow reconstruction and support uncertainty quantification in data assimilation.",
+      "key_insight": "Dynamics-guided diffusion reveals distinct turbulent flow states consistent with the same sparse observations, exposing structures that measurements cannot uniquely resolve.",
+      "engineering_relevance": "Identifying unobservable flow structures could guide sensor placement, improve flow reconstruction, and support uncertainty quantification in data assimilation.",
       "method": [
-        "Learn a generative diffusion prior of the turbulent attractor.",
-        "Condition sampling on spatio-temporal observations while strongly enforcing Navier–Stokes dynamics.",
-        "Analyze sampled ensembles to identify unobservable structures and their dynamical signatures."
+        "Learn a generative diffusion prior over the turbulent attractor.",
+        "Condition sampling on spatio-temporal observations while strongly enforcing the Navier–Stokes equations.",
+        "Analyze sampled ensembles to identify unobservable structures and their relationship to flow dynamics."
       ],
-      "evidence_signal": "For two-dimensional Kolmogorov flow at Re = 400, coarse-grained measurements admit multiple sampled solutions on the turbulent attractor, with ambiguity linked to local flow dynamics and observability modes.",
-      "watch_item": "Demonstration is limited to two-dimensional Kolmogorov flow; applicability to three-dimensional engineering turbulence remains unestablished.",
+      "evidence_signal": "In two-dimensional Kolmogorov flow at Re = 400, coarse-grained measurements admit multiple attractor-consistent solutions, with unobservable structures linked to specific flow regions and weak sensor influence.",
+      "watch_item": "Evidence is limited to a two-dimensional flow configuration; applicability to three-dimensional engineering turbulence remains to be established.",
       "hashtags": [
         "#AIFluidMechanics",
         "#Turbulence",
@@ -102,7 +102,7 @@
       "paper_title": "Non-unique interpretations of turbulence measurements using dynamics-guided diffusion",
       "paper_date": "2026-12-10",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:22",
+      "generated_at": "2026-12-12T23:49:36",
       "generator": "openai"
     }
   },
@@ -133,23 +133,23 @@
         "url": "https://arxiv.org/pdf/2612.16714v1"
       }
     ],
-    "score": 70,
+    "score": 65,
     "infographic": {
-      "key_insight": "In a 1D nozzle CFD benchmark, LuGo achieved 28–56× end-to-end speed-ups over baseline HHL without sacrificing accuracy or fidelity, but circuits remain too deep for current quantum hardware.",
-      "engineering_relevance": "The study benchmarks quantum linear solvers inside an implicit CFD workflow, clarifying practical barriers to future aerospace simulation acceleration.",
+      "key_insight": "LuGo achieves 28–56× end-to-end speed-ups over baseline HHL in simulated quantum CFD solves without sacrificing accuracy or fidelity, but circuits remain too deep for current hardware.",
+      "engineering_relevance": "The benchmark tests quantum linear solvers within an implicit CFD workflow, helping assess their readiness for aerospace simulation.",
       "method": [
-        "Solve the implicit Euler-equation linear system at each Newton iteration using a hybrid quantum–classical workflow.",
+        "Solve the linear system at each Newton iteration of implicitly discretized Euler equations.",
         "Compare canonical HHL with LuGo’s optimized quantum phase estimation.",
-        "Evaluate supersonic flow in a 1D divergent nozzle using ideal statevector and finite-shot simulators."
+        "Benchmark supersonic flow in a 1D divergent nozzle using ideal statevector and finite-shot simulators."
       ],
-      "evidence_signal": "HHL reproduced the classical solution, requiring about 100,000 shots to reach 2% relative error; a structured rewrite of LuGo’s phase-estimation circuit reduced depth by roughly another order of magnitude.",
-      "watch_item": "The reported speed-ups are over baseline HHL, not classical CFD solvers, and increasing matrix condition numbers raise circuit cost and reduce accuracy and consistency.",
+      "evidence_signal": "HHL reproduces the classical solution, but approximately 100,000 shots are needed for 2% relative error; an additional structured rewrite of LuGo’s phase-estimation circuit reduces depth by roughly an order of magnitude.",
+      "watch_item": "These simulator results do not establish quantum advantage over classical CFD; growing matrix condition numbers increase circuit cost and affect accuracy and variability.",
       "hashtags": [
         "#QuantumComputing",
         "#ComputationalFluidDynamics",
         "#QuantumLinearSolvers",
         "#AerospaceEngineering",
-        "#ScientificBenchmarking"
+        "#QuantumBenchmarking"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -157,7 +157,7 @@
       "paper_title": "Benchmarking of Quantum Linear System Algorithms for Computational Fluid Dynamics in Aerospace Engineering",
       "paper_date": "2026-12-10",
       "paper_category": "CFD Surrogates",
-      "generated_at": "2026-12-12T01:17:24",
+      "generated_at": "2026-12-12T23:49:39",
       "generator": "openai"
     }
   },
@@ -190,17 +190,17 @@
         "url": "https://arxiv.org/pdf/2612.16505v1"
       }
     ],
-    "score": 68,
+    "score": 63,
     "infographic": {
-      "key_insight": "A wavenumber-resolved signal-to-noise crossover explains why diffusion models recover large turbulent scales before small ones and links faster band reconstruction to higher spectral error.",
-      "engineering_relevance": "Spectrum-aware diffusion schedules could improve small-scale fidelity in turbulent-flow surrogates by allocating more reverse steps to difficult spectral bands.",
+      "key_insight": "A wavenumber-resolved signal-to-noise analysis explains why diffusion models recover large turbulent scales before small scales and links faster spectral crossover to greater reconstruction error.",
+      "engineering_relevance": "Spectrum-aware noise schedules could improve small-scale fidelity in turbulence surrogates by allocating more reverse-diffusion steps to difficult spectral bands.",
       "method": [
         "Decompose the noised DDPM power spectrum into signal and noise contributions.",
-        "Define the crossover wavenumber where signal and noise have equal power to predict reconstruction order.",
-        "Invert the crossover condition to construct schedules with target-spectrum-matched per-band budgets."
+        "Define the crossover wavenumber where signal and noise powers are equal to predict spectral recovery order.",
+        "Invert the crossover condition to construct schedules with per-band budgets matched to a target spectrum."
       ],
-      "evidence_signal": "Across 28 DDPMs spanning seven forcings and four power-law scheduler exponents, measured crossovers matched predictions within a few wavenumbers, and spectral bands recovered in the predicted reverse order.",
-      "watch_item": "Spectral accuracy does not guarantee accurate fourth-order statistics, and within-schedule error dependence on per-band step count was weak.",
+      "evidence_signal": "Across 28 DDPMs spanning seven forcings and four power-law scheduler exponents, crossover predictions agreed within a few wavenumbers and spectral recovery followed the predicted order.",
+      "watch_item": "Better spectra do not guarantee accurate fourth-order statistics, and within a single schedule the relationship between per-band step count and error was weak.",
       "hashtags": [
         "#AIFluidMechanics",
         "#DiffusionModels",
@@ -214,7 +214,7 @@
       "paper_title": "Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction",
       "paper_date": "2026-12-10",
       "paper_category": "CFD Surrogates",
-      "generated_at": "2026-12-12T01:17:25",
+      "generated_at": "2026-12-12T23:49:40",
       "generator": "openai"
     }
   },
@@ -244,23 +244,23 @@
         "url": "https://arxiv.org/pdf/2612.09377v1"
       }
     ],
-    "score": 68,
+    "score": 63,
     "infographic": {
-      "key_insight": "Geometry-conditioned transformer surrogates reuse pipe-flow CFD archives to predict 20 fields, but field-wise fusion improves on both constituent models for only 6 of 15 additional fields.",
-      "engineering_relevance": "The workflow enables reuse of archived CFD results for multi-field prediction, but is not a verified CFD replacement or evidence of unseen-geometry generalization.",
+      "key_insight": "A geometry-conditioned transformer workflow enables multi-field pipe-flow surrogates from archived CFD results, but field-wise fusion improves on both constituent models for only 6 of 15 additional fields.",
+      "engineering_relevance": "The workflow supports reuse of industrial CFD archives for surrogate development, without establishing a verified CFD replacement or generalization to unseen geometries.",
       "method": [
         "Convert saved SOLIDWORKS results into approximate boundary point clouds and masked surface-volume labels.",
-        "Use frozen pressure–velocity expert features to condition additional field heads; enhance with anchor-based slice attention and geometric experts.",
-        "Select field-wise fusion weights on validation cases and freeze them before testing."
+        "Condition additional prediction heads on frozen pressure–velocity expert features, with an enhanced variant adding anchor-based slice attention and geometric experts.",
+        "Select field-wise fusion weights on validation cases and freeze them before test evaluation."
       ],
-      "evidence_signal": "The 631-case experiment used a 527/52/52 train/validation/test split; fusion achieved pooled test R² of 0.974 for density, 0.867 for wall distance, and 0.698 for turbulent viscosity.",
-      "watch_item": "Sparse wall labels, negative scores for shear stress Z and friction coefficient, and substantial case-level density errors warrant a fresh grouped hold-out and separate module ablations before engineering use.",
+      "evidence_signal": "The 20-channel experiment uses 631 cases split 527/52/52 for training/validation/test; pooled test R² reaches 0.974 for density, 0.867 for wall distance, and 0.698 for turbulent viscosity.",
+      "watch_item": "Weak Y-velocity performance, negative shear-stress-Z and friction-coefficient scores, sparse wall labels, and large case-level density errors limit engineering use; fresh grouped hold-out testing and module ablations remain necessary.",
       "hashtags": [
         "#AIFluidMechanics",
         "#CFDSurrogates",
         "#PipeFlow",
         "#GeometryConditionedTransformers",
-        "#Turbulence"
+        "#MultiFieldLearning"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -268,7 +268,7 @@
       "paper_title": "Geometry-Conditioned Anchored-Branched Transformers for Multi-Field Pipe-Flow Surrogate Modeling",
       "paper_date": "2026-12-06",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:27",
+      "generated_at": "2026-12-12T23:49:42",
       "generator": "openai"
     }
   },
@@ -297,21 +297,21 @@
         "url": "https://arxiv.org/pdf/2612.16643v1"
       }
     ],
-    "score": 61,
+    "score": 56,
     "infographic": {
-      "key_insight": "Below the coil–stretch transition, polymers add damping that strengthens toward a coherent vortex’s center, suppressing its central velocity in two-dimensional turbulence.",
-      "engineering_relevance": "The findings may inform polymer-based flow control where coherent vortices arise in approximately two-dimensional turbulent flows.",
+      "key_insight": "Below the coil–stretch transition, polymer stresses add damping that strengthens toward a coherent vortex’s center, suppressing its central velocity in two-dimensional turbulence.",
+      "engineering_relevance": "The findings may inform polymer-based flow control by clarifying how additives weaken coherent vortex cores in two-dimensional turbulent flows.",
       "method": [
-        "Theoretical analysis of a coherent vortex generated by the inverse energy cascade.",
-        "Analytical calculation of the first polymer contribution to the stress tensor below the coil–stretch transition.",
+        "Theoretical analysis of an inverse-cascade-generated coherent vortex.",
+        "Analytical calculation of the leading polymer stress contribution below the coil–stretch transition.",
         "Examination of bottom-friction-dominated and viscosity-dominated regimes."
       ],
-      "evidence_signal": "Analytical results predict stronger damping toward the vortex center in both regimes; the abstract reports no experimental or numerical validation.",
-      "watch_item": "The analysis concerns two-dimensional flow below the coil–stretch transition, so applicability to three-dimensional flows or stronger polymer stretching remains unestablished.",
+      "evidence_signal": "Analytical results predict center-enhanced damping in both regimes; the abstract reports no experimental or numerical validation.",
+      "watch_item": "Applicability beyond the below-transition, two-dimensional setting requires validation.",
       "hashtags": [
         "#FluidMechanics",
         "#TwoDimensionalTurbulence",
-        "#PolymerFlows",
+        "#PolymerDynamics",
         "#CoherentVortices",
         "#FlowControl"
       ],
@@ -321,7 +321,7 @@
       "paper_title": "Influence of polymers on coherent vortices in 2d turbulence",
       "paper_date": "2026-12-10",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:29",
+      "generated_at": "2026-12-12T23:49:44",
       "generator": "openai"
     }
   },
@@ -350,22 +350,22 @@
         "url": "https://arxiv.org/pdf/2612.16670v1"
       }
     ],
-    "score": 60,
+    "score": 55,
     "infographic": {
-      "key_insight": "Matching the curl of turbulent forcing filters out information irrelevant to mean-flow driving and improves velocity recovery, but eddy viscosity cannot represent every driving component.",
-      "engineering_relevance": "Targeting dynamically relevant information can improve eddy-viscosity calibration for RANS models while clarifying accuracy limits imposed by the closure structure.",
+      "key_insight": "Matching the curl of turbulent forcing filters out information irrelevant to mean-flow dynamics and improves velocity recovery, but eddy-viscosity restrictions still impose irreducible error.",
+      "engineering_relevance": "Eddy-viscosity closure development can prioritize mean-flow-driving information while accounting for what the closure structure cannot represent.",
       "method": [
-        "Formulate viscosity–strain inversions targeting Reynolds stress, turbulent forcing, and forcing curl.",
+        "Formulate viscosity-strain inversions targeting Reynolds stress, turbulent forcing, and forcing curl.",
         "Use a controlled analytical construction to isolate information filtering and representational limits.",
-        "Evaluate velocity recovery and eddy-viscosity behavior in periodic-hill flows."
+        "Evaluate velocity recovery and eddy-viscosity fluctuations in periodic-hill flows."
       ],
-      "evidence_signal": "Analytical and periodic-hill evaluations show successively improved velocity recovery from stress to force to curl matching, with curl matching also reducing viscosity fluctuations where the inverse operator weakens.",
-      "watch_item": "Driving components outside the eddy-viscosity formulation's representational capacity impose irreducible error, even with a better inversion target.",
+      "evidence_signal": "Analytical and periodic-hill evaluations show progressively better velocity recovery from tensor to force to curl matching, with curl matching also reducing viscosity fluctuations where the inverse operator weakens.",
+      "watch_item": "Even curl-based inversion cannot recover driving components outside the eddy-viscosity formulation's representational capacity.",
       "hashtags": [
         "#FluidMechanics",
         "#CFD",
-        "#RANS",
         "#TurbulenceModeling",
+        "#EddyViscosity",
         "#InverseProblems"
       ],
       "model": "gpt-6.1-sol",
@@ -374,7 +374,7 @@
       "paper_title": "On the dynamical information proper to an eddy-viscosity formulation and its representational restrictions",
       "paper_date": "2026-12-10",
       "paper_category": "CFD Surrogates",
-      "generated_at": "2026-12-12T01:17:31",
+      "generated_at": "2026-12-12T23:49:45",
       "generator": "openai"
     }
   },
@@ -404,23 +404,23 @@
         "url": "https://arxiv.org/pdf/2612.16623v1"
       }
     ],
-    "score": 60,
+    "score": 55,
     "infographic": {
-      "key_insight": "Persistent material identity provides a geometric foundation linking incompressible Euler dynamics, vortex-filament actions, and circulation topology.",
-      "engineering_relevance": "The framework could guide structure-preserving vortex methods for inviscid flow simulation, although engineering performance is not demonstrated.",
+      "key_insight": "Persistent material identity provides a geometric foundation linking incompressible Euler flow, vortex-filament actions, and vortex-tube circulation topology.",
+      "engineering_relevance": "The framework could inform structure-preserving vortex models for idealized incompressible flows, although engineering performance is not demonstrated.",
       "method": [
-        "Combine material-redesignation symmetry with variational mechanics and Raychaudhuri compatibility to derive Euler momentum and pressure equations.",
-        "Restrict Eulerian Hamiltonian and symplectic structures to line-supported vorticity to construct vortex-filament equations and actions.",
+        "Combine material-redesignation symmetry with variational mechanics and Raychaudhuri compatibility to recover Euler momentum and pressure Poisson equations.",
+        "Restrict Eulerian Hamiltonian and symplectic structures to line-supported vorticity to derive filament dynamics and the Rasetti–Regge action term.",
         "Construct continuum vortex tubes as weak limits of circulation-carrying filament assemblies."
       ],
-      "evidence_signal": "The abstract reports analytical derivations and topology results, but no numerical benchmarks, datasets, or experimental validation.",
-      "watch_item": "Computational use requires careful Biot–Savart regularization; the stated Galilei quasi-invariance result is restricted to zero-winding configurations in periodic domains.",
+      "evidence_signal": "The abstract reports analytical derivations and topology results, but no numerical benchmarks, experimental data, or AI evaluation.",
+      "watch_item": "Practical discretization must address Biot–Savart regularization and tangential reparametrization freedom; the stated Galilei quasi-invariance applies to the zero-winding sector of periodic domains.",
       "hashtags": [
         "#FluidMechanics",
         "#VortexDynamics",
         "#GeometricMechanics",
-        "#EulerEquations",
-        "#StructurePreservingMethods"
+        "#IncompressibleEuler",
+        "#ComputationalFluidDynamics"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -428,7 +428,7 @@
       "paper_title": "A Geometric Approach to Eulerian Vortex Dynamics: From Aristotelian Material Identity to Vortex-Filament Actions",
       "paper_date": "2026-12-10",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:33",
+      "generated_at": "2026-12-12T23:49:47",
       "generator": "openai"
     }
   },
@@ -457,17 +457,17 @@
         "url": "https://arxiv.org/pdf/2612.16132v1"
       }
     ],
-    "score": 60,
+    "score": 55,
     "infographic": {
-      "key_insight": "For fixed outlet height and exit flow, channel convergence shifts transverse injection upstream and reduces the maximum screen pressure difference, while divergence shifts injection toward the outlet.",
-      "engineering_relevance": "Tapered screen-channel liquid acquisition devices could reduce pressure differences that approach the porous screen’s capillary bubble-point limit.",
+      "key_insight": "For the examined channels with fixed outlet height and exit flow, convergence shifts transverse injection upstream and reduces the maximum screen pressure difference, while divergence shifts injection toward the outlet.",
+      "engineering_relevance": "Channel tapering could help screen-channel liquid acquisition devices manage pressure differences relative to the screen’s capillary bubble-point limit.",
       "method": [
-        "Combine porous-channel and slender-channel theories in a local-similarity ODE.",
-        "Use the predicted outlet velocity profile to close a Kármán–Pohlhausen momentum equation.",
-        "Couple momentum with a Darcy–Forchheimer law for pressure-dependent injection."
+        "Combine porous-channel and slender-channel theories in a local-similarity velocity-profile model.",
+        "Use the outlet profile to close a Kármán–Pohlhausen momentum equation coupled to pressure-dependent Darcy–Forchheimer injection.",
+        "Recover parallel-wall Berman flow and impermeable slender-wedge flow as limiting cases."
       ],
       "evidence_signal": "Comparisons with classical solutions, straight-channel measurements, and two-dimensional simulations show that the model captures velocity and pressure trends.",
-      "watch_item": "When tapering and injection coexist, neglecting longitudinal velocity-profile evolution remains an approximation.",
+      "watch_item": "When tapering and injection occur together, neglecting longitudinal profile evolution remains an approximation.",
       "hashtags": [
         "#FluidMechanics",
         "#SlenderChannelFlow",
@@ -481,7 +481,7 @@
       "paper_title": "Theoretical Analysis of Slender Channel Flows with Transverse Injection",
       "paper_date": "2026-12-10",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:34",
+      "generated_at": "2026-12-12T23:49:49",
       "generator": "openai"
     }
   },
@@ -511,22 +511,22 @@
         "url": "https://arxiv.org/pdf/2612.16709v1"
       }
     ],
-    "score": 59,
+    "score": 54,
     "infographic": {
       "key_insight": "Large-scale flow geometry shapes inertial-particle settling, while increasing inertia and gravitational drift align trajectories with gravity and weaken coupling to coherent flow structures.",
-      "engineering_relevance": "Predicting particle transport in turbulent systems may require accounting for persistent circulation geometry, not just turbulence intensity and particle properties.",
+      "engineering_relevance": "Settling predictions in turbulent particle-transport systems should account for persistent circulation geometry rather than turbulence intensity alone.",
       "method": [
         "Combine von Kármán flow experiments with particle-laden Taylor–Green direct numerical simulations.",
-        "Measure settling and trajectory orientations across broad ranges of particle inertia and gravity.",
-        "Model orientation statistics using mean drift, velocity-fluctuation amplitude and anisotropy."
+        "Measure trajectory-orientation statistics across broad particle-inertia and gravity ranges.",
+        "Model orientations using mean particle drift and velocity-fluctuation amplitude and anisotropy."
       ],
-      "evidence_signal": "Settling shifts from enhancement toward hindrance as the Stokes–Rouse number increases, and the statistical model quantitatively reproduces orientation distributions in both experiments and simulations.",
-      "watch_item": "Generality beyond the two studied flow geometries, particularly for the simulation-derived crossing-length prediction, remains to be established.",
+      "evidence_signal": "Experiments and simulations show a transition from settling enhancement toward hindrance as the Stokes–Rouse number increases, and the statistical model quantitatively reproduces orientation distributions in both flows.",
+      "watch_item": "The crossing-length-based prediction is established in simulations; its transfer to other flow geometries requires validation.",
       "hashtags": [
         "#FluidMechanics",
         "#Turbulence",
-        "#ParticleTransport",
-        "#TurbulentSettling",
+        "#ParticleSettling",
+        "#MultiphaseFlow",
         "#DirectNumericalSimulation"
       ],
       "model": "gpt-6.1-sol",
@@ -535,7 +535,7 @@
       "paper_title": "Inertial particle turbulent settling under mean flow geometry effects",
       "paper_date": "2026-12-10",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:36",
+      "generated_at": "2026-12-12T23:49:50",
       "generator": "openai"
     }
   },
@@ -564,17 +564,17 @@
         "url": "https://arxiv.org/pdf/2612.16063v1"
       }
     ],
-    "score": 59,
+    "score": 54,
     "infographic": {
-      "key_insight": "Wall slip can destabilize viscoelastic channel flow through a wall-localized slip-PDI mode, triggering elastic turbulence without inertia and elasto-inertial turbulence at finite Reynolds numbers.",
-      "engineering_relevance": "Slip boundary conditions may alter stability limits in polymer-solution channel flows, making wall slip important when predicting or controlling flow transitions.",
+      "key_insight": "Wall slip triggers a wall-localized polymer diffusive instability (slip-PDI) that can drive viscoelastic channel flow toward elastic or elasto-inertial turbulence.",
+      "engineering_relevance": "Slip boundary conditions can destabilize polymer-solution channel flows, making wall slip important when assessing flow stability and transport.",
       "method": [
         "Model plane Poiseuille flow using FENE-P rheology and velocity-gradient-based Navier slip.",
-        "Apply linear stability analysis across slip lengths, Weissenberg numbers, and Reynolds numbers.",
+        "Apply linear stability analysis at zero and finite Reynolds numbers.",
         "Use direct numerical simulations to track nonlinear transition."
       ],
-      "evidence_signal": "Analysis identifies a critical slip length for slip-PDI onset and an upper Reynolds-number bound, while simulations show inertialess transition through a travelling wave and finite-inertia detachment of polymer-stretch sheets.",
-      "watch_item": "The findings rely on idealized channel geometry, FENE-P rheology, and a specified slip law; applicability to real polymer solutions and surfaces requires validation.",
+      "evidence_signal": "Analysis finds slip-PDI above a critical slip length and below an upper Reynolds-number bound; simulations show inertialess travelling waves transitioning to elastic turbulence and finite-inertia evolution into two-dimensional elasto-inertial turbulence.",
+      "watch_item": "Findings depend on the specified rheology, slip law, and channel geometry; the abstract provides no experimental validation or numerical onset thresholds.",
       "hashtags": [
         "#ViscoelasticFlow",
         "#WallSlip",
@@ -588,7 +588,7 @@
       "paper_title": "Slip-induced instability and transition in viscoelastic channel flow",
       "paper_date": "2026-12-10",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:38",
+      "generated_at": "2026-12-12T23:49:52",
       "generator": "openai"
     }
   },
@@ -618,23 +618,23 @@
         "url": "https://arxiv.org/pdf/2612.10832v1"
       }
     ],
-    "score": 59,
+    "score": 54,
     "infographic": {
-      "key_insight": "Adjoint-trained Kolmogorov-Arnold networks can yield compact, closed-form RANS turbulence corrections that preserve the original network’s flow predictions.",
-      "engineering_relevance": "The approach offers interpretable corrections to the k–ω SST model that improve velocity and turbulent kinetic energy predictions across varying periodic-hill geometries.",
+      "key_insight": "Adjoint-trained Kolmogorov-Arnold networks can yield compact, closed-form RANS turbulence corrections with nearly identical predictions to the original network.",
+      "engineering_relevance": "The approach offers an interpretable correction to the k–ω SST model that improves velocity and turbulent kinetic energy predictions across most tested periodic-hill geometries.",
       "method": [
-        "Train a KAN a posteriori with adjoint gradients to correct the turbulent kinetic energy production term.",
-        "Use two flow invariants as inputs.",
-        "Compress the KAN and extract a symbolic correction with three univariate functions and 11 coefficients."
+        "Train a KAN a posteriori with adjoint gradients using two flow invariants.",
+        "Correct the turbulent kinetic energy production term in the k–ω SST model.",
+        "Compress the KAN and extract three univariate symbolic functions with 11 coefficients."
       ],
-      "evidence_signal": "Trained on one periodic-hill geometry and evaluated on four unseen hill steepnesses at Re = 5600, the KAN performed comparably to an adjoint-trained neural network, while its symbolic version produced practically identical predictions.",
-      "watch_item": "Accuracy deteriorates on the steepest hill, and generalization beyond periodic-hill flows at Re = 5600 remains untested in the reported evaluation.",
+      "evidence_signal": "Training on one periodic-hill geometry and testing on four unseen hill steepnesses at Re = 5600 showed performance comparable to an adjoint-trained neural network.",
+      "watch_item": "Accuracy deteriorates on the steepest hill, and generalization beyond periodic hills at Re = 5600 remains unestablished.",
       "hashtags": [
         "#AIFluidMechanics",
         "#TurbulenceModeling",
-        "#KolmogorovArnoldNetworks",
         "#RANS",
-        "#SymbolicRegression"
+        "#KolmogorovArnoldNetworks",
+        "#ScientificMachineLearning"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -642,7 +642,7 @@
       "paper_title": "Kolmogorov-Arnold networks for RANS turbulence modeling: A posteriori training for closed-form corrections",
       "paper_date": "2026-12-07",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:40",
+      "generated_at": "2026-12-12T23:49:54",
       "generator": "openai"
     }
   },
@@ -671,23 +671,23 @@
         "url": "https://arxiv.org/pdf/2612.14368v1"
       }
     ],
-    "score": 58,
+    "score": 53,
     "infographic": {
-      "key_insight": "Nascent sub-shock amplitude scales linearly near onset in a binary polyatomic gas mixture, enabling extrapolation to the critical Mach number.",
-      "engineering_relevance": "The approach could help identify when smooth shock profiles break down in gas-mixture models without resolving the singular onset directly.",
+      "key_insight": "Nascent sub-shock amplitude follows a universal linear scaling in the studied binary polyatomic gas mixture, enabling extrapolation to the critical Mach number.",
+      "engineering_relevance": "This approach could help predict abrupt internal shock transitions in gas-mixture flows where continuous-profile models break down.",
       "method": [
         "Use shock-fitting physics-informed neural networks with conserved first integrals.",
         "Train with two-stage Adam–self-scaled Broyden optimization.",
-        "Linearly extrapolate computed sub-shock amplitudes to estimate the critical Mach number."
+        "Linearly extrapolate sub-shock amplitudes from computable regimes to estimate the onset Mach number."
       ],
-      "evidence_signal": "The abstract reports a robust asymptotic window of linear scaling and accurate critical-Mach estimation, but provides no numerical errors or benchmark details.",
-      "watch_item": "The claimed universality should be checked across mixture parameters and extrapolation windows before broader application.",
+      "evidence_signal": "The abstract reports a robust asymptotic linear-scaling window and accurate critical-Mach estimation, but provides no numerical errors or benchmark details.",
+      "watch_item": "Extrapolation reliability depends on identifying the asymptotic scaling window; applicability beyond the studied mixture remains to be established.",
       "hashtags": [
         "#FluidMechanics",
         "#PhysicsInformedNeuralNetworks",
         "#ShockWaves",
         "#GasMixtures",
-        "#ComputationalScience"
+        "#ScientificMachineLearning"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -695,7 +695,7 @@
       "paper_title": "Universal linear scaling of sub-shock formation in a binary mixture of polyatomic gases: A linear extrapolation approach via shock-fitting PINNs",
       "paper_date": "2026-12-09",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:42",
+      "generated_at": "2026-12-12T23:49:56",
       "generator": "openai"
     }
   },
@@ -724,20 +724,20 @@
         "url": "https://arxiv.org/pdf/2612.12465v1"
       }
     ],
-    "score": 58,
+    "score": 53,
     "infographic": {
-      "key_insight": "A library of 52 relative periodic orbits reconstructs turbulent momentum transport and mean wall friction in symmetry-restricted pipe flow with low error.",
-      "engineering_relevance": "The results suggest a compact, interpretable route to describing pipe-flow momentum transport and frictional drag using exact coherent states.",
+      "key_insight": "A finite library of 52 relative periodic orbits reconstructs turbulent momentum transport and wall friction in symmetry-restricted pipe flow at Re = 2500.",
+      "engineering_relevance": "The results suggest a compact, interpretable route to describing frictional drag using unstable invariant flow structures.",
       "method": [
-        "Study turbulent pipe flow at Re = 2500 in a shift-and-reflect symmetry subspace.",
-        "Combine statistics from 52 relative periodic orbits using weighted and uniform averages.",
-        "Compare reconstructed statistics with direct numerical simulation and identify intervals of orbit shadowing."
+        "Build an expanded library of 52 relative periodic orbits in a shift-and-reflect symmetry subspace.",
+        "Compare orbit-averaged Reynolds stresses and wall friction with direct numerical simulation.",
+        "Identify intervals when turbulent trajectories shadow individual orbits."
       ],
-      "evidence_signal": "Weighted orbit averages reproduce DNS Reynolds-stress profiles with 4.1% combined relative error and mean wall friction within 1.6%, with comparable accuracy from uniform weighting.",
-      "watch_item": "Validation is limited to one Reynolds number and a symmetry-restricted flow, with only 39.9% of sampled turbulent states within the prescribed distance of the orbits.",
+      "evidence_signal": "Weighted orbit averages achieve 4.1% combined relative error in Reynolds-stress profiles and recover mean wall friction within 1.6%, with comparable accuracy from uniform weighting.",
+      "watch_item": "Validation is limited to symmetry-restricted flow at Re = 2500, and only 39.9% of sampled turbulent states fall within the prescribed orbit-distance threshold.",
       "hashtags": [
-        "#Turbulence",
         "#FluidMechanics",
+        "#Turbulence",
         "#PipeFlow",
         "#ExactCoherentStates",
         "#MomentumTransport"
@@ -748,7 +748,7 @@
       "paper_title": "Reconstructing turbulent momentum transport in pipe flow from exact coherent states",
       "paper_date": "2026-12-08",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:43",
+      "generated_at": "2026-12-12T23:49:57",
       "generator": "openai"
     }
   },
@@ -777,23 +777,23 @@
         "url": "https://arxiv.org/pdf/2612.09591v1"
       }
     ],
-    "score": 58,
+    "score": 53,
     "infographic": {
-      "key_insight": "An NN-enhanced EARSM built on a PINN–NN-improved k–ω model predicts Reynolds stresses with substantially better reported agreement with reference data than Low-Re EARSM.",
-      "engineering_relevance": "The model offers a route to more accurate RANS predictions for wall-bounded and separated turbulent flows.",
+      "key_insight": "A neural-network-enhanced EARSM built on a PINN–NN-improved k–ω model predicts Reynolds stresses with reported agreement closer to DNS and experiments than the Low-Re EARSM baseline.",
+      "engineering_relevance": "The approach improves turbulence closure for CFD predictions of wall-bounded flows, including channels, flat-plate boundary layers, and a two-dimensional hill.",
       "method": [
-        "Train the EARSM neural network in PyTorch using channel flow at Reτ = 10,000.",
-        "Use total shear stress and turbulent viscosity as inputs, normalized using friction velocity and nearest-wall distance.",
-        "Couple predicted Reynolds stresses into CFD momentum equations and turbulence-production terms."
+        "Train the EARSM neural network in PyTorch on channel flow at Reτ = 10,000.",
+        "Use normalized total shear stress and turbulent viscosity as the two network inputs.",
+        "Feed predicted Reynolds stresses into CFD momentum equations and production terms in the k and ω equations."
       ],
-      "evidence_signal": "Evaluation covers channel flows at Reτ = 550, 5,200 and 10,000, flat-plate boundary layers at Reθ = 2,500–4,500, and a two-dimensional hill, with reported excellent agreement with DNS and experiments.",
-      "watch_item": "The abstract provides no quantitative error metrics, and generalization beyond the tested flows remains unestablished.",
+      "evidence_signal": "Evaluation covers channel flows at Reτ = 550, 5,200, and 10,000, flat-plate boundary layers at Reθ = 2,500–4,500, and a two-dimensional hill, with reported excellent agreement against DNS and experiments.",
+      "watch_item": "The abstract gives no quantitative error metrics, and generalization beyond the tested flows remains unestablished.",
       "hashtags": [
         "#AIFluidMechanics",
         "#TurbulenceModeling",
-        "#ReynoldsStress",
-        "#PhysicsInformedML",
-        "#CFD"
+        "#PINN",
+        "#CFD",
+        "#ReynoldsStress"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -801,7 +801,7 @@
       "paper_title": "Improving an Explicit Algebraic Reynolds Stress Model (EARSM)Using Physics Informed Neural Network (PINN) and Neural Network (NN)",
       "paper_date": "2026-12-06",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:45",
+      "generated_at": "2026-12-12T23:49:59",
       "generator": "openai"
     }
   },
@@ -831,23 +831,23 @@
         "url": "https://arxiv.org/pdf/2612.13489v1"
       }
     ],
-    "score": 57,
+    "score": 52,
     "infographic": {
-      "key_insight": "Variational quantum algorithms solve dense-operator airfoil flow and nonlinear Burgers’ problems while incorporating upwind schemes to suppress spurious oscillations.",
-      "engineering_relevance": "The approach extends quantum CFD methods to panel-method aerodynamics and convection-dominated transport without requiring full quantum-state tomography.",
+      "key_insight": "Variational quantum algorithms reproduce airfoil-flow and nonlinear Burgers’ solutions while accommodating dense operators and upwind schemes that suppress spurious oscillations.",
+      "engineering_relevance": "The framework addresses dense panel-method systems and convection-dominated transport, two computational challenges relevant to engineering flow simulation.",
       "method": [
-        "Use a Hadamard-test protocol with learned shallow circuits for dense, non-unitary operators and single-ancilla block encoding.",
-        "Advance Burgers’ equation with semi-implicit time integration and upwind-biased convection schemes.",
-        "Combine front-tracking with selective register readouts to determine local flow direction."
+        "Use Hadamard-test-based variational solvers for airfoil panel methods and semi-implicit Burgers’ time integration.",
+        "Combine front-tracking with selective quantum-register readouts to determine local flow direction for upwind discretization.",
+        "Learn shallow circuits for dense non-unitary operators and use single-ancilla block encoding without post-selection or mid-circuit measurements."
       ],
-      "evidence_signal": "Noise-free state-vector simulations for airfoil flow and Burgers’ equation agree with classical references to relative errors of about 10⁻⁴%.",
-      "watch_item": "Results rely on noise-free simulations; hardware robustness, measurement costs, and practical computational advantage remain unestablished.",
+      "evidence_signal": "For both applications, noise-free state-vector simulations agree with classical reference solutions to relative errors of about 10⁻⁴%.",
+      "watch_item": "The reported accuracy comes from noise-free simulations; hardware robustness, scalability, and computational advantage remain unestablished by the abstract.",
       "hashtags": [
         "#QuantumComputing",
         "#ComputationalFluidDynamics",
         "#VariationalQuantumAlgorithms",
         "#UpwindSchemes",
-        "#QuantumCFD"
+        "#QuantumSimulation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -855,7 +855,7 @@
       "paper_title": "Variational Quantum Algorithms for Fluid Dynamic Problems with Unstructured Dense Operators and Efficient Upwind Schemes",
       "paper_date": "2026-12-08",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:47",
+      "generated_at": "2026-12-12T23:50:01",
       "generator": "openai"
     }
   },
@@ -884,23 +884,23 @@
         "url": "https://arxiv.org/pdf/2612.16855v1"
       }
     ],
-    "score": 56,
+    "score": 51,
     "infographic": {
       "key_insight": "A unified 32-parameter second-order differential closure predicts mean velocity, Reynolds stresses, and wall shear from four local inputs in moderate-pressure-gradient turbulent boundary layers.",
-      "engineering_relevance": "The model offers engineers a compact way to estimate boundary-layer velocity, turbulent stresses, and skin friction from local edge conditions.",
+      "engineering_relevance": "The model offers engineers a compact way to estimate boundary-layer profiles and wall friction from edge conditions without separately modeling each output.",
       "method": [
-        "Inputs: edge velocity, boundary-layer thickness, kinematic edge pressure gradient, and kinematic viscosity.",
-        "Governed by outer-thickness Reynolds number and dimensionless outer pressure-gradient loading.",
-        "Uses one differential closure to predict all three flow quantities simultaneously."
+        "Use edge velocity, boundary-layer thickness, kinematic edge pressure gradient, and kinematic viscosity.",
+        "Form an outer-thickness Reynolds number and dimensionless pressure-gradient loading.",
+        "Apply a frozen differential closure to predict all three quantities simultaneously."
       ],
-      "evidence_signal": "Across 438 public profiles from 25 archives, the frozen model achieved the lowest mean friction-velocity error among nine four-input models on 55 held-out simulations: 5.91% mean and 3.17% median.",
-      "watch_item": "Local inputs may not fully capture pressure-gradient history; wind-tunnel discrepancies were associated with overlap-slope flattening and history effects.",
+      "evidence_signal": "Evaluated across 438 public profiles from 25 archives, the model had the lowest mean friction-velocity error among nine four-input models on 55 held-out simulations (5.91%; median 3.17%) and 1.8–3.7× lower streamwise and wall-normal stress errors than kinetic-energy eddy-viscosity adapters.",
+      "watch_item": "Wind-tunnel errors indicate sensitivity to overlap-slope flattening and pressure-gradient history, warranting caution when applying a local-input closure.",
       "hashtags": [
         "#FluidMechanics",
         "#TurbulenceModeling",
         "#BoundaryLayers",
         "#ReynoldsStresses",
-        "#ComputationalEngineering"
+        "#WallShear"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -908,7 +908,7 @@
       "paper_title": "Unified Second-Order Differential Closure for Mean Velocity, Reynolds Stresses, and Wall Shear in Turbulent Boundary Layers",
       "paper_date": "2026-12-10",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:48",
+      "generated_at": "2026-12-12T23:50:03",
       "generator": "openai"
     }
   },
@@ -939,21 +939,21 @@
         "url": "https://arxiv.org/pdf/2612.15431v1"
       }
     ],
-    "score": 55,
+    "score": 50,
     "infographic": {
-      "key_insight": "Immersa.jl combines immersed boundary simulation with forward-mode automatic differentiation to study moving-body fluid interactions without remeshing the fluid domain.",
-      "engineering_relevance": "The Julia package supports research on flexible wings, vibrating structures, and fluid-interacting metamaterials, including sensitivity analysis and gradient-based workflows.",
+      "key_insight": "Immersa.jl combines immersed-boundary fluid–structure simulation with forward-mode automatic differentiation to support sensitivity analysis without remeshing moving boundaries.",
+      "engineering_relevance": "The Julia package supports research on flexible wings, vibrating structures, and fluid–metamaterial interactions where structural motion alters surrounding flow.",
       "method": [
-        "Solve fluid flow on a fixed Cartesian grid and represent immersed structures with Lagrangian points.",
-        "Use the Immersed Boundary Projection Method with force–velocity exchange and strongly coupled 2D fluid–structure interaction.",
-        "Support prescribed motion in 2D/3D and CPU/GPU execution through backend-agnostic kernels."
+        "Solve fluid flow on a fixed Cartesian grid and represent structures with Lagrangian points.",
+        "Use the Immersed Boundary Projection Method with prescribed motion in 2D/3D and strongly coupled FSI in 2D.",
+        "Provide backend-agnostic CPU/GPU kernels and forward-mode automatic differentiation."
       ],
-      "evidence_signal": "The abstract describes numerical methods and software capabilities but reports no quantitative validation, accuracy results, or performance benchmarks.",
-      "watch_item": "Strongly coupled FSI is currently limited to 2D; reverse-mode differentiation and extended GPU functionality are planned rather than established capabilities.",
+      "evidence_signal": "The abstract describes implemented methods and capabilities but reports no quantitative validation, accuracy benchmarks, or performance comparisons.",
+      "watch_item": "Strongly coupled FSI is currently limited to 2D; reverse-mode differentiation and expanded GPU functionality are planned rather than established capabilities.",
       "hashtags": [
         "#FluidStructureInteraction",
         "#ImmersedBoundary",
-        "#AutomaticDifferentiation",
+        "#DifferentiableSimulation",
         "#ComputationalFluidDynamics",
         "#JuliaLang"
       ],
@@ -963,7 +963,7 @@
       "paper_title": "Immersa.jl: an auto-differentiable 2D/3D fluid-structure interaction solver",
       "paper_date": "2026-12-09",
       "paper_category": "Aerodynamics",
-      "generated_at": "2026-12-12T01:17:50",
+      "generated_at": "2026-12-12T23:50:05",
       "generator": "openai"
     }
   },
@@ -993,21 +993,21 @@
         "url": "https://arxiv.org/pdf/2612.14566v1"
       }
     ],
-    "score": 55,
+    "score": 50,
     "infographic": {
-      "key_insight": "Unequal crash descent and recovery times are kinematic, while comparisons with time-reversed flights reveal weak but robust irreversibility in energy-exchange timing.",
-      "engineering_relevance": "Strain-dependent stochastic clocks could improve reduced-order models of persistent turbulent energy fluctuations beyond Gaussian velocity statistics alone.",
+      "key_insight": "Flight–crash timing asymmetry is largely kinematic, while weak irreversibility emerges when crashes are compared with time-reversed flights.",
+      "engineering_relevance": "Stochastic models of turbulent particle energy exchange can better capture long event durations by incorporating a local clock governed by strain-rate fluctuations.",
       "method": [
-        "Track 10^6 particles in homogeneous isotropic turbulence at Re_λ ≈ 220.",
-        "Compare flight and crash phases under time reversal.",
-        "Test reversible Gaussian velocity surrogates, then introduce a local clock driven by measured strain fluctuations."
+        "Track 10^6 tracers in homogeneous isotropic turbulence at Re_λ ≈ 220.",
+        "Compare crash phases with time-reversed flight phases to test irreversibility.",
+        "Evaluate time-reversible Gaussian velocity surrogates, with and without a strain-based local clock."
       ],
-      "evidence_signal": "Flight-phase distribution tails decay 2–9% more slowly than their time-reversed crash counterparts; the strain-based clock captures most of the heavy-tail discrepancy without fitted parameters.",
-      "watch_item": "Evidence is limited to the reported flow and Reynolds number, and the clock model misses persistent deceleration near the end of long crashes.",
+      "evidence_signal": "Flight-phase distribution tails decay 2–9% more slowly than their time-reversed crash counterparts; the strain-based clock closes most of the Gaussian surrogate’s persistence-tail gap without fitted parameters.",
+      "watch_item": "Validation is limited to the reported turbulence regime, and the strain-clock model misses persistent deceleration at the end of long crashes.",
       "hashtags": [
         "#Turbulence",
-        "#FluidMechanics",
         "#LagrangianDynamics",
+        "#FluidMechanics",
         "#StochasticModeling",
         "#Irreversibility"
       ],
@@ -1017,7 +1017,7 @@
       "paper_title": "Kinematics, intermittency and irreversibility in the persistence of Lagrangian energy fluctuations",
       "paper_date": "2026-12-09",
       "paper_category": "Turbulence",
-      "generated_at": "2026-12-12T01:17:52",
+      "generated_at": "2026-12-12T23:50:07",
       "generator": "openai"
     }
   },
@@ -1048,17 +1048,17 @@
         "url": "https://arxiv.org/pdf/2612.15970v1"
       }
     ],
-    "score": 54,
+    "score": 49,
     "infographic": {
-      "key_insight": "Conventional Euler hydrodynamics approximates finite-temperature Lieb–Liniger sound propagation when the stationary entropy-mode weight and the velocity spread of generalized hydrodynamic modes are small.",
-      "engineering_relevance": "These diagnostics help determine when a simpler Euler model can replace generalized hydrodynamics for one-dimensional Bose-gas dynamics.",
+      "key_insight": "Conventional Euler hydrodynamics approximates finite-temperature Lieb–Liniger sound propagation when the stationary entropy-mode weight and the spread of generalized-hydrodynamic mode velocities are small.",
+      "engineering_relevance": "These diagnostics help determine when a simpler Euler model can replace generalized hydrodynamics for one-dimensional quantum-gas dynamics.",
       "method": [
-        "Compare linearized conventional and generalized hydrodynamics around thermal equilibrium.",
-        "Quantify entropy-mode weight R and relative velocity spread σ_rel for a uniform-temperature density pulse.",
-        "Derive low-temperature relations using the Luttinger liquid parameter K."
+        "Compare linearized conventional and generalized hydrodynamics near thermal equilibrium.",
+        "Quantify entropy-mode weight R and relative velocity spread σrel for a uniform-temperature density pulse.",
+        "Derive low-temperature estimates using the Luttinger liquid parameter K."
       ],
-      "evidence_signal": "The abstract reports R = 1 − c_L/c_P, low-temperature scalings R ∝ T² and σ_rel ∝ T, and σ_rel ≃ √R/2, with sound propagation captured up to substantially higher temperatures at strong than weak interactions.",
-      "watch_item": "The analysis concerns weak perturbations and Euler-scale dynamics; even narrow generalized-hydrodynamic mode packets broaden ballistically over sufficiently long propagation distances.",
+      "evidence_signal": "The analysis finds R = 1 − c_L/c_P, σrel ≈ √R/2 at low temperature, and Euler-like sound propagation persisting to higher temperatures under strong rather than weak interactions.",
+      "watch_item": "The results concern weak perturbations at the Euler scale; generalized hydrodynamics predicts evolution of an initially stationary isobaric perturbation that conventional Euler hydrodynamics misses.",
       "hashtags": [
         "#QuantumHydrodynamics",
         "#LiebLinigerGas",
@@ -1072,7 +1072,7 @@
       "paper_title": "When can the evolution of a finite-temperature Lieb-Liniger gas be approximated by Euler hydrodynamics?",
       "paper_date": "2026-12-10",
       "paper_category": "CFD Surrogates",
-      "generated_at": "2026-12-12T01:17:54",
+      "generated_at": "2026-12-12T23:50:09",
       "generator": "openai"
     }
   }
