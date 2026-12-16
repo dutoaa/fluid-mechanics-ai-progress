@@ -1,19 +1,19 @@
 {
-  "key_insight": "Payoff-lifted PI-DeepONet embeds analytical option-payoff structure and learns only the remaining correction, enabling accurate pricing without labelled solution data.",
-  "engineering_relevance": "The framework supports reusable, parameter-conditioned financial pricing with millisecond-scale inference for unseen market regimes; its application is computational finance, not fluid mechanics.",
+  "key_insight": "Embedding analytical payoff structure into a physics-informed DeepONet enables accurate option pricing by learning only the remaining solution correction.",
+  "engineering_relevance": "The framework targets reusable financial pricing across market regimes, with millisecond-scale inference and lower GPU costs than a reproduced PINN baseline.",
   "method": [
-    "Combine an analytical payoff lift with a physics-informed DeepONet conditioned on market parameters.",
-    "Enforce pricing equations, including nonlocal jump terms, using time-sliced trapezoidal quadrature.",
-    "Train with mixed-precision Adam and on-device float64 L-BFGS; use a European-price lift and complementarity loss for American puts."
+    "Condition the solution operator on market parameters and enforce pricing equations without labelled solution data.",
+    "Combine payoff lifting, time-sliced trapezoidal quadrature, and mixed-precision Adam followed by float64 L-BFGS.",
+    "Extend to American puts under Heston dynamics using a European price lift and complementarity-based loss."
   ],
   "evidence_signal": "Across six non-smooth benchmarks, reported maximum errors were 1.8×10⁻⁹–1.2×10⁻⁸; comparison with a reproduced PINN on identical GPU hardware showed up to 2.1× speedup and less than half the GPU memory use.",
-  "watch_item": "The reported gains are benchmark-specific; robustness beyond the tested parameter regimes and sensitivity to lift and quadrature choices require further validation.",
+  "watch_item": "Reported accuracy is benchmark-specific; robustness beyond the evaluated parameter regimes and sensitivity to quadrature and loss design require further validation.",
   "hashtags": [
     "#PhysicsInformedML",
     "#DeepONet",
-    "#OperatorLearning",
     "#OptionPricing",
-    "#ComputationalFinance"
+    "#JumpDiffusion",
+    "#ScientificMachineLearning"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models",
   "paper_date": "2026-12-15",
   "paper_category": "Physics-Informed ML",
-  "generated_at": "2026-12-16T03:33:00",
+  "generated_at": "2026-12-16T18:43:56",
   "generator": "openai"
 }
