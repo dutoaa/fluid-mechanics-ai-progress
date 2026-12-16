@@ -1,9 +1,73 @@
 # AI Fluid Mechanics Progress Public Resources
 
-Generated: 2026-12-15
+Generated: 2026-12-16
 Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 
-## 1. Robust and accurate physics-informed neural networks
+## 1. Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models
+
+- Date: 2026-12-15
+- Category: Physics-Informed ML
+- arXiv: https://arxiv.org/abs/2612.23744v1
+- PDF: https://arxiv.org/pdf/2612.23744v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-15-arxiv-payoff_lifted_physics_informed_deep_operator_networks_for_option_pricing_under_jump_diffus_infographic.json
+
+## 2. Physics-informed diffusion model for reconstructing spatio-temporal cardiovascular flow
+
+- Date: 2026-12-15
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.23830v1
+- PDF: https://arxiv.org/pdf/2612.23830v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-15-arxiv-physics_informed_diffusion_model_for_reconstructing_spatio_temporal_cardiovascular_flow_infographic.json
+
+## 3. A relaxation system approach in Physics-Informed Neural Networks for hyperbolic conservation laws
+
+- Date: 2026-12-14
+- Category: Physics-Informed ML
+- arXiv: https://arxiv.org/abs/2612.22003v1
+- PDF: https://arxiv.org/pdf/2612.22003v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-14-arxiv-a_relaxation_system_approach_in_physics_informed_neural_networks_for_hyperbolic_conservati_infographic.json
+
+## 4. Motion-induced mitigation of rotor-level fluctuations in floating dual-rotor tidal turbines under wave--current conditions
+
+- Date: 2026-12-15
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.24018v1
+- PDF: https://arxiv.org/pdf/2612.24018v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-15-arxiv-motion_induced_mitigation_of_rotor_level_fluctuations_in_floating_dual_rotor_tidal_turbine_infographic.json
+
+## 5. In situ machine-learned initial guess for accelerating transient incompressible flow solvers
+
+- Date: 2026-12-14
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.23395v1
+- PDF: https://arxiv.org/pdf/2612.23395v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-14-arxiv-in_situ_machine_learned_initial_guess_for_accelerating_transient_incompressible_flow_solve_infographic.json
+
+## 6. Online Learning of Deep Probabilistic Collision Models for Direct Molecular Simulation of Rarefied Gas Flows
+
+- Date: 2026-12-14
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.22759v1
+- PDF: https://arxiv.org/pdf/2612.22759v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-14-arxiv-online_learning_of_deep_probabilistic_collision_models_for_direct_molecular_simulation_of_infographic.json
+
+## 7. Online reinforcement learning of a flow-matching prior for generative aerodynamic design of an eVTOL
+
+- Date: 2026-12-15
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.23778v1
+- PDF: https://arxiv.org/pdf/2612.23778v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-15-arxiv-online_reinforcement_learning_of_a_flow_matching_prior_for_generative_aerodynamic_design_o_infographic.json
+
+## 8. Turbulent Prandtl number in the near-wall region of thermal convection
+
+- Date: 2026-12-14
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.21722v1
+- PDF: https://arxiv.org/pdf/2612.21722v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-14-arxiv-turbulent_prandtl_number_in_the_near_wall_region_of_thermal_convection_infographic.json
+
+## 9. Robust and accurate physics-informed neural networks
 
 - Date: 2026-12-11
 - Category: Physics-Informed ML
@@ -11,7 +75,15 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.19408v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-11-arxiv-robust_and_accurate_physics_informed_neural_networks_infographic.json
 
-## 2. Multi-Plane Decomposed Physics-Informed Neural Networks for Flow Reconstruction, Extrapolation, and PDE Solving
+## 10. Competing Mechanisms of Aerodynamic Drag Generation in Unsteady Compressible Flows
+
+- Date: 2026-12-14
+- Category: Aerodynamics
+- arXiv: https://arxiv.org/abs/2612.23263v1
+- PDF: https://arxiv.org/pdf/2612.23263v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-14-arxiv-competing_mechanisms_of_aerodynamic_drag_generation_in_unsteady_compressible_flows_infographic.json
+
+## 11. Multi-Plane Decomposed Physics-Informed Neural Networks for Flow Reconstruction, Extrapolation, and PDE Solving
 
 - Date: 2026-12-12
 - Category: Physics-Informed ML
@@ -19,7 +91,7 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.19721v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-12-arxiv-multi_plane_decomposed_physics_informed_neural_networks_for_flow_reconstruction_extrapolat_infographic.json
 
-## 3. A physics-informed neural network solver for isentropic Navier-Stokes flows
+## 12. A physics-informed neural network solver for isentropic Navier-Stokes flows
 
 - Date: 2026-12-10
 - Category: Physics-Informed ML
@@ -27,138 +99,66 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.17511v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-10-arxiv-a_physics_informed_neural_network_solver_for_isentropic_navier_stokes_flows_infographic.json
 
-## 4. TSDIA-based non-equilibrium turbulence modeling for porous-media representations of fractal trees
+## 13. Functional Renormalization for Non-Helical Magnetohydrodynamic Turbulence
 
-- Date: 2026-12-12
+- Date: 2026-12-14
 - Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.19680v1
-- PDF: https://arxiv.org/pdf/2612.19680v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-12-arxiv-tsdia_based_non_equilibrium_turbulence_modeling_for_porous_media_representations_of_fracta_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22463v1
+- PDF: https://arxiv.org/pdf/2612.22463v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-14-arxiv-functional_renormalization_for_non_helical_magnetohydrodynamic_turbulence_infographic.json
 
-## 5. Improving physics-informed reconstruction of unsteady flows with time-varying normalization
+## 14. An equivariant hydrodynamic force model for volume-filtered Euler-Lagrange point-particle simulations
 
-- Date: 2026-12-10
-- Category: Physics-Informed ML
-- arXiv: https://arxiv.org/abs/2612.16617v1
-- PDF: https://arxiv.org/pdf/2612.16617v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-10-arxiv-improving_physics_informed_reconstruction_of_unsteady_flows_with_time_varying_normalizatio_infographic.json
+- Date: 2026-12-15
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.24156v1
+- PDF: https://arxiv.org/pdf/2612.24156v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-15-arxiv-an_equivariant_hydrodynamic_force_model_for_volume_filtered_euler_lagrange_point_particle_infographic.json
 
-## 6. Invalid comparisons and unrealizable controllers in the HydroGym platform for fluid dynamics
+## 15. Breakdown of Tollmien-Schlichting waves in pulsatile channel flow
 
-- Date: 2026-12-12
+- Date: 2026-12-15
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.24060v1
+- PDF: https://arxiv.org/pdf/2612.24060v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-15-arxiv-breakdown_of_tollmien_schlichting_waves_in_pulsatile_channel_flow_infographic.json
+
+## 16. Linear stability analysis of pulsatile viscoelastic channel flow
+
+- Date: 2026-12-15
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.24044v1
+- PDF: https://arxiv.org/pdf/2612.24044v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-15-arxiv-linear_stability_analysis_of_pulsatile_viscoelastic_channel_flow_infographic.json
+
+## 17. Parseval's Identity as the Origin of Eulerian--Lagrangian Relative Kinetic Energy Invariance: Applications to Nondiffusive Closures and Richardson Dispersion at Finite Reynolds Numbers
+
+- Date: 2026-12-14
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.23197v1
+- PDF: https://arxiv.org/pdf/2612.23197v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-14-arxiv-parseval_s_identity_as_the_origin_of_eulerian_lagrangian_relative_kinetic_energy_invarianc_infographic.json
+
+## 18. A cyber-physical platform for aeroelastic system evaluation and its application to rigid inverted flags
+
+- Date: 2026-12-14
 - Category: Flow Control
-- arXiv: https://arxiv.org/abs/2612.20283v1
-- PDF: https://arxiv.org/pdf/2612.20283v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-12-arxiv-invalid_comparisons_and_unrealizable_controllers_in_the_hydrogym_platform_for_fluid_dynami_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22948v1
+- PDF: https://arxiv.org/pdf/2612.22948v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-14-arxiv-a_cyber_physical_platform_for_aeroelastic_system_evaluation_and_its_application_to_rigid_i_infographic.json
 
-## 7. Inferring Combustion Characteristics from High-Frequency Pressure Measurements in Rotating Detonation Combustors
+## 19. Hybrid Numerical--Neural Simulation of Immiscible Two-Phase Flow in Porous Media
 
-- Date: 2026-12-13
-- Category: CFD Surrogates
-- arXiv: https://arxiv.org/abs/2612.20937v1
-- PDF: https://arxiv.org/pdf/2612.20937v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-13-arxiv-inferring_combustion_characteristics_from_high_frequency_pressure_measurements_in_rotating_infographic.json
-
-## 8. Non-unique interpretations of turbulence measurements using dynamics-guided diffusion
-
-- Date: 2026-12-10
+- Date: 2026-12-14
 - Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.17101v1
-- PDF: https://arxiv.org/pdf/2612.17101v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-10-arxiv-non_unique_interpretations_of_turbulence_measurements_using_dynamics_guided_diffusion_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22451v1
+- PDF: https://arxiv.org/pdf/2612.22451v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-14-arxiv-hybrid_numerical_neural_simulation_of_immiscible_two_phase_flow_in_porous_media_infographic.json
 
-## 9. Tidally driven elliptical instability of the core and basal magma ocean in cylindrical geometry
+## 20. Alteration of nonlinear cascade topology of turbulence in shear flows: the two-dimensional case
 
-- Date: 2026-12-13
+- Date: 2026-12-15
 - Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.20765v1
-- PDF: https://arxiv.org/pdf/2612.20765v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-13-arxiv-tidally_driven_elliptical_instability_of_the_core_and_basal_magma_ocean_in_cylindrical_geo_infographic.json
-
-## 10. Breakdown of light-core vortices with axial shear
-
-- Date: 2026-12-11
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.18382v1
-- PDF: https://arxiv.org/pdf/2612.18382v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-11-arxiv-breakdown_of_light_core_vortices_with_axial_shear_infographic.json
-
-## 11. On Prandtl's secondary flows in a wind farm over a two-dimensional hill
-
-- Date: 2026-12-11
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.18378v1
-- PDF: https://arxiv.org/pdf/2612.18378v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-11-arxiv-on_prandtl_s_secondary_flows_in_a_wind_farm_over_a_two_dimensional_hill_infographic.json
-
-## 12. Loss generation and energy budgets in the embedded rows of a multistage axial compressor
-
-- Date: 2026-12-11
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.18286v1
-- PDF: https://arxiv.org/pdf/2612.18286v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-11-arxiv-loss_generation_and_energy_budgets_in_the_embedded_rows_of_a_multistage_axial_compressor_infographic.json
-
-## 13. Sensitivity of wall-pressure sensors in separated flow over a cone flare at Mach 6
-
-- Date: 2026-12-12
-- Category: Multiphase Flow
-- arXiv: https://arxiv.org/abs/2612.20214v1
-- PDF: https://arxiv.org/pdf/2612.20214v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-12-arxiv-sensitivity_of_wall_pressure_sensors_in_separated_flow_over_a_cone_flare_at_mach_6_infographic.json
-
-## 14. Benchmarking of Quantum Linear System Algorithms for Computational Fluid Dynamics in Aerospace Engineering
-
-- Date: 2026-12-10
-- Category: CFD Surrogates
-- arXiv: https://arxiv.org/abs/2612.16714v1
-- PDF: https://arxiv.org/pdf/2612.16714v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-10-arxiv-benchmarking_of_quantum_linear_system_algorithms_for_computational_fluid_dynamics_in_aeros_infographic.json
-
-## 15. Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction
-
-- Date: 2026-12-10
-- Category: CFD Surrogates
-- arXiv: https://arxiv.org/abs/2612.16505v1
-- PDF: https://arxiv.org/pdf/2612.16505v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-10-arxiv-spectral_bias_in_diffusion_models_for_2_d_turbulence_a_signal_to_noise_analysis_of_high_wa_infographic.json
-
-## 16. Swelling-driven rheological transitions in viscoelastic dilute polymer flow through compliant microchannels
-
-- Date: 2026-12-13
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.20922v1
-- PDF: https://arxiv.org/pdf/2612.20922v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-13-arxiv-swelling_driven_rheological_transitions_in_viscoelastic_dilute_polymer_flow_through_compli_infographic.json
-
-## 17. Transient kinetic loading of a nanoscale cylinder by finite-thickness shocks
-
-- Date: 2026-12-13
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.20781v1
-- PDF: https://arxiv.org/pdf/2612.20781v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-13-arxiv-transient_kinetic_loading_of_a_nanoscale_cylinder_by_finite_thickness_shocks_infographic.json
-
-## 18. Anomalous dissipation in a boundary-driven incompressible fluid
-
-- Date: 2026-12-12
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.20071v1
-- PDF: https://arxiv.org/pdf/2612.20071v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-12-arxiv-anomalous_dissipation_in_a_boundary_driven_incompressible_fluid_infographic.json
-
-## 19. Relativistic viscous shear and heat conduction in neutron-star boundary layers: Killing-flux formulation and benchmarks
-
-- Date: 2026-12-13
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.20586v1
-- PDF: https://arxiv.org/pdf/2612.20586v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-13-arxiv-relativistic_viscous_shear_and_heat_conduction_in_neutron_star_boundary_layers_killing_flu_infographic.json
-
-## 20. A Stochastic Backward-Cone Closure for Turbulence at Infinite Reynolds Number
-
-- Date: 2026-12-11
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.17851v1
-- PDF: https://arxiv.org/pdf/2612.17851v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-11-arxiv-a_stochastic_backward_cone_closure_for_turbulence_at_infinite_reynolds_number_infographic.json
+- arXiv: https://arxiv.org/abs/2612.23480v1
+- PDF: https://arxiv.org/pdf/2612.23480v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-15-arxiv-alteration_of_nonlinear_cascade_topology_of_turbulence_in_shear_flows_the_two_dimensional_infographic.json
