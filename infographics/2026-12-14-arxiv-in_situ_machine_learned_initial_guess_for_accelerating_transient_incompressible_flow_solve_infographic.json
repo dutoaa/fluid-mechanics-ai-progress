@@ -1,13 +1,13 @@
 {
   "key_insight": "An in situ neural-network initial guess reduces solver outer iterations, delivering effective speedups of up to 5× in 2D and 3× in 3D transient incompressible cylinder flows.",
-  "engineering_relevance": "Online learning can accelerate repeated flow-solver time steps without offline datasets or changes to the converged solution.",
+  "engineering_relevance": "The approach accelerates finite-volume simulations without offline training datasets or changing the converged solution in the evaluated cases.",
   "method": [
-    "Embed a cell-level neural network in the finite-volume pressure–velocity coupling loop to predict pressure and velocity increments.",
+    "Embed a cell-level neural network in the pressure–velocity coupling loop to predict pressure and velocity increments.",
     "Accept predictions only when initial continuity and momentum residuals satisfy prescribed safeguards.",
-    "Train across MPI ranks and initialize face fluxes consistently, including the Rhie–Chow contribution."
+    "Train online across MPI ranks and initialize face flux consistently, including its Rhie–Chow contribution."
   ],
-  "evidence_signal": "Tests on laminar 2D and 3D cylinder flows at Reynolds numbers 50–150 and Courant numbers 1–10 showed up to 88% and 66% fewer outer iterations, respectively, with training costs recovered within one shedding cycle on the largest meshes.",
-  "watch_item": "Evidence is limited to laminar cylinder flows, and speedups must include all machine-learning overheads: classical speedup can overstate practical gains by more than twofold.",
+  "evidence_signal": "Tests on laminar 2D and 3D cylinder flows at Reynolds numbers 50–150 and Courant numbers 1–10 showed outer-iteration reductions up to 88% and 66%, respectively, with training costs recovered within one shedding cycle on the largest meshes.",
+  "watch_item": "Results are demonstrated for laminar cylinder flows, not turbulence; account for all ML overheads because classical speedup can overstate practical gains by more than 2×.",
   "hashtags": [
     "#AIFluidMechanics",
     "#CFD",
@@ -21,6 +21,6 @@
   "paper_title": "In situ machine-learned initial guess for accelerating transient incompressible flow solvers",
   "paper_date": "2026-12-14",
   "paper_category": "Turbulence",
-  "generated_at": "2026-12-16T18:44:06",
+  "generated_at": "2026-12-17T14:56:51",
   "generator": "openai"
 }
