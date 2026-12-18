@@ -1,19 +1,19 @@
 {
-  "key_insight": "Embedding analytical payoff structure into a physics-informed DeepONet enables accurate, reusable option pricing by learning only the remaining solution correction.",
-  "engineering_relevance": "The framework targets computational finance rather than fluid mechanics, offering fast pricing and sensitivity estimates across changing market parameters.",
+  "key_insight": "Embedding analytical payoff structure into a physics-informed DeepONet enables accurate option pricing by learning only the remaining correction, without labelled solution data.",
+  "engineering_relevance": "Reusable, parameter-conditioned pricing operators offer millisecond-scale inference for unseen market regimes while reducing computational cost and GPU memory use.",
   "method": [
-    "Condition the solution operator on market parameters and train from governing equations without labelled solution data.",
-    "Use analytical payoff lifts and time-sliced trapezoidal quadrature to handle payoff irregularities and nonlocal jump dynamics.",
-    "Combine mixed-precision Adam with float64 L-BFGS; extend to American Heston puts using a European price lift and complementarity loss."
+    "Lift the analytical payoff into the solution and learn a correction constrained by pricing equations.",
+    "Represent nonlocal jump dynamics with time-sliced trapezoidal quadrature.",
+    "Train with mixed-precision Adam and on-device float64 L-BFGS; use a European-price lift and complementarity loss for American puts."
   ],
-  "evidence_signal": "Across six non-smooth benchmarks, reported maximum errors were 1.8×10⁻⁹–1.2×10⁻⁸; comparison with a reproduced PINN on identical GPU hardware showed up to 2.1× speedup and less than half the GPU memory use.",
-  "watch_item": "The abstract does not establish accuracy outside the tested parameter regimes; analytical lifts and quadrature require model-specific implementation.",
+  "evidence_signal": "Across six non-smooth benchmarks, reported maximum errors were 1.8×10⁻⁹–1.2×10⁻⁸; comparison with a reproduced PINN on identical GPU hardware showed up to 2.1× speedup and less than half the memory use.",
+  "watch_item": "The reported results concern computational finance, not fluid mechanics, and do not establish accuracy beyond the evaluated models and parameter regimes.",
   "hashtags": [
     "#PhysicsInformedML",
     "#DeepONet",
+    "#OperatorLearning",
     "#OptionPricing",
-    "#ComputationalFinance",
-    "#OperatorLearning"
+    "#ComputationalFinance"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models",
   "paper_date": "2026-12-15",
   "paper_category": "Physics-Informed ML",
-  "generated_at": "2026-12-17T14:56:40",
+  "generated_at": "2026-12-18T14:47:23",
   "generator": "openai"
 }

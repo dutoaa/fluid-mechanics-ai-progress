@@ -1,13 +1,13 @@
 {
-  "key_insight": "An in situ neural-network initial guess reduces solver outer iterations, delivering effective speedups of up to 5× in 2D and 3× in 3D transient incompressible cylinder flows.",
-  "engineering_relevance": "The approach accelerates finite-volume simulations without offline training datasets or changing the converged solution in the evaluated cases.",
+  "key_insight": "An in situ neural-network initial guess cuts outer solver iterations by up to 88% in 2D and 66% in 3D, delivering effective speedups of up to 5× and 3×, respectively.",
+  "engineering_relevance": "Better initial guesses can accelerate transient incompressible CFD without changing the converged solution or requiring precursor simulations and offline training datasets.",
   "method": [
-    "Embed a cell-level neural network in the pressure–velocity coupling loop to predict pressure and velocity increments.",
+    "Embed a cell-level neural network in the finite-volume pressure–velocity coupling loop to predict pressure and velocity increments.",
     "Accept predictions only when initial continuity and momentum residuals satisfy prescribed safeguards.",
-    "Train online across MPI ranks and initialize face flux consistently, including its Rhie–Chow contribution."
+    "Train online across MPI ranks and initialize face fluxes consistently, including the Rhie–Chow contribution."
   ],
-  "evidence_signal": "Tests on laminar 2D and 3D cylinder flows at Reynolds numbers 50–150 and Courant numbers 1–10 showed outer-iteration reductions up to 88% and 66%, respectively, with training costs recovered within one shedding cycle on the largest meshes.",
-  "watch_item": "Results are demonstrated for laminar cylinder flows, not turbulence; account for all ML overheads because classical speedup can overstate practical gains by more than 2×.",
+  "evidence_signal": "Evaluation on laminar 2D and 3D cylinder flows at Reynolds numbers 50–150 and Courant numbers 1–10 includes non-stationary inflows and parallel runs, with training costs recovered within less than one vortex-shedding cycle on the largest meshes.",
+  "watch_item": "Use effective speedup including all machine-learning overheads: classical speedup alone can overstate practical gains by more than a factor of two.",
   "hashtags": [
     "#AIFluidMechanics",
     "#CFD",
@@ -21,6 +21,6 @@
   "paper_title": "In situ machine-learned initial guess for accelerating transient incompressible flow solvers",
   "paper_date": "2026-12-14",
   "paper_category": "Turbulence",
-  "generated_at": "2026-12-17T14:56:51",
+  "generated_at": "2026-12-18T14:47:38",
   "generator": "openai"
 }
