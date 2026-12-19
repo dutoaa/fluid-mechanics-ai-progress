@@ -1,17 +1,17 @@
 {
-  "key_insight": "The best transfer strategy depends on the output: LoRA generally performs best for hull pressure, while frozen-encoder head adaptation performs best for wave elevation.",
-  "engineering_relevance": "Output-specific transfer learning can reduce the costly simulation data needed to extend fast hydrodynamics surrogates to new vessel families.",
+  "key_insight": "Transfer strategy should match the predicted quantity: LoRA performs best most often for hull pressure, while frozen-encoder head adaptation leads for wave elevation.",
+  "engineering_relevance": "Transferring ship hydrodynamics surrogates across vessel families can reduce costly target-family simulations, but data savings vary by output and transfer direction.",
   "method": [
     "Extend ShipNet to predict wetted region, hull pressure coefficient and wave elevation from dry hull geometry, Froude number and draft.",
-    "Transfer between yachts and dredgers in both directions.",
-    "Compare full fine-tuning, frozen-encoder head adaptation and LoRA against training from scratch."
+    "Transfer between yachts and dredgers using full fine-tuning, frozen-encoder head adaptation and LoRA, compared with training from scratch.",
+    "Evaluate with 5–100% of target training hulls and three random seeds."
   ],
-  "evidence_signal": "Across 840 nonlinear potential-flow simulations of 280 hulls, 5–100% target-training-data fractions and three seeds, LoRA achieved the lowest mean pressure error in 8/10 settings; head adaptation achieved the highest mean wave R² in 8/10.",
-  "watch_item": "Results are limited to two vessel families and potential-flow simulations; LoRA’s weaker dredger-wave predictions caution against using one adaptation strategy for every output.",
+  "evidence_signal": "Across 840 nonlinear potential-flow simulations of 280 hulls, head adaptation achieved wave R² = 0.93 with 5% of yacht training hulls, versus 0.44 from scratch.",
+  "watch_item": "Results cover two vessel families and potential-flow simulations; LoRA's weaker dredger-wave performance cautions against one adaptation strategy for every output.",
   "hashtags": [
     "#AIFluidMechanics",
-    "#TransferLearning",
     "#ShipHydrodynamics",
+    "#TransferLearning",
     "#NeuralSurrogates",
     "#LoRA"
   ],
@@ -21,6 +21,6 @@
   "paper_title": "Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families",
   "paper_date": "2026-12-17",
   "paper_category": "Turbulence",
-  "generated_at": "2026-12-18T14:47:27",
+  "generated_at": "2026-12-19T13:55:49",
   "generator": "openai"
 }
