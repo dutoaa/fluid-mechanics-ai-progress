@@ -1,19 +1,19 @@
 {
-  "key_insight": "The L² residual loss can favor shock smearing: exact-shape shocks wider than 3ℓ* lower their loss by widening further, despite the exact viscous shock being a global minimizer.",
-  "engineering_relevance": "Accurate PINN shock prediction requires attention to loss design, shock shape, and width—not just residual reduction.",
+  "key_insight": "The L² residual loss can favor shock smearing: exact-shape shocks wider than 3ℓ* lower their loss by widening, despite the sharp solution at ℓ* being the global minimizer.",
+  "engineering_relevance": "Accurate PINN shock prediction requires attention to loss geometry and shock shape, not just a lower residual loss.",
   "method": [
     "Analyze traveling viscous-shock residual energy as a function of width and shape.",
-    "Identify an L² loss barrier when shape closeness satisfies ρₛ > √3/2; L¹ has no such barrier.",
-    "Evaluate predictions on Burgers’ equation and a two-dimensional Euler Riemann problem."
+    "Identify an L² loss barrier when shape closeness ρₛ > √3/2; the L¹ residual has no such barrier.",
+    "Test predictions using trained PINNs for Burgers’ equation and a 2D Euler Riemann problem."
   ],
-  "evidence_signal": "Across 60 trained networks, most L² Burgers models never reach the required shape closeness, while most L² Euler shocks reach it early but remain wider than the barrier.",
-  "watch_item": "Huber loss sharpens most Burgers shocks but does not improve their placement; sharpness alone is insufficient to establish solution accuracy.",
+  "evidence_signal": "Across 60 trained networks, most L² Burgers models failed to reach the required shock shape, while most L² Euler shocks approached that shape early but remained wider than the barrier.",
+  "watch_item": "Huber loss sharpened most Burgers shocks but did not improve their placement, so sharpness alone is not a sufficient accuracy metric.",
   "hashtags": [
     "#PhysicsInformedML",
-    "#FluidMechanics",
     "#PINNs",
-    "#ShockCapturing",
-    "#ScientificMachineLearning"
+    "#FluidMechanics",
+    "#ShockWaves",
+    "#LossLandscape"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Why physics-informed neural networks smear shocks: an analysis of the $L^2$ residual loss",
   "paper_date": "2026-12-17",
   "paper_category": "Physics-Informed ML",
-  "generated_at": "2026-12-19T13:55:31",
+  "generated_at": "2026-12-21T17:41:38",
   "generator": "openai"
 }
