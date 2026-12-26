@@ -1,6 +1,6 @@
 # AI Fluid Mechanics Progress Public Resources
 
-Generated: 2026-12-25
+Generated: 2026-12-26
 Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 
 ## 1. Evolutional machine learning-based global field reconstruction of transient flows

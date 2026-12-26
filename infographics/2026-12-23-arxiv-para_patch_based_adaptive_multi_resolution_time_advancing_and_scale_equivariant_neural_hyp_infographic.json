@@ -1,13 +1,13 @@
 {
-  "key_insight": "PARA combines local neural patch updates with Euler scaling symmetry to advance adaptive, multi-resolution fluid states using one scale-equivariant network.",
-  "engineering_relevance": "The framework offers a route to accurate compressible-flow surrogates that accommodate varying spatial resolutions without retraining.",
+  "key_insight": "PARA combines local patch prediction with Euler-symmetry-based scale normalization to advance adaptive, multi-resolution fluid states using a single scale-equivariant neural solver.",
+  "engineering_relevance": "The framework offers a route to learned compressible-flow simulation that adapts spatial resolution while batching predictions across resolution levels.",
   "method": [
-    "Represent the solution as a TreeGrid of local patches at varying resolutions.",
-    "Expand patches into dense MultiGrid levels and extract fixed-shape neighborhood stencils for batched prediction.",
-    "Normalize scales using Euler-equation symmetry so one network predicts updates in dimensionless units."
+    "Represent the solution as a TreeGrid of independent patches at varying resolutions.",
+    "Predict each patch from a local stencil using a lightweight network and dimensionless scale normalization.",
+    "Expand patches into dense MultiGrid levels and batch uniform-shaped stencils across all levels."
   ],
-  "evidence_signal": "On the γ = 1.4 subset of The Well’s compressible Euler benchmark, PARA reports better one-step and rollout accuracy than whole-frame solvers under identical capacity restrictions, plus transfer to unseen Kelvin–Helmholtz flow without retraining.",
-  "watch_item": "The abstract provides no quantitative speed or memory results, leaving the practical cost of MultiGrid expansion and halo handling unclear.",
+  "evidence_signal": "On the γ = 1.4 subset of the Well compressible Euler benchmark, the abstract reports better one-step and rollout accuracy than whole-frame single-resolution solvers under identical capacity restrictions, plus transfer to unseen Kelvin–Helmholtz flow without retraining.",
+  "watch_item": "Reported validation is limited to a specific Euler benchmark subset; robustness for other governing equations and flow regimes remains unestablished.",
   "hashtags": [
     "#AIFluidMechanics",
     "#NeuralPDESolvers",
@@ -21,6 +21,6 @@
   "paper_title": "PARA: Patch-based Adaptive multi-Resolution, time-Advancing and scale-equivariant neural hyperbolic PDE solver",
   "paper_date": "2026-12-23",
   "paper_category": "Turbulence",
-  "generated_at": "2026-12-25T15:32:47",
+  "generated_at": "2026-12-26T14:45:55",
   "generator": "openai"
 }
