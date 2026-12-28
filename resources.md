@@ -1,6 +1,6 @@
 # AI Fluid Mechanics Progress Public Resources
 
-Generated: 2026-12-27
+Generated: 2026-12-28
 Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 
 ## 1. Evolutional machine learning-based global field reconstruction of transient flows
@@ -75,31 +75,7 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.40009v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-23-arxiv-optimization_of_artificial_viscosity_using_automatic_differentiation_in_lagrangian_hydrody_infographic.json
 
-## 10. PARA: Patch-based Adaptive multi-Resolution, time-Advancing and scale-equivariant neural hyperbolic PDE solver
-
-- Date: 2026-12-23
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.39386v1
-- PDF: https://arxiv.org/pdf/2612.39386v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-23-arxiv-para_patch_based_adaptive_multi_resolution_time_advancing_and_scale_equivariant_neural_hyp_infographic.json
-
-## 11. Turbulent magnetic decay at low Reynolds numbers across cosmic recombination
-
-- Date: 2026-12-23
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.39678v1
-- PDF: https://arxiv.org/pdf/2612.39678v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-23-arxiv-turbulent_magnetic_decay_at_low_reynolds_numbers_across_cosmic_recombination_infographic.json
-
-## 12. From confined active rotors to vortex tripoles, self-rotating droplets with edge currents, and gyromers
-
-- Date: 2026-12-22
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.37450v2
-- PDF: https://arxiv.org/pdf/2612.37450v2
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-22-arxiv-from_confined_active_rotors_to_vortex_tripoles_self_rotating_droplets_with_edge_currents_a_infographic.json
-
-## 13. Rotating Spherical Thermal Counterflow of He II in Open Geometry
+## 10. Rotating Spherical Thermal Counterflow of He II in Open Geometry
 
 - Date: 2026-12-22
 - Category: CFD Surrogates
@@ -107,15 +83,7 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.36558v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-22-arxiv-rotating_spherical_thermal_counterflow_of_he_ii_in_open_geometry_infographic.json
 
-## 14. A unified non-equilibrium thermodynamic relative-entropy theory of instability mechanisms in continuum and rarefied flows
-
-- Date: 2026-12-21
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.35249v1
-- PDF: https://arxiv.org/pdf/2612.35249v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-21-arxiv-a_unified_non_equilibrium_thermodynamic_relative_entropy_theory_of_instability_mechanisms_infographic.json
-
-## 15. A ladder of chaos: coherent finite-time sensitivity of turbulence conditioned on large scales
+## 11. A ladder of chaos: coherent finite-time sensitivity of turbulence conditioned on large scales
 
 - Date: 2026-12-23
 - Category: Turbulence
@@ -123,7 +91,7 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.38438v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-23-arxiv-a_ladder_of_chaos_coherent_finite_time_sensitivity_of_turbulence_conditioned_on_large_scal_infographic.json
 
-## 16. Chemically sustained turbulence in active emulsions
+## 12. Chemically sustained turbulence in active emulsions
 
 - Date: 2026-12-23
 - Category: Turbulence
@@ -131,23 +99,7 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.38269v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-23-arxiv-chemically_sustained_turbulence_in_active_emulsions_infographic.json
 
-## 17. A Multidimensional Kinetic-Continuum Framework for Sessile-Droplet Evaporation with Interfacial Temperature Discontinuity
-
-- Date: 2026-12-22
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.37625v1
-- PDF: https://arxiv.org/pdf/2612.37625v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-22-arxiv-a_multidimensional_kinetic_continuum_framework_for_sessile_droplet_evaporation_with_interf_infographic.json
-
-## 18. Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise
-
-- Date: 2026-12-22
-- Category: CFD Surrogates
-- arXiv: https://arxiv.org/abs/2612.37350v1
-- PDF: https://arxiv.org/pdf/2612.37350v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-22-arxiv-acoustic_perturbation_equations_with_a_variable_density_operator_for_single_source_analysi_infographic.json
-
-## 19. Transport closures for charged porous materials
+## 13. Transport closures for charged porous materials
 
 - Date: 2026-12-24
 - Category: Turbulence
@@ -155,10 +107,58 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.41062v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-24-arxiv-transport_closures_for_charged_porous_materials_infographic.json
 
-## 20. Geometry-Generalizable Generative Implicit Neural Representation for Multi-Field Reconstruction from Sparse Velocity Measurements
+## 14. PARA: Patch-based Adaptive multi-Resolution, time-Advancing and scale-equivariant neural hyperbolic PDE solver
+
+- Date: 2026-12-23
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.39386v1
+- PDF: https://arxiv.org/pdf/2612.39386v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-23-arxiv-para_patch_based_adaptive_multi_resolution_time_advancing_and_scale_equivariant_neural_hyp_infographic.json
+
+## 15. Geometry-Generalizable Generative Implicit Neural Representation for Multi-Field Reconstruction from Sparse Velocity Measurements
 
 - Date: 2026-12-23
 - Category: Turbulence
 - arXiv: https://arxiv.org/abs/2612.39178v1
 - PDF: https://arxiv.org/pdf/2612.39178v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-23-arxiv-geometry_generalizable_generative_implicit_neural_representation_for_multi_field_reconstru_infographic.json
+
+## 16. Floquet analysis of meandering and pearling in liquid ropes
+
+- Date: 2026-12-24
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.41055v1
+- PDF: https://arxiv.org/pdf/2612.41055v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-24-arxiv-floquet_analysis_of_meandering_and_pearling_in_liquid_ropes_infographic.json
+
+## 17. Surface elasticity and backflow in foam transport through a constriction
+
+- Date: 2026-12-24
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.40598v1
+- PDF: https://arxiv.org/pdf/2612.40598v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-24-arxiv-surface_elasticity_and_backflow_in_foam_transport_through_a_constriction_infographic.json
+
+## 18. PALE: a monolithic phase-field ALE method for capillary breakup, steady flows and global linear stability
+
+- Date: 2026-12-24
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.40469v1
+- PDF: https://arxiv.org/pdf/2612.40469v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-24-arxiv-pale_a_monolithic_phase_field_ale_method_for_capillary_breakup_steady_flows_and_global_lin_infographic.json
+
+## 19. Elastic and plastic limits of inertialess turbulence
+
+- Date: 2026-12-22
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.37924v1
+- PDF: https://arxiv.org/pdf/2612.37924v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-22-arxiv-elastic_and_plastic_limits_of_inertialess_turbulence_infographic.json
+
+## 20. Turbulent magnetic decay at low Reynolds numbers across cosmic recombination
+
+- Date: 2026-12-23
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.39678v1
+- PDF: https://arxiv.org/pdf/2612.39678v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-23-arxiv-turbulent_magnetic_decay_at_low_reynolds_numbers_across_cosmic_recombination_infographic.json

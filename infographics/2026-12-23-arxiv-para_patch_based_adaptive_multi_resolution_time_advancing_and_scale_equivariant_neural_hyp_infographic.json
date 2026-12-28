@@ -1,18 +1,18 @@
 {
-  "key_insight": "PARA combines local patches, adaptive resolution, and Euler scaling symmetry to advance fluid states with a single scale-equivariant neural solver.",
-  "engineering_relevance": "The framework supports multi-resolution compressible-flow prediction while batching patches across resolution levels into one neural-network operation.",
+  "key_insight": "PARA combines local patch prediction with Euler scaling symmetry to advance adaptive, multi-resolution flow states using one scale-equivariant neural solver.",
+  "engineering_relevance": "The framework supports learned compressible-flow simulation across spatial resolutions while batching patch updates in a single tensor operation.",
   "method": [
     "Represent the flow as a TreeGrid of local patches at varying resolutions.",
-    "Predict each patch from its neighborhood stencil using a lightweight network.",
-    "Apply scale normalization and expand into dense MultiGrid levels for batched updates."
+    "Expand patches into dense MultiGrid levels and extract fixed-shape neighborhood stencils for concurrent prediction.",
+    "Normalize scales using Euler symmetry so one network learns updates in dimensionless units."
   ],
   "evidence_signal": "On the γ = 1.4 subset of the Well compressible Euler benchmark, PARA reports better one-step and rollout accuracy than whole-frame solvers under identical capacity restrictions, plus transfer to unseen Kelvin–Helmholtz flow without retraining.",
-  "watch_item": "The abstract does not establish whether accuracy gains translate into end-to-end speedups after accounting for grid management and halo assembly.",
+  "watch_item": "The abstract does not establish performance beyond the tested Euler setting or quantify the runtime and memory overhead of MultiGrid expansion.",
   "hashtags": [
     "#AIFluidMechanics",
     "#NeuralPDESolvers",
-    "#AdaptiveResolution",
     "#CompressibleFlow",
+    "#AdaptiveResolution",
     "#ScaleEquivariance"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "PARA: Patch-based Adaptive multi-Resolution, time-Advancing and scale-equivariant neural hyperbolic PDE solver",
   "paper_date": "2026-12-23",
   "paper_category": "Turbulence",
-  "generated_at": "2026-12-27T15:10:36",
+  "generated_at": "2026-12-28T18:45:19",
   "generator": "openai"
 }
