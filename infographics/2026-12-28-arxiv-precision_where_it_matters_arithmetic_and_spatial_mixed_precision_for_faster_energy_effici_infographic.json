@@ -1,16 +1,16 @@
 {
-  "key_insight": "Targeting higher precision to error-sensitive arithmetic and flow regions preserves FP64 turbulence statistics while accelerating GPU simulations.",
-  "engineering_relevance": "Mixed precision delivers 1.2–1.9× speedups, 30–50% energy savings, and 20–50% cloud-cost savings, depending on GPU architecture.",
+  "key_insight": "Targeting higher precision to sensitive arithmetic stages or flow regions preserves turbulence statistics while delivering 1.2–1.9× speedups and 30–50% energy savings.",
+  "engineering_relevance": "Mixed precision can lower GPU simulation costs without sacrificing validated flow statistics, provided precision placement and kernel design match the workload and hardware.",
   "method": [
     "Trace FP32 errors to accumulation, cancellation, and unsteady flow regions.",
-    "Apply Arithmetic Mixed Precision (AMP) and Spatial Mixed Precision (SMP), with reformulated filter and flux kernels.",
-    "Use kernel-level roofline analysis to estimate gains for a given solver, problem, and GPU."
+    "Apply Arithmetic Mixed Precision (AMP) or Spatial Mixed Precision (SMP), reformulating filter and flux kernels.",
+    "Use kernel-level roofline analysis to estimate gains before implementation."
   ],
-  "evidence_signal": "Evaluation spans six GPU architectures from V100 to B200; for a Mach 1.3 turbulent boundary layer, both strategies reproduce FP64 statistics and iteration-time predictions are within 8% on all tested GPUs.",
-  "watch_item": "Precision placement requires care: pure FP32 misses airfoil separation and reattachment, and performance gains depend on kernel arithmetic intensity and memory-bandwidth saturation.",
+  "evidence_signal": "Across six GPU architectures spanning V100 to B200, both strategies reproduced FP64 statistics for a Mach 1.3 turbulent boundary layer, while iteration-time predictions stayed within 8%.",
+  "watch_item": "Uniform FP32 failed to capture airfoil separation and reattachment; mixed-precision choices require validation for each flow, solver, and GPU.",
   "hashtags": [
-    "#ComputationalFluidDynamics",
     "#Turbulence",
+    "#CFD",
     "#MixedPrecision",
     "#GPUComputing",
     "#EnergyEfficientComputing"
@@ -21,6 +21,6 @@
   "paper_title": "Precision Where It Matters: Arithmetic and Spatial Mixed Precision for Faster, Energy-Efficient Turbulence Simulations on GPUs",
   "paper_date": "2026-12-28",
   "paper_category": "Turbulence",
-  "generated_at": "2026-12-30T15:53:01",
+  "generated_at": "2026-12-31T16:05:58",
   "generator": "openai"
 }
