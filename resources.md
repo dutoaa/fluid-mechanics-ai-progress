@@ -1,9 +1,41 @@
 # AI Fluid Mechanics Progress Public Resources
 
-Generated: 2026-12-31
+Generated: 2027-01-01
 Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 
-## 1. BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws
+## 1. Physics-Informed Neural Network for Temperature Estimation of Liquid Cooled Multi-Chip Packages
+
+- Date: 2026-12-31
+- Category: Physics-Informed ML
+- arXiv: https://arxiv.org/abs/2612.49637v1
+- PDF: https://arxiv.org/pdf/2612.49637v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-31-arxiv-physics_informed_neural_network_for_temperature_estimation_of_liquid_cooled_multi_chip_pac_infographic.json
+
+## 2. A Memory-Efficiency Evaluation Framework for GPU-Based CFD Solvers: Theoretical Lower Bounds, Cost Modeling, and Guided Optimization
+
+- Date: 2026-12-31
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.49712v1
+- PDF: https://arxiv.org/pdf/2612.49712v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-31-arxiv-a_memory_efficiency_evaluation_framework_for_gpu_based_cfd_solvers_theoretical_lower_bound_infographic.json
+
+## 3. Direct observation of nonlinear hydrodynamic electron flow in graphene
+
+- Date: 2026-12-31
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.50093v1
+- PDF: https://arxiv.org/pdf/2612.50093v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-31-arxiv-direct_observation_of_nonlinear_hydrodynamic_electron_flow_in_graphene_infographic.json
+
+## 4. Matrix-free input-output analysis of wavy-wall channel flow with a physics-informed preconditioner
+
+- Date: 2026-12-30
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.49279v1
+- PDF: https://arxiv.org/pdf/2612.49279v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-matrix_free_input_output_analysis_of_wavy_wall_channel_flow_with_a_physics_informed_precon_infographic.json
+
+## 5. BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws
 
 - Date: 2026-12-30
 - Category: Physics-Informed ML
@@ -11,7 +43,7 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.47922v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-blend_pinn_bi_network_learning_of_equation_wise_residual_weights_for_hyperbolic_conservati_infographic.json
 
-## 2. Vision language model based calibration and prediction of RANS turbulence model coefficients
+## 6. Vision language model based calibration and prediction of RANS turbulence model coefficients
 
 - Date: 2026-12-26
 - Category: Turbulence
@@ -19,7 +51,7 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.42465v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-26-arxiv-vision_language_model_based_calibration_and_prediction_of_rans_turbulence_model_coefficien_infographic.json
 
-## 3. Making Fluids Odd
+## 7. Making Fluids Odd
 
 - Date: 2026-12-30
 - Category: Turbulence
@@ -27,7 +59,7 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.48146v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-making_fluids_odd_infographic.json
 
-## 4. Finite electrohydrodynamic deformation of drops with viscous interfaces
+## 8. Finite electrohydrodynamic deformation of drops with viscous interfaces
 
 - Date: 2026-12-30
 - Category: Turbulence
@@ -35,7 +67,23 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.47793v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-finite_electrohydrodynamic_deformation_of_drops_with_viscous_interfaces_infographic.json
 
-## 5. Detecting a scalar source in turbulent flow over an open cavity: where and when should we measure?
+## 9. Transitions from high to low transport and spontaneous imbalance in interchange-driven Alfvénic turbulence
+
+- Date: 2026-12-31
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.50387v1
+- PDF: https://arxiv.org/pdf/2612.50387v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-31-arxiv-transitions_from_high_to_low_transport_and_spontaneous_imbalance_in_interchange_driven_alf_infographic.json
+
+## 10. Scale-to-scale alignment of vorticity and strain rate in turbulence of dilute polymer solutions at high Deborah number
+
+- Date: 2026-12-31
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.50081v1
+- PDF: https://arxiv.org/pdf/2612.50081v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-31-arxiv-scale_to_scale_alignment_of_vorticity_and_strain_rate_in_turbulence_of_dilute_polymer_solu_infographic.json
+
+## 11. Detecting a scalar source in turbulent flow over an open cavity: where and when should we measure?
 
 - Date: 2026-12-30
 - Category: Turbulence
@@ -43,7 +91,7 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.48574v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-detecting_a_scalar_source_in_turbulent_flow_over_an_open_cavity_where_and_when_should_we_m_infographic.json
 
-## 6. Role Separation in Scientific Computing with Agentic AI: Splitting Human-Verified Baselines from Hardware-Specialized Accelerated Code
+## 12. Role Separation in Scientific Computing with Agentic AI: Splitting Human-Verified Baselines from Hardware-Specialized Accelerated Code
 
 - Date: 2026-12-28
 - Category: CFD Surrogates
@@ -51,7 +99,23 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.45032v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-28-arxiv-role_separation_in_scientific_computing_with_agentic_ai_splitting_human_verified_baselines_infographic.json
 
-## 7. Strain-driven drop breakup in turbulence
+## 13. Discriminator-based inner-layer forcing model for wall turbulence
+
+- Date: 2026-12-31
+- Category: Turbulence
+- arXiv: https://arxiv.org/abs/2612.49807v1
+- PDF: https://arxiv.org/pdf/2612.49807v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-31-arxiv-discriminator_based_inner_layer_forcing_model_for_wall_turbulence_infographic.json
+
+## 14. The origin and growth of inertial drag in porous media
+
+- Date: 2026-12-30
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.49286v1
+- PDF: https://arxiv.org/pdf/2612.49286v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-the_origin_and_growth_of_inertial_drag_in_porous_media_infographic.json
+
+## 15. Strain-driven drop breakup in turbulence
 
 - Date: 2026-12-29
 - Category: Turbulence
@@ -59,7 +123,15 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.47285v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-29-arxiv-strain_driven_drop_breakup_in_turbulence_infographic.json
 
-## 8. Principled generative data assimilation through interacting particle sampling
+## 16. A closed-form solution for the maximum spreading of an impacting drop
+
+- Date: 2026-12-31
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.50381v1
+- PDF: https://arxiv.org/pdf/2612.50381v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-31-arxiv-a_closed_form_solution_for_the_maximum_spreading_of_an_impacting_drop_infographic.json
+
+## 17. Principled generative data assimilation through interacting particle sampling
 
 - Date: 2026-12-30
 - Category: Turbulence
@@ -67,7 +139,15 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.48399v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-principled_generative_data_assimilation_through_interacting_particle_sampling_infographic.json
 
-## 9. How dissipative can Oldroyd-B?
+## 18. Dry or Wet? A Model Study of the Effect of a Water Film on a Skipping Stone
+
+- Date: 2026-12-31
+- Category: CFD Surrogates
+- arXiv: https://arxiv.org/abs/2612.51074v1
+- PDF: https://arxiv.org/pdf/2612.51074v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-31-arxiv-dry_or_wet_a_model_study_of_the_effect_of_a_water_film_on_a_skipping_stone_infographic.json
+
+## 19. How dissipative can Oldroyd-B?
 
 - Date: 2026-12-30
 - Category: Turbulence
@@ -75,90 +155,10 @@ Public site: https://dutoaa.github.io/fluid-mechanics-ai-progress/
 - PDF: https://arxiv.org/pdf/2612.47524v1
 - Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-how_dissipative_can_oldroyd_b_infographic.json
 
-## 10. Rotational invariance in lattice Boltzmann models: From kinetic symmetry to directional errors
+## 20. Spatio-temporal energy spectra of drops in turbulence
 
-- Date: 2026-12-29
+- Date: 2026-12-31
 - Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.46994v1
-- PDF: https://arxiv.org/pdf/2612.46994v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-29-arxiv-rotational_invariance_in_lattice_boltzmann_models_from_kinetic_symmetry_to_directional_err_infographic.json
-
-## 11. Inverse Identification of the Deborah Number in Non-Isothermal Rolie-Poly Melt Spinning Using Physics-informed neural networks
-
-- Date: 2026-12-28
-- Category: Physics-Informed ML
-- arXiv: https://arxiv.org/abs/2612.45200v1
-- PDF: https://arxiv.org/pdf/2612.45200v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-28-arxiv-inverse_identification_of_the_deborah_number_in_non_isothermal_rolie_poly_melt_spinning_us_infographic.json
-
-## 12. Autonomous scientific discovery in fluid mechanics using Fluid Research Agent
-
-- Date: 2026-12-27
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.43379v1
-- PDF: https://arxiv.org/pdf/2612.43379v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-27-arxiv-autonomous_scientific_discovery_in_fluid_mechanics_using_fluid_research_agent_infographic.json
-
-## 13. Viscous Stability Analysis for Airblast Atomizers at High Weber Numbers
-
-- Date: 2026-12-30
-- Category: Multiphase Flow
-- arXiv: https://arxiv.org/abs/2612.48255v1
-- PDF: https://arxiv.org/pdf/2612.48255v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-viscous_stability_analysis_for_airblast_atomizers_at_high_weber_numbers_infographic.json
-
-## 14. Precision Where It Matters: Arithmetic and Spatial Mixed Precision for Faster, Energy-Efficient Turbulence Simulations on GPUs
-
-- Date: 2026-12-28
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.45048v1
-- PDF: https://arxiv.org/pdf/2612.45048v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-28-arxiv-precision_where_it_matters_arithmetic_and_spatial_mixed_precision_for_faster_energy_effici_infographic.json
-
-## 15. Impact dynamics of particle suspension droplets on nonwetting surfaces: a mesoscopic study
-
-- Date: 2026-12-30
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.48784v1
-- PDF: https://arxiv.org/pdf/2612.48784v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-impact_dynamics_of_particle_suspension_droplets_on_nonwetting_surfaces_a_mesoscopic_study_infographic.json
-
-## 16. Wave--particle turbulence simulation (WPTS):a conservative kinetic paradigm for near-wall turbulence on under-resolved meshes
-
-- Date: 2026-12-29
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.46060v1
-- PDF: https://arxiv.org/pdf/2612.46060v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-29-arxiv-wave_particle_turbulence_simulation_wpts_a_conservative_kinetic_paradigm_for_near_wall_tur_infographic.json
-
-## 17. A linear-theory-based correction for the actuator line method under unsteady conditions
-
-- Date: 2026-12-29
-- Category: Aerodynamics
-- arXiv: https://arxiv.org/abs/2612.45870v1
-- PDF: https://arxiv.org/pdf/2612.45870v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-29-arxiv-a_linear_theory_based_correction_for_the_actuator_line_method_under_unsteady_conditions_infographic.json
-
-## 18. Periodically modulated thermal convection associated with Stokes layer instability
-
-- Date: 2026-12-29
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.45864v1
-- PDF: https://arxiv.org/pdf/2612.45864v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-29-arxiv-periodically_modulated_thermal_convection_associated_with_stokes_layer_instability_infographic.json
-
-## 19. Onset of tip-vortex pairing and its effect on propeller-plate interaction noise
-
-- Date: 2026-12-28
-- Category: Turbulence
-- arXiv: https://arxiv.org/abs/2612.45673v1
-- PDF: https://arxiv.org/pdf/2612.45673v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-28-arxiv-onset_of_tip_vortex_pairing_and_its_effect_on_propeller_plate_interaction_noise_infographic.json
-
-## 20. A unified theory of modal analysis in fluid flows
-
-- Date: 2026-12-30
-- Category: CFD Surrogates
-- arXiv: https://arxiv.org/abs/2612.48785v1
-- PDF: https://arxiv.org/pdf/2612.48785v1
-- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-30-arxiv-a_unified_theory_of_modal_analysis_in_fluid_flows_infographic.json
+- arXiv: https://arxiv.org/abs/2612.50353v1
+- PDF: https://arxiv.org/pdf/2612.50353v1
+- Infographic JSON: https://dutoaa.github.io/fluid-mechanics-ai-progress/infographics/2026-12-31-arxiv-spatio_temporal_energy_spectra_of_drops_in_turbulence_infographic.json
