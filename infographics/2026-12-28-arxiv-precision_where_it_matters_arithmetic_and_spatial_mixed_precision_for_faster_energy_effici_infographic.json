@@ -1,16 +1,16 @@
 {
-  "key_insight": "Targeting higher precision to sensitive arithmetic stages or flow regions preserves turbulence statistics while delivering 1.2–1.9× speedups and 30–50% energy savings.",
-  "engineering_relevance": "Mixed precision can lower GPU simulation costs without sacrificing validated flow statistics, provided precision placement and kernel design match the workload and hardware.",
+  "key_insight": "Targeted mixed precision matches FP64 statistics in the tested supersonic boundary layer while delivering 1.2–1.9× speedups and 30–50% energy savings.",
+  "engineering_relevance": "GPU turbulence simulations can reduce cloud costs by 20–50%, making workstation GPUs a more competitive alternative to server-grade hardware.",
   "method": [
-    "Trace FP32 errors to accumulation, cancellation, and unsteady flow regions.",
-    "Apply Arithmetic Mixed Precision (AMP) or Spatial Mixed Precision (SMP), reformulating filter and flux kernels.",
-    "Use kernel-level roofline analysis to estimate gains before implementation."
+    "Trace FP32 errors to sensitive arithmetic stages and unsteady flow regions.",
+    "Apply Arithmetic Mixed Precision (AMP) or Spatial Mixed Precision (SMP) to retain precision where needed.",
+    "Reformulate filter and flux kernels and use roofline analysis to estimate hardware-specific gains."
   ],
-  "evidence_signal": "Across six GPU architectures spanning V100 to B200, both strategies reproduced FP64 statistics for a Mach 1.3 turbulent boundary layer, while iteration-time predictions stayed within 8%.",
-  "watch_item": "Uniform FP32 failed to capture airfoil separation and reattachment; mixed-precision choices require validation for each flow, solver, and GPU.",
+  "evidence_signal": "Evaluation spans a transitional NACA 0012 airfoil at Re_c = 200,000, a Mach 1.3 turbulent boundary layer, and six GPU architectures from V100 to B200; iteration-time predictions are within 8% on all tested GPUs.",
+  "watch_item": "Precision placement and speedups depend on the solver, flow, and GPU; blanket FP32 missed airfoil separation and reattachment and corrupted Reynolds stresses.",
   "hashtags": [
+    "#ComputationalFluidDynamics",
     "#Turbulence",
-    "#CFD",
     "#MixedPrecision",
     "#GPUComputing",
     "#EnergyEfficientComputing"
@@ -21,6 +21,6 @@
   "paper_title": "Precision Where It Matters: Arithmetic and Spatial Mixed Precision for Faster, Energy-Efficient Turbulence Simulations on GPUs",
   "paper_date": "2026-12-28",
   "paper_category": "Turbulence",
-  "generated_at": "2026-12-31T16:05:58",
+  "generated_at": "2027-01-02T15:11:37",
   "generator": "openai"
 }
