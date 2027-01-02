@@ -1,0 +1,55 @@
+{
+  "repo_title": "AI Fluid Mechanics",
+  "period": "month",
+  "label": "2026-12",
+  "author": "William Sun with help from OpenAI",
+  "paper_count": 239,
+  "analysis": {
+    "author": "William Sun with help from OpenAI",
+    "period": "2026-12",
+    "executive_summary": "The supplied December 2026 papers suggest that AI fluid mechanics is moving toward more physically structured learning, simulation-integrated adaptation, and demanding assessments of generalization. Physics-informed neural network research addresses shock smearing, low-Mach stiffness, unsteady normalization, differentiation costs, and optimization, rather than relying on larger networks alone. Turbulence-modeling studies explore online subgrid-scale calibration, interpretable RANS corrections, and vision-language-model-assisted coefficient selection. Generative reconstruction increasingly treats sparse observations as compatible with multiple flow states, while spectral analyses expose limitations in recovering small scales. Solver acceleration and agentic workflows emphasize safeguards, trusted baselines, and hardware-aware implementation. The evidence remains uneven: many supplied abstracts are truncated, several entries concern conventional fluid mechanics rather than AI directly, and reported benchmark results do not establish broad industrial readiness.",
+    "major_themes": [
+      "Physics-informed learning through numerical structure: relaxation systems, asymptotic-preserving formulations, adaptive residual weights, normalization, and curvature-aware optimization target identifiable PINN failure modes.",
+      "Online and solver-in-the-loop learning: Germano-identity optimization, in situ initial guesses, molecular collision surrogates, and aerodynamic reinforcement learning acquire information during simulation or design.",
+      "More interpretable turbulence closures: symbolic extraction from Kolmogorov-Arnold networks and richer structure-tensor descriptions seek corrections that retain physical meaning.",
+      "Probabilistic flow reconstruction: dynamics-guided diffusion and cardiovascular generative models represent ambiguity under sparse or incomplete observations rather than assuming a unique recovered field.",
+      "Generalization beyond random splits: campaign-wise validation, unseen geometries, and Reynolds-number extrapolation distinguish interpolation accuracy from transfer to new conditions.",
+      "Geometry- and dynamics-aware representations: pipe-flow transformers, spline-plane PINNs, evolving reconstruction bases, and manifold-based control exploit spatial or temporal structure.",
+      "Trustworthy computational acceleration: residual safeguards, memory-efficiency accounting, mixed precision, and human-verified reference implementations connect speed improvements to numerical reliability.",
+      "Emerging agentic and quantum workflows: multi-agent research systems and hybrid quantum CFD frameworks broaden the methodological landscape, but their supplied evidence does not establish general autonomy or practical quantum advantage."
+    ],
+    "notable_papers": [
+      "Why physics-informed neural networks smear shocks: an analysis of the $L^2$ residual loss — Provides a mechanistic explanation for shock broadening. For the analyzed traveling viscous shock with the exact shape, residual energy peaks at three times the physical shock width, after which further widening lowers the loss. This identifies a loss-landscape obstacle despite the exact solution being a global minimizer.",
+      "Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime — Embeds a low-Mach expansion, a discrete Leray projection, and spectral elliptic solves into the learning formulation. It illustrates how analytical structure can reduce stiffness and limit the components that must be learned; the supplied abstract does not provide complete accuracy or cost results.",
+      "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity — Proposes online Germano learning to calibrate nonlinear closure models through inexpensive stochastic-gradient updates during LES. Its importance is the prospect of reducing dependence on expensive DNS training data, although the truncated abstract does not establish the resulting stability or performance gains.",
+      "Kolmogorov-Arnold networks for RANS turbulence modeling: A posteriori training for closed-form corrections — Combines solver-aware training with compression and symbolic extraction for a turbulent-kinetic-energy production correction. Training on one periodic-hill geometry and evaluation on four unseen hill steepnesses provide a focused test of interpretable geometric transfer at a fixed Reynolds number.",
+      "Non-unique interpretations of turbulence measurements using dynamics-guided diffusion — Uses a learned turbulent prior and Navier-Stokes-guided sampling to construct multiple states compatible with observations and dynamics. This reframes reconstruction quality around observability and uncertainty, rather than the accuracy of a single inferred field.",
+      "Spectral Bias in Diffusion Models for 2-D Turbulence: A Signal-to-Noise Analysis of High-Wavenumber Reconstruction — Introduces a wavenumber- and diffusion-time-resolved signal-to-noise analysis and a crossover wavenumber to explain small-scale reconstruction difficulties. It connects generative-model scheduling to physically meaningful spectral errors.",
+      "Random-Split Accuracy versus Real Generalization: A Reproducibility Study of Machine Learning Models for Entrained Fraction Prediction — Reproduces an entrainment predictor and introduces campaign-wise validation to address shared experimental provenance across train and test sets. The reproduced ANN achieves random-split test R-squared of 0.878 ± 0.045, below the previously reported 0.97; complete campaign-wise results are not available in the supplied excerpt.",
+      "A Unified Comparison of Full-Order CFD, Reduced Order Models, and Physics-Informed Neural Networks for Cylinder-Wake Dynamics — Compares surrogates trained at six Reynolds numbers from 200 to 250 under matched conditions. The abstract reports comparable in-range accuracy and greater ROM accuracy outside the training interval, cautioning against assuming that physics-informed models necessarily extrapolate better.",
+      "In situ machine-learned initial guess for accelerating transient incompressible flow solvers — Embeds a cell-level network inside pressure-velocity coupling, with residual-based acceptance checks and distributed training. Its diagnostic analysis highlights consistent face-flux initialization, including the Rhie-Chow contribution, as important for realizing iteration savings; no complete speedup results are supplied.",
+      "Autonomous scientific discovery in fluid mechanics using Fluid Research Agent — Presents a domain-specialized multi-agent system with structured research roles and evaluates it in three multiphase studies. The abstract reports identification of a sign error in a published electrophoresis theory, offering a concrete research-assistance example without establishing general autonomous scientific reliability."
+    ],
+    "field_progress": [
+      "PINN development is becoming more diagnostic: papers connect failures to residual-loss geometry, numerical dissipation, temporal scaling, and asymptotic stiffness, then design formulations around those mechanisms.",
+      "Learning is moving inside computational workflows. Online closure calibration, initial-guess prediction, and collision modeling offer alternatives to large, fixed offline datasets, while raising new requirements for stability and overhead accounting.",
+      "Reconstruction research increasingly separates data consistency from identifiability. Diffusion ensembles and backward-turbulence studies emphasize that governing equations and sparse observations may still leave substantial uncertainty.",
+      "Validation is becoming more deployment-oriented through campaign-wise splits, matched surrogate comparisons, unseen-geometry tests, and explicit attention to spectral fidelity and conservation-related behavior.",
+      "AI acceleration is being considered alongside numerical and hardware constraints. Memory-capacity metrics, mixed-precision error localization, and verified reference implementations provide context for evaluating gains beyond model inference speed."
+    ],
+    "open_questions": [
+      "Which shock-aware and asymptotic-preserving PINN formulations retain accuracy, conservation, and favorable total cost across multidimensional flows, boundary conditions, and parameter regimes?",
+      "Can online neural closures and learned solver initializations remain stable over long integrations while accounting for training overhead, conservation errors, and out-of-distribution states?",
+      "How should probabilistic flow reconstructions be calibrated and validated when observations cannot uniquely determine small-scale structures or earlier flow states?",
+      "Do interpretable RANS corrections transfer across geometry families, Reynolds numbers, separation mechanisms, and compressibility regimes without losing realizability or solver robustness?",
+      "Which combinations of campaign-held-out testing, spectral diagnostics, uncertainty measures, and end-to-end cost reporting best predict engineering usefulness?",
+      "What verification standards would make agent-generated scientific code and research claims dependable, and what end-to-end resource evidence would establish practical value for quantum CFD?"
+    ],
+    "outlook": "The most promising direction is tighter integration of learning with established numerical structure, rather than replacement of CFD by unconstrained predictors. Near-term priorities include robust online adaptation, physically meaningful uncertainty, interpretable closures, and acceleration measured against verified solvers at matched accuracy. Future evaluations should report complete training and inference costs, long-horizon behavior, conservation and spectral errors, and transfer across independent facilities or geometry families. Agentic and quantum approaches merit continued study, but their value should be demonstrated through reproducible end-to-end tasks. This review is limited to the supplied metadata and partial abstracts; unavailable results, publication status, and broader priority claims have not been inferred.",
+    "model": "gpt-6.1-sol",
+    "service_tier": "ultrafast",
+    "generator": "openai"
+  },
+  "markdown_file": "2026-12.md",
+  "generated_at": "2027-01-02T06:55:32"
+}
